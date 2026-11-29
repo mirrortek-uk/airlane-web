@@ -20,6 +20,7 @@ import { Route as DownloadRouteImport } from './routes/download'
 import { Route as EnRouteImport } from './routes/en'
 import { Route as HiddifyAlternativeRouteImport } from './routes/hiddify-alternative'
 import { Route as Hysteria2ClientRouteImport } from './routes/hysteria2-client'
+import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
 import { Route as MigrateRouteImport } from './routes/migrate'
 import { Route as MigrationRouteImport } from './routes/migration'
 import { Route as MihomoAlternativeRouteImport } from './routes/mihomo-alternative'
@@ -132,6 +133,11 @@ const HiddifyAlternativeRoute = HiddifyAlternativeRouteImport.update({
 const Hysteria2ClientRoute = Hysteria2ClientRouteImport.update({
   id: '/hysteria2-client',
   path: '/hysteria2-client',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
+  id: '/llms.txt',
+  path: '/llms.txt',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MigrateRoute = MigrateRouteImport.update({
@@ -439,6 +445,7 @@ export interface FileRoutesByFullPath {
   '/en': typeof EnRouteWithChildren
   '/hiddify-alternative': typeof HiddifyAlternativeRoute
   '/hysteria2-client': typeof Hysteria2ClientRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/migrate': typeof MigrateRoute
   '/migration': typeof MigrationRoute
   '/mihomo-alternative': typeof MihomoAlternativeRoute
@@ -507,6 +514,7 @@ export interface FileRoutesByTo {
   '/download': typeof DownloadRoute
   '/hiddify-alternative': typeof HiddifyAlternativeRoute
   '/hysteria2-client': typeof Hysteria2ClientRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/migrate': typeof MigrateRoute
   '/migration': typeof MigrationRoute
   '/mihomo-alternative': typeof MihomoAlternativeRoute
@@ -577,6 +585,7 @@ export interface FileRoutesById {
   '/en': typeof EnRouteWithChildren
   '/hiddify-alternative': typeof HiddifyAlternativeRoute
   '/hysteria2-client': typeof Hysteria2ClientRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/migrate': typeof MigrateRoute
   '/migration': typeof MigrationRoute
   '/mihomo-alternative': typeof MihomoAlternativeRoute
@@ -650,6 +659,7 @@ export interface FileRouteTypes {
     | '/en'
     | '/hiddify-alternative'
     | '/hysteria2-client'
+    | '/llms.txt'
     | '/migrate'
     | '/migration'
     | '/mihomo-alternative'
@@ -718,6 +728,7 @@ export interface FileRouteTypes {
     | '/download'
     | '/hiddify-alternative'
     | '/hysteria2-client'
+    | '/llms.txt'
     | '/migrate'
     | '/migration'
     | '/mihomo-alternative'
@@ -787,6 +798,7 @@ export interface FileRouteTypes {
     | '/en'
     | '/hiddify-alternative'
     | '/hysteria2-client'
+    | '/llms.txt'
     | '/migrate'
     | '/migration'
     | '/mihomo-alternative'
@@ -859,6 +871,7 @@ export interface RootRouteChildren {
   EnRoute: typeof EnRouteWithChildren
   HiddifyAlternativeRoute: typeof HiddifyAlternativeRoute
   Hysteria2ClientRoute: typeof Hysteria2ClientRoute
+  LlmsDottxtRoute: typeof LlmsDottxtRoute
   MigrateRoute: typeof MigrateRoute
   MigrationRoute: typeof MigrationRoute
   MihomoAlternativeRoute: typeof MihomoAlternativeRoute
@@ -964,6 +977,13 @@ declare module '@tanstack/react-router' {
       path: '/hysteria2-client'
       fullPath: '/hysteria2-client'
       preLoaderRoute: typeof Hysteria2ClientRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/llms.txt': {
+      id: '/llms.txt'
+      path: '/llms.txt'
+      fullPath: '/llms.txt'
+      preLoaderRoute: typeof LlmsDottxtRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/migrate': {
@@ -1493,6 +1513,7 @@ const rootRouteChildren: RootRouteChildren = {
   EnRoute: EnRouteWithChildren,
   HiddifyAlternativeRoute: HiddifyAlternativeRoute,
   Hysteria2ClientRoute: Hysteria2ClientRoute,
+  LlmsDottxtRoute: LlmsDottxtRoute,
   MigrateRoute: MigrateRoute,
   MigrationRoute: MigrationRoute,
   MihomoAlternativeRoute: MihomoAlternativeRoute,
