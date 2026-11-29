@@ -18,21 +18,28 @@ export type BlogPost = {
 const COLUMNS =
   "id, slug, title_zh, title_en, summary_zh, summary_en, body_zh, body_en, cover_url, tags, published, published_at";
 
-export async function fetchPosts(): Promise<BlogPost[]> {
-  const { data, error } = await supabase
+function liveFilter() {
+  return new Date().toISOString();
+}
+
+export async function fetchPosts(includeScheduled = false): Promise<BlogPost[]> {
+  let q = supabase
     .from("blog_posts")
     .select(COLUMNS)
     .order("published_at", { ascending: false });
+  if (!includeScheduled) q = q.lte("published_at", liveFilter());
+  const { data, error } = await q;
   if (error) throw error;
   return (data ?? []) as BlogPost[];
 }
 
-export async function fetchPostBySlug(slug: string): Promise<BlogPost | null> {
-  const { data, error } = await supabase
-    .from("blog_posts")
-    .select(COLUMNS)
-    .eq("slug", slug)
-    .single();
+export async function fetchPostBySlug(
+  slug: string,
+  includeScheduled = false,
+): Promise<BlogPost | null> {
+  let q = supabase.from("blog_posts").select(COLUMNS).eq("slug", slug);
+  if (!includeScheduled) q = q.lte("published_at", liveFilter());
+  const { data, error } = await q.single();
   if (error) {
     if (error.code === "PGRST116") return null;
     throw error;
@@ -41,9 +48,17 @@ export async function fetchPostBySlug(slug: string): Promise<BlogPost | null> {
 }
 
 export const blogQueries = {
-  posts: () => ({ queryKey: ["blog_posts"], queryFn: fetchPosts }),
+  posts: () => ({ queryKey: ["blog_posts"], queryFn: () => fetchPosts() }),
+  adminPosts: () => ({
+    queryKey: ["blog_posts", "admin"],
+    queryFn: () => fetchPosts(true),
+  }),
   post: (slug: string) => ({
     queryKey: ["blog_posts", slug],
     queryFn: () => fetchPostBySlug(slug),
+  }),
+  adminPost: (slug: string) => ({
+    queryKey: ["blog_posts", "admin", slug],
+    queryFn: () => fetchPostBySlug(slug, true),
   }),
 };

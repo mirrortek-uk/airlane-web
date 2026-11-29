@@ -41,6 +41,12 @@ const emptyDraft = (): Partial<BlogPost> => ({
 const inputCls =
   "w-full rounded-xl border border-ink/12 bg-white px-3 py-2.5 outline-none focus:border-brand/60";
 
+const toLocalInput = (iso: string) => {
+  const d = new Date(iso);
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+};
+
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <label className="block mt-4 first:mt-0">
@@ -54,7 +60,7 @@ function BlogAdmin() {
   const qc = useQueryClient();
   const [signedIn, setSignedIn] = useState<boolean | null>(null);
   const admin = useQuery(docsQueries.admin());
-  const posts = useQuery(blogQueries.posts());
+  const posts = useQuery(blogQueries.adminPosts());
   const [draft, setDraft] = useState<Partial<BlogPost> | null>(null);
   const [saving, setSaving] = useState(false);
 
@@ -154,19 +160,25 @@ function BlogAdmin() {
 
       <div className="mt-8 grid lg:grid-cols-[260px_1fr] gap-8">
         <ul className="space-y-1">
-          {(posts.data ?? []).map((p) => (
-            <li key={p.id}>
-              <button
-                onClick={() => setDraft(p)}
-                className={`w-full text-left rounded-lg px-3 py-2 text-sm transition ${
-                  draft?.id === p.id ? "bg-ink text-cream" : "hover:bg-white/70 text-muted-foreground"
-                }`}
-              >
-                {p.title_zh}
-                {p.published ? "" : " · 草稿"}
-              </button>
-            </li>
-          ))}
+          {(posts.data ?? []).map((p) => {
+            const scheduled = p.published && p.published_at > new Date().toISOString();
+            return (
+              <li key={p.id}>
+                <button
+                  onClick={() => setDraft(p)}
+                  className={`w-full text-left rounded-lg px-3 py-2 text-sm transition ${
+                    draft?.id === p.id ? "bg-ink text-cream" : "hover:bg-white/70 text-muted-foreground"
+                  }`}
+                >
+                  <span className="block">{p.title_zh}</span>
+                  <span className="mt-0.5 block font-mono text-[10px] opacity-70">
+                    {p.published_at.slice(0, 10)}
+                    {!p.published ? " · 草稿" : scheduled ? " · 排期中" : ""}
+                  </span>
+                </button>
+              </li>
+            );
+          })}
         </ul>
 
         {draft ? (
@@ -213,6 +225,21 @@ function BlogAdmin() {
                   className={inputCls}
                   value={draft.cover_url ?? ""}
                   onChange={(e) => setDraft({ ...draft, cover_url: e.target.value })}
+                />
+              </Field>
+              <Field label="发布时间（留空为现在；设为未来时间则到点自动上线）">
+                <input
+                  type="datetime-local"
+                  className={inputCls}
+                  value={draft.published_at ? toLocalInput(draft.published_at) : ""}
+                  onChange={(e) =>
+                    setDraft({
+                      ...draft,
+                      published_at: e.target.value
+                        ? new Date(e.target.value).toISOString()
+                        : new Date().toISOString(),
+                    })
+                  }
                 />
               </Field>
               <Field label="发布状态">

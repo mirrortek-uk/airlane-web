@@ -1,0 +1,9 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <rect x="450" y="100" width="300" height="46" rx="23" fill="#0f172a" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="600" y="131" font-family="'Space Grotesk',sans-serif" font-size="21" font-weight="600" fill="#3b82f6" text-anchor="middle">Proxy & Protocols · 37/90</text>
+  <text x="600" y="266" font-family="'Space Grotesk',sans-serif" font-size="56" font-weight="700" fill="#f1f5f9" text-anchor="middle">What Is a TUN Interface</text><text x="600" y="344" font-family="'Space Grotesk',sans-serif" font-size="56" font-weight="700" fill="#f1f5f9" text-anchor="middle">in Network Applications?</text>
+  <line x1="480" y1="470" x2="720" y2="470" stroke="#3b82f6" stroke-width="2" opacity="0.5"/>
+  <text x="600" y="515" font-family="'Space Grotesk',sans-serif" font-size="20" fill="#64748b" text-anchor="middle">airlane.cloud</text>
+</svg>
