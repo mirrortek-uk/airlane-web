@@ -1,0 +1,34 @@
+<svg width="900" height="440" viewBox="0 0 900 440" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="440" fill="#f8fafc" rx="16"/>
+  <text x="450" y="42" font-family="'Space Grotesk',sans-serif" font-size="21" font-weight="700" fill="#1e293b" text-anchor="middle">Free allowance comparison (per month)</text>
+
+  <g font-family="'Space Grotesk',sans-serif" font-size="15">
+    <text x="180" y="95" fill="#334155" text-anchor="end">MirrorSpeed</text>
+    <rect x="190" y="78" width="640" height="26" rx="8" fill="#22c55e"/>
+    <text x="700" y="97" fill="#ffffff" font-weight="700" text-anchor="middle">Unlimited ∞</text>
+
+    <text x="180" y="150" fill="#334155" text-anchor="end">ProtonVPN Free</text>
+    <rect x="190" y="133" width="640" height="26" rx="8" fill="#94a3b8"/>
+    <text x="700" y="152" fill="#ffffff" font-weight="700" text-anchor="middle">Unlimited · throttled</text>
+
+    <text x="180" y="205" fill="#334155" text-anchor="end">AirLane (anon mode)</text>
+    <rect x="190" y="188" width="500" height="26" rx="8" fill="#3b82f6"/>
+    <text x="440" y="207" fill="#ffffff" font-weight="700" text-anchor="middle">Resource-pool quota (light free)</text>
+
+    <text x="180" y="260" fill="#334155" text-anchor="end">hide.me</text>
+    <rect x="190" y="243" width="340" height="26" rx="8" fill="#cbd5e1"/>
+    <text x="545" y="262" fill="#475569">10GB then throttled, not cut</text>
+
+    <text x="180" y="315" fill="#334155" text-anchor="end">Windscribe</text>
+    <rect x="190" y="298" width="250" height="26" rx="8" fill="#cbd5e1"/>
+    <text x="455" y="317" fill="#475569">10 GB / month</text>
+
+    <text x="180" y="370" fill="#334155" text-anchor="end">PrivadoVPN</text>
+    <rect x="190" y="353" width="250" height="26" rx="8" fill="#cbd5e1"/>
+    <text x="455" y="372" fill="#475569">10 GB / month (full speed)</text>
+
+    <text x="180" y="425" fill="#334155" text-anchor="end">TunnelBear</text>
+    <rect x="190" y="408" width="55" height="26" rx="8" fill="#e2e8f0"/>
+    <text x="260" y="427" fill="#475569">2 GB / month — emergencies only</text>
+  </g>
+</svg>

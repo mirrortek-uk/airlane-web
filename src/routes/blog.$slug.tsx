@@ -67,6 +67,12 @@ export const POST_META: Record<string, { title_zh: string; title_en: string; sum
     summary_zh: "代理协议的完整族谱：企业 VPN→Shadowsocks→V2Ray/VMess→Xray/Reality→QUIC 独立军→sing-box/mihomo 通用内核。分清'框架载协议'与'独立协议'两棵树，看懂十五年演化规律——以及为什么 AirLane 能胜任各种复杂环境。",
     summary_en: "The full lineage of proxy protocols: enterprise VPNs, Shadowsocks, V2Ray/VMess, Xray/Reality, the QUIC independents, and universal cores like sing-box/mihomo. Two trees — frameworks that carry protocols vs standalone protocols — and why AirLane thrives in any network.",
   },
+  "best-free-vpn-2027": {
+    title_zh: "2027 年最好的免费 VPN：7 款真免费、不卖数据的实测榜单",
+    title_en: "The Best Free VPNs of 2027: 7 Genuinely Free, Trustworthy Picks Tested",
+    summary_zh: "免费 VPN 90% 是坑。这份榜只收真免费、商业模式透明的 7 款：MirrorSpeed 免费不限流量（国内可用）、AirLane 匿名模式资源池配额、ProtonVPN Free、Windscribe 等。",
+    summary_en: "90% of free VPNs are traps. Only 7 genuinely free, transparent picks made the list: MirrorSpeed unlimited free (works in China), AirLane anonymous-mode quota, ProtonVPN Free, Windscribe and more.",
+  },
   "vpn-protocols-2027": {
     title_zh: "2027 年最流行的 VPN 翻墙协议：从 OpenVPN 到 Reality 全解析",
     title_en: "The Most Popular VPN & Proxy Protocols of 2027: From OpenVPN to Reality",

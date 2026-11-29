@@ -1,0 +1,30 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+
+  <rect x="480" y="95" width="240" height="44" rx="22" fill="#14532d" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="600" y="125" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#4ade80" text-anchor="middle">2027 实测榜单</text>
+
+  <text x="600" y="215" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="58" font-weight="700" fill="#f1f5f9" text-anchor="middle">最好的免费 VPN</text>
+  <text x="600" y="265" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="26" fill="#94a3b8" text-anchor="middle">7 款真免费 · 不卖数据 · 国内可用性实测</text>
+
+  <g font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">
+    <rect x="130" y="310" width="300" height="130" rx="14" fill="#14532d" stroke="#22c55e" stroke-width="2"/>
+    <text x="280" y="350" font-size="19" font-weight="700" fill="#86efac">🥇 MirrorSpeed</text>
+    <text x="280" y="382" font-size="16" fill="#4ade80">免费不限流量</text>
+    <text x="280" y="410" font-size="14" fill="#86efac">零配置 · 国内可用</text>
+
+    <rect x="450" y="310" width="300" height="130" rx="14" fill="#1e3a8a" stroke="#3b82f6" stroke-width="2"/>
+    <text x="600" y="350" font-size="19" font-weight="700" fill="#93c5fd">🥈 AirLane</text>
+    <text x="600" y="382" font-size="16" fill="#60a5fa">匿名模式免费配额</text>
+    <text x="600" y="410" font-size="14" fill="#93c5fd">全协议客户端 · 资源池兜底</text>
+
+    <rect x="770" y="310" width="300" height="130" rx="14" fill="#334155" stroke="#475569" stroke-width="1.5"/>
+    <text x="920" y="350" font-size="19" font-weight="700" fill="#94a3b8">🥉 ProtonVPN Free</text>
+    <text x="920" y="382" font-size="16" fill="#94a3b8">不限流量但限速</text>
+    <text x="920" y="410" font-size="14" fill="#64748b">国内基本不可用</text>
+  </g>
+
+  <text x="600" y="490" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#f59e0b" text-anchor="middle">免费 VPN 第一原则：不收费的产品，往往你就是产品 —— 这份榜只收可信的</text>
+  <text x="600" y="545" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#64748b" text-anchor="middle">airlane.cloud</text>
+</svg>
