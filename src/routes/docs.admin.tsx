@@ -80,7 +80,7 @@ function DocsAdmin() {
       <div className="max-w-lg">
         <h1 className="font-display text-2xl">你还不是文档管理员</h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          如果这是全新的站点，第一个认领的账号会成为管理员；之后需要现有管理员为你开通。
+          管理权限仅限站点所有者账号，暂不对外开放申请。
         </p>
         <button
           onClick={async () => {
@@ -90,7 +90,7 @@ function DocsAdmin() {
                 toast.success("已成为文档管理员");
                 qc.invalidateQueries({ queryKey: ["docs_is_admin"] });
               } else {
-                toast.error("已有管理员，请联系管理员开通权限");
+                toast.error("该账号无管理员权限");
               }
             } catch {
               toast.error("操作失败，请重试");

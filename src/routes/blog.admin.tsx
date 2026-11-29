@@ -92,7 +92,7 @@ function BlogAdmin() {
       <div className="max-w-lg">
         <h1 className="font-display text-2xl">你还不是内容管理员</h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          请先在帮助中心的编辑页认领管理员，或让现有管理员为你开通权限。
+          管理权限仅限站点所有者账号，暂不对外开放申请。
         </p>
         <Link to="/docs/admin" className="mt-4 inline-block text-brand hover:underline">
           前往帮助中心编辑页
