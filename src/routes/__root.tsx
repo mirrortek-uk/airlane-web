@@ -20,12 +20,12 @@ import { supabase } from "@/integrations/supabase/client";
 const GA_ID =
   (import.meta.env["VITE_GA_MEASUREMENT_ID"] as string | undefined) ||
   (typeof process !== "undefined" ? process.env["VITE_GA_MEASUREMENT_ID"] : "") ||
-  "";
+  "G-Z48KK7JGBG";
 
 const GTM_ID =
   (import.meta.env["VITE_GTM_ID"] as string | undefined) ||
   (typeof process !== "undefined" ? process.env["VITE_GTM_ID"] : "") ||
-  "GTM-TQTMC5MX";
+  "";
 
 function NotFoundComponent() {
   return (
