@@ -13,10 +13,14 @@
 | 文章正文（中/英） | Supabase `blog_posts` 表 | Markdown 格式，通过 API 写入 |
 | 文章图片 | `public/blog-images/<slug>/` 目录 | SVG/PNG/JPG，随 Git 仓库存储在 GitHub |
 | 图片 CDN 分发 | jsDelivr CDN | 从 GitHub 仓库直接分发，不消耗 Vercel 带宽 |
-| SSR 元数据 | `src/routes/blog.$slug.tsx` 的 `POST_META` | 用于服务端渲染 `<head>` 标签 |
+| SSR 元数据 | 数据库 `title_*`/`summary_*` 字段 | `POST_META` 仅作旧文回退，**新文章无需添加** |
 | Sitemap | `src/routes/sitemap-blog[.]xml.ts`（动态生成） | **无需手动改文件**——sitemap 从 Supabase `blog_posts` 自动拉取，写入数据库即自动收录 |
-| LLMs 文本 | `public/llms.txt` 和 `public/llms-full.txt` | 供 AI 系统发现文章 |
+| RSS Feed | `src/routes/feed[.]xml.ts`（动态生成） | Media RSS，随发布自动收录 |
+| LLMs 文本 | `src/routes/llms[.]txt.ts`（动态生成）+ `public/llms-full.txt` | llms.txt 自动收录已上线文章；llms-full 手工精选 |
+| 排期发布 | `published_at` 字段 | 设为未来时间 = 定时自动上线（无 cron） |
 | 本地备份 | `post_<slug>_zh.md` 和 `post_<slug>_en.md` | 文章 Markdown 源文件备份 |
+
+> **批量生产管线**：90 篇规模的批量文章用 `blog_queue.py`（注册表 + 封面生成 + 排期入库 + status 检查），本文档描述单篇手动发布流程。管线用法见文件顶部 docstring 和 `python blog_queue.py` 帮助。
 
 ---
 
@@ -161,7 +165,24 @@ New-Item -ItemType Directory -Path "public\blog-images\what-is-quic" -Force
 
 - **图表/示意图**：使用 SVG（矢量、体积小、清晰度高）
 - **截图/照片**：使用 WebP 或 JPG（压缩率高）
-- **封面图**：建议 1200×630 像素（OG 标准尺寸）
+- **封面图**：1200×630，**SVG + PNG 双格式**（见下）
+
+### 封面图双格式约定（重要）
+
+每篇文章的封面需要同一设计的两个文件：
+
+| 文件 | 用途 |
+|------|------|
+| `cover.zh.svg` / `cover.en.svg` | 页面内联头图（矢量、清晰） |
+| `cover.zh.png` / `cover.en.png` | og:image、RSS media:content——**Google Discover/图片搜索不支持 SVG** |
+
+- 页面模板自动按语言选择封面（`cover_url` 存 `cover.zh.svg`，EN 页自动换 `cover.en.svg`，og:image 自动换 `.png`）
+- PNG 用 resvg 从 SVG 渲染（`tools/fonts/` 内有 Space Grotesk 字体）：
+  ```powershell
+  node -e "const {Resvg}=require('@resvg/resvg-js');const fs=require('fs');const f=fs.readdirSync('tools/fonts').map(x=>'tools/fonts/'+x);const r=new Resvg(fs.readFileSync('public/blog-images/<slug>/cover.en.svg','utf8'),{font:{fontFiles:f,loadSystemFonts:true}});fs.writeFileSync('public/blog-images/<slug>/cover.en.png',r.render().asPng())"
+  ```
+- **SVG 中文字必须 XML 转义**（`&`→`&amp;`，`<`→`&lt;`）——浏览器宽容但严格解析器（resvg、部分代理）会报错
+- **正文里不要再内嵌封面图**——模板已自动渲染 `cover_url` 头图，正文内嵌会显示双封面
 
 ### SVG 图表制作要点
 
@@ -214,8 +235,6 @@ New-Item -ItemType Directory -Path "public\blog-images\what-is-quic" -Force
 
 简短导语（1-2 段），说明文章主题和读者价值。
 
-![封面图](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/<slug>/cover.svg)
-
 ---
 
 ## 第一部分标题
@@ -240,6 +259,8 @@ New-Item -ItemType Directory -Path "public\blog-images\what-is-quic" -Force
 
 总结段落...
 ```
+
+> ⚠️ 不要在正文开头内嵌 `![封面图]`——页面模板已用 `cover_url` 自动渲染头图，内嵌会显示双封面。
 
 ---
 
@@ -281,11 +302,12 @@ $body = @{
   summary_en = "English summary (1-2 sentences, for SEO meta description)"
   body_zh = $zhBody
   body_en = $enBody
-  cover_url = "$cdnBase/cover.svg"
+  cover_url = "$cdnBase/cover.zh.svg"
+  # 存 zh 路径即可——EN 页自动换 cover.en.svg，og:image 自动换 .png
   tags = @("tag1", "tag2", "tag3")
   published = $true
-  # ⚠️ 必须用当前时间，不要手填旧日期——列表按 published_at 倒序，
-  # 填旧日期会让新文章沉底，不会出现在"最新文章"前列
+  # 立即发布=当前时间；定时发布=未来时间（如次日美东午夜 "2026-12-02T05:00:00Z"）
+  # ⚠️ 不要填过去日期——列表按 published_at 倒序，旧日期会让文章沉底
   published_at = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
 } | ConvertTo-Json -Depth 3
 
@@ -305,7 +327,7 @@ $resp | ConvertTo-Json -Depth 3
 | `summary_en` | string | 英文摘要（SEO description） |
 | `body_zh` | string | 中文正文 Markdown |
 | `body_en` | string | 英文正文 Markdown |
-| `cover_url` | string | 封面图 jsDelivr CDN URL |
+| `cover_url` | string | 封面 jsDelivr URL，存 `cover.zh.svg` 即可（EN/PNG 自动派生） |
 | `tags` | string[] | 标签数组。建议包含一个 section 标签（`guides`/`comparisons`/`industry`/`airlane`，见 `src/lib/blog-taxonomy.ts`），否则博客列表里该文章显示 "—" 无分类 |
 | `published` | boolean | 是否发布 |
 | `published_at` | string | 发布时间 ISO 8601 格式 |
@@ -321,48 +343,35 @@ $resp | ConvertTo-Json -Depth 3
 
 ---
 
-## 步骤 6：添加 SSR 元数据
+## 步骤 6：SSR 元数据（无需操作）
 
-编辑 `src/routes/blog.$slug.tsx`，在 `POST_META` 对象中添加新文章的元数据。
+`<head>` 元数据现在直接读数据库 `title_*`/`summary_*` 字段（`blog.$slug.tsx` 和 `en.blog.$slug.tsx` 的 `head()` 里 DB 字段优先）。`POST_META` 只作为少数旧硬编码文章的回退——**新文章不需要添加任何代码**。
 
-```typescript
-export const POST_META: Record<string, { title_zh: string; title_en: string; summary_zh: string; summary_en: string }> = {
-  // ... 已有文章 ...
+## 步骤 6.5：排期发布（可选）
 
-  "<slug>": {
-    title_zh: "中文标题",
-    title_en: "English Title",
-    summary_zh: "中文摘要",
-    summary_en: "English summary",
-  },
-};
-```
+`published_at` 设为未来时间 = 定时自动上线，**无任何 cron 依赖**：
 
-### 为什么要这一步
-
-`POST_META` 用于服务端渲染（SSR）时生成 `<head>` 中的 `<title>`、`<meta description>`、Open Graph、Twitter Card 等标签。如果不添加，爬虫和 AI 在首次抓取时只能看到 fallback 的默认标题（`<slug> | AirLane 博客`），不利于 SEO。
+- `fetchPosts`/`fetchPostBySlug` 已内置 `published_at <= now` 过滤——未到期文章在列表、详情（404）、首页、sitemap、llms.txt、feed.xml 全部不可见，到点自动出现
+- `/blog/admin` 后台可见完整排期：`排期中 · MM-DD` 徽标 + `发布时间` 字段可直接改排期顺序
+- 美东午夜上线 = `published_at` 填当日 `05:00 UTC`（夏令时 `04:00`）
 
 ---
 
-## 步骤 7：Sitemap（无需操作）
+## 步骤 7：Sitemap / llms.txt / RSS（全部自动收录，无需操作）
 
-`sitemap-blog.xml` 是动态路由（`src/routes/sitemap-blog[.]xml.ts`），服务端直接从 Supabase `blog_posts` 表生成 URL 列表。文章写入数据库后自动出现在 sitemap，**不需要修改任何文件**。
+以下三个渠道都是动态路由，从 Supabase `blog_posts` 直接生成，文章入库并到期后**自动收录，不需要修改任何文件**：
 
----
+| 渠道 | 路由 | 说明 |
+|------|------|------|
+| Sitemap | `src/routes/sitemap-blog[.]xml.ts` | hreflang 双语 URL 对 |
+| llms.txt | `src/routes/llms[.]txt.ts` | Blog 段动态列出已上线文章 |
+| RSS | `src/routes/feed[.]xml.ts` | Media RSS，含 PNG 封面 |
 
-## 步骤 8：更新 llms.txt
+排期文章（`published_at` 未来）在三者中同样隐藏，到点自动出现。
 
-编辑 `public/llms.txt`，在 `## Blog` 部分添加新文章的摘要链接。
+## 步骤 8：llms-full.txt（可选，手工精选）
 
-```markdown
-- [文章标题](https://www.airlane.cloud/blog/<slug>): 一句话描述文章内容
-```
-
----
-
-## 步骤 9：更新 llms-full.txt
-
-编辑 `public/llms-full.txt`，在文件末尾添加新文章的详细摘要。
+`public/llms-full.txt` 仍是手工维护的**精选摘要版**——它不是全量索引（90 篇全放太大），只收录最有代表性的文章全文摘要。重要文章可在末尾追加：
 
 ```markdown
 ---
@@ -375,7 +384,7 @@ export const POST_META: Record<string, { title_zh: string; title_en: string; sum
 
 ---
 
-## 步骤 10：构建并验证
+## 步骤 9：构建并验证
 
 ```powershell
 cd D:\projects\airlane-web
@@ -392,19 +401,16 @@ npm run build
 
 ---
 
-## 步骤 11：提交并推送
+## 步骤 10：提交并推送
 
 ```powershell
 cd D:\projects\airlane-web
 
-# 暂存文件（注意 $slug 在 PowerShell 中需要用单引号包裹含 $ 的文件名）
+# 暂存文件（sitemap/llms.txt/feed 都是动态路由，无需提交）
 git add "public/blog-images/<slug>/" `
-  "public/sitemap-blog.xml" `
-  "public/llms.txt" `
-  "public/llms-full.txt" `
-  "src/routes/blog.`$slug.tsx" `
   "post_<slug>_zh.md" `
   "post_<slug>_en.md"
+# 若更新了 llms-full.txt 精选，也一并 add public/llms-full.txt
 
 # 写入 commit message
 @'
@@ -413,8 +419,7 @@ Publish blog post: 文章标题
 - New blog post (zh + en): 简要描述
 - Includes N images/diagrams: 列出图片
 - Images served via jsDelivr CDN from GitHub
-- Add POST_META entry for SSR head metadata
-- Update sitemap-blog.xml, llms.txt, llms-full.txt
+- Cover: SVG inline + PNG for og:image/feed
 
 Generated with [Devin](https://devin.ai)
 
@@ -434,7 +439,7 @@ git push origin main
 
 ---
 
-## 步骤 12：验证部署
+## 步骤 11：验证部署
 
 1. 等待 Vercel 部署完成（通常 1-2 分钟）
 2. 访问以下 URL 确认文章正常显示：
@@ -455,16 +460,16 @@ git push origin main
 
 ```
 public/blog-images/<slug>/              # 新建：图片目录（存储在 GitHub，通过 jsDelivr CDN 分发）
-  ├── cover.svg                         # 新建：封面图
-  ├── diagram1.svg                       # 新建：示意图
+  ├── cover.zh.svg + cover.en.svg        # 新建：双语言封面（内联显示用）
+  ├── cover.zh.png + cover.en.png        # 新建：PNG 孪生（og:image/feed 用，resvg 渲染）
+  ├── diagram1.svg                       # 可选：示意图
   └── ...
-（sitemap 动态生成，无需改文件）
-public/llms.txt                         # 修改：添加摘要链接
-public/llms-full.txt                    # 修改：添加详细摘要
-src/routes/blog.$slug.tsx               # 修改：添加 POST_META 条目
 post_<slug>_zh.md                       # 新建：中文 Markdown 备份
 post_<slug>_en.md                       # 新建：英文 Markdown 备份
+public/llms-full.txt                    # 可选：追加精选摘要
 ```
+
+无需改动：`sitemap-blog.xml`、`llms.txt`、`feed.xml`（动态路由）、`POST_META`（DB 字段优先）。
 
 Supabase 数据库：
 ```
@@ -514,11 +519,18 @@ Invoke-RestMethod -Uri "$supabaseUrl/rest/v1/blog_posts?slug=eq.<slug>" `
    ```powershell
    Invoke-RestMethod -Uri "$supabaseUrl/rest/v1/blog_posts?slug=eq.<slug>" -Method Delete -Headers $headers
    ```
-2. 从 `POST_META` 中删除对应条目
-3. 从 `sitemap-blog.xml`、`llms.txt`、`llms-full.txt` 中删除对应条目
+   （sitemap/llms.txt/feed 自动随之移除，无需操作）
+2. 从 `POST_META` 中删除对应条目（仅旧文章有）
+3. 从 `llms-full.txt` 中删除对应精选摘要（如有）
 4. 删除 `public/blog-images/<slug>/` 目录
 5. 删除 `post_<slug>_zh.md` 和 `post_<slug>_en.md`
 6. 提交并推送
+
+### Q: published_at 填什么时间？
+
+- **立即发布**：填当前 UTC 时间
+- **定时发布**：填未来时间（美东午夜 = 当日 `05:00 UTC`）——文章到点自动上线，后台 `/blog/admin` 显示 `排期中` 徽标
+- ⚠️ 不要填过去日期——列表按 published_at 倒序，旧日期会让文章沉底
 
 ### Q: 软件安装包也可以用 jsDelivr 分发吗？
 
@@ -555,19 +567,16 @@ $headers = @{ "apikey"=$serviceKey; "Authorization"="Bearer $serviceKey"; "Conte
 $zhBody = Get-Content "post_what-is-quic_zh.md" -Raw
 $enBody = Get-Content "post_what-is-quic_en.md" -Raw
 $cdnBase = "https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic"
-$body = @{ slug="what-is-quic"; title_zh="什么是 QUIC？..."; title_en="What is QUIC?..."; summary_zh="..."; summary_en="..."; body_zh=$zhBody; body_en=$enBody; cover_url="$cdnBase/cover.svg"; tags=@("quic","hysteria2","tuic"); published=$true; published_at="2026-09-06T10:00:00Z" } | ConvertTo-Json -Depth 3
+$body = @{ slug="what-is-quic"; title_zh="什么是 QUIC？..."; title_en="What is QUIC?..."; summary_zh="..."; summary_en="..."; body_zh=$zhBody; body_en=$enBody; cover_url="$cdnBase/cover.zh.svg"; tags=@("quic","hysteria2","tuic"); published=$true; published_at="2026-09-06T10:00:00Z" } | ConvertTo-Json -Depth 3
 Invoke-RestMethod -Uri "$supabaseUrl/rest/v1/blog_posts" -Method Post -Headers $headers -Body $body
 
-# 5. 编辑 src/routes/blog.$slug.tsx — 添加 POST_META 条目
-# 6. 编辑 public/sitemap-blog.xml — 添加 URL
-# 7. 编辑 public/llms.txt — 添加摘要链接
-# 8. 编辑 public/llms-full.txt — 添加详细摘要
+# 5. （无需操作）sitemap/llms.txt/feed.xml 动态路由自动收录；POST_META 不再需要
 
-# 9. 构建
+# 6. 构建
 npm run build
 
-# 10. 提交并推送
-git add 'public/blog-images/what-is-quic/' public/sitemap-blog.xml public/llms.txt public/llms-full.txt 'src/routes/blog.$slug.tsx' post_what-is-quic_zh.md post_what-is-quic_en.md
+# 7. 提交并推送
+git add 'public/blog-images/what-is-quic/' post_what-is-quic_zh.md post_what-is-quic_en.md
 git commit -m "Publish blog post: What is QUIC?"
 git push origin main
 ```
