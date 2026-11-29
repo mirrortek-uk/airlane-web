@@ -2,8 +2,6 @@
 
 公共 Wi-Fi 的本质风险：**你和一堆陌生人在同一个局域网里**。咖啡馆、机场、酒店的免费热点上，你的未加密流量对同网任何人都是可嗅探的明文——VPN 加密隧道是把这个风险直接归零的最简单手段。
 
-![Public Wi-Fi Security](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/public-wifi-security-vpn/cover.zh.svg)
-
 ---
 
 ## 公共 Wi-Fi 上的真实攻击

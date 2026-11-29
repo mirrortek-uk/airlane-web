@@ -2,8 +2,6 @@
 
 Proxy load balancing is **spreading traffic across multiple nodes** — not "pick the fastest one", but "use several simultaneously, sharing the total load". It's failover's sibling: failover is "one dies, switch to next"; load balancing is "everyone works together".
 
-![Proxy Load Balancing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-load-balancing/cover.en.svg)
-
 ---
 
 ## failover vs load balancing vs urltest

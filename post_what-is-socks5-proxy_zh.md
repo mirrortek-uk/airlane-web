@@ -2,8 +2,6 @@
 
 SOCKS5 是最流行的通用代理协议：**它不关心流量内容，只做"转发"**——把应用的数据包原样送到目标服务器再原样送回。支持 TCP 和 UDP，兼容任何应用层协议（HTTP、SMTP、P2P…），是"万能中间人"。
 
-![SOCKS5 Proxy](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-socks5-proxy/cover.zh.svg)
-
 ---
 
 ## SOCKS5 的核心特征

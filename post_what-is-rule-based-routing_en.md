@@ -2,8 +2,6 @@
 
 Rule-based routing is a proxy client's core capability — **it decides each connection's exit based on "the traffic's characteristics"**: domain is `google.com` → take the US node; `baidu.com` → direct; an ad domain → drop it outright. It turns the proxy from a global on/off switch into a per-flow scheduling system.
 
-![Rule-Based Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-rule-based-routing/cover.en.svg)
-
 ---
 
 ## Without rules: two extremes

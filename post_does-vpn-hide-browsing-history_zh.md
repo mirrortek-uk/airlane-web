@@ -2,8 +2,6 @@
 
 **部分能**——VPN 隐藏的是"传输过程中"的浏览记录（运营商、公司网管看不到你访问了什么），但藏不住你设备本地的记录（浏览器历史）和你在目标网站上留下的痕迹（登录状态下的行为）。分清"对谁隐藏"才能看清 VPN 的真实保护范围。
 
-![Does VPN Hide Browsing History](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/does-vpn-hide-browsing-history/cover.zh.svg)
-
 ---
 
 ## 对谁隐藏，对谁不隐藏

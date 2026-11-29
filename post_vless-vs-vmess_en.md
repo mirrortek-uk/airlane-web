@@ -2,8 +2,6 @@
 
 VMess is V2Ray's **authenticated, self-encrypting protocol** (2016); VLESS is its **slimmed-down evolution** (2020, from the Xray community) — it strips VMess's built-in encryption layer, keeps only auth, and delegates encryption to the outer TLS. One line: **VLESS = VMess minus its own encryption = lighter, faster, built for modern camouflage**.
 
-![VLESS vs VMess](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vless-vs-vmess/cover.en.svg)
-
 ---
 
 ## The core difference: where encryption lives

@@ -2,8 +2,6 @@
 
 Mesh VPN 和传统 VPN 是**两种根本不同的网络组织哲学**——传统 VPN 是"所有设备拨进一个中心网关"，Mesh VPN 是"设备间任意直连"。不是新旧替代关系，是**不同的场景最优解**——选错架构比选错产品代价大得多。
 
-![Mesh VPN vs Traditional VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/mesh-vpn-vs-traditional-vpn/cover.zh.svg)
-
 ---
 
 ## 架构对比

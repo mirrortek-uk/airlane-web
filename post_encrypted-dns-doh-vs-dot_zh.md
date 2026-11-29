@@ -2,8 +2,6 @@
 
 加密 DNS 是把 DNS 查询包在 TLS/HTTPS 里传输的协议——**传统 DNS 是明文 UDP（谁都能看、谁都能改），加密 DNS 让查询变成和 HTTPS 流量同级的密文**。两个主流方案：DoH（走 443 端口 HTTPS）和 DoT（走 853 端口专用 TLS）。
 
-![Encrypted DNS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/encrypted-dns-doh-vs-dot/cover.zh.svg)
-
 ---
 
 ## 为什么 DNS 需要加密
@@ -83,4 +81,4 @@ DoQ（DNS over QUIC）走 UDP+QUIC——性能更好（QUIC 的 0-RTT、多路�
 - **DoH 不是 VPN**：它只保护 DNS 这一环，流量内容本身没加密
 - 公共 DoH 服务器本身知道你的查询——选可信的提供商（Cloudflare/Quad9 的无日志承诺）
 
-相关阅读：[DNS 劫持](/blog/what-is-dns-hijacking) · [Fake-IP 模式](/blog/what-is-fake-ip-dns) · [什么是 DNS 泄漏](/blog/what-is-dns-leak)
+相关阅读：[DNS 劫持](/blog/dns-hijacking-explained) · [Fake-IP 模式](/blog/what-is-fake-ip-dns) · [什么是 DNS 泄漏](/blog/what-is-a-dns-leak)

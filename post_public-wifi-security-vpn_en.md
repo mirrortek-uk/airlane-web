@@ -2,8 +2,6 @@
 
 The fundamental risk of public Wi-Fi: **you're sharing a local network with strangers**. On café, airport, and hotel hotspots, your unencrypted traffic is sniffable plaintext to anyone on the same network — a VPN's encrypted tunnel is the simplest way to reduce that risk to zero.
 
-![Public Wi-Fi Security](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/public-wifi-security-vpn/cover.en.svg)
-
 ---
 
 ## Real attacks on public Wi-Fi

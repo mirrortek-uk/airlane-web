@@ -2,8 +2,6 @@
 
 sing-box 是 **SagerNet 团队开发的通用代理内核**：一个程序原生支持几十种协议（VLESS、Hysteria2、Trojan、Shadowsocks、WireGuard…），把"代理协议"从"选一个客户端"变成"改一行配置"。2023 年后成为多协议客户端的主流底层——AirLane 的内核就是它。
 
-![What Is sing-box](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-sing-box/cover.zh.svg)
-
 ---
 
 ## 定位：不是客户端，是"内核"

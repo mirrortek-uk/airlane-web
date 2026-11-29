@@ -2,8 +2,6 @@
 
 TUN 模式是代理客户端最彻底的流量接管方式——**建一块虚拟网卡，把整机所有流量都路由进代理栈**。应用完全不感知代理的存在，不"支持代理"的程序也能被接管。它是现代客户端（sing-box/Clash 系）的默认推荐模式。
 
-![TUN Mode](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-tun-mode/cover.zh.svg)
-
 ---
 
 ## 没有 TUN 时，代理怎么工作
@@ -76,4 +74,4 @@ TUN = **虚拟三层网络接口**。客户端向系统注册一块网卡：
 
 TUN 让"接管"从配置问题变成开关问题——这大概是近五年代理客户端体验上最大的进步。
 
-相关阅读：[sing-box 入站出站](/blog/sing-box-inbounds-outbounds) · [什么是代理客户端](/blog/what-is-proxy-client) · [什么是 TUN 接口](/blog/what-is-tun-interface)
+相关阅读：[sing-box 入站出站](/blog/sing-box-inbounds-outbounds) · [什么是代理客户端](/blog/what-is-a-proxy-client) · [什么是 TUN 接口](/blog/what-is-tun-interface)

@@ -2,8 +2,6 @@
 
 A transparent proxy = **an invisible, zero-config middleman** — traffic is intercepted and relayed at the network layer while your app believes it has a direct connection. "Transparent" doesn't mean privacy-protecting (quite the opposite) — it means **its existence is invisible to the client**.
 
-![Transparent Proxy](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-transparent-proxy/cover.en.svg)
-
 ---
 
 ## vs regular proxies

@@ -2,8 +2,6 @@
 
 DNS 劫持是**第三方篡改你的 DNS 查询结果**——你问 `google.com` 在哪，返回的却是别人控制的 IP。它和 DNS 污染是一对兄弟：污染给你错答案，劫持把你引向攻击者的目的地。代理客户端的 DNS 模块设计，大半就是为了对付它。
 
-![DNS Hijacking](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-hijacking-explained/cover.zh.svg)
-
 ---
 
 ## DNS 本来有多脆弱
@@ -91,4 +89,4 @@ TUN 模式下客户端拦截所有 DNS 查询（53 端口的 UDP）——不让�
 
 [AirLane](/download) 的 DNS 模块默认组合：TUN 接管 + Fake-IP + 分流解析 + DoH 直连兜底——四种手段叠起来，DNS 层在国内网络里基本是"无懈可击"的配置。
 
-相关阅读：[什么是 DNS 泄漏](/blog/what-is-dns-leak) · [Fake-IP 模式](/blog/what-is-fake-ip-dns) · [加密 DNS：DoH vs DoT](/blog/what-is-encrypted-dns-doh-vs-dot)
+相关阅读：[什么是 DNS 泄漏](/blog/what-is-a-dns-leak) · [Fake-IP 模式](/blog/what-is-fake-ip-dns) · [加密 DNS：DoH vs DoT](/blog/encrypted-dns-doh-vs-dot)

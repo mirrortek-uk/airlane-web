@@ -2,8 +2,6 @@
 
 VPNs are both mythologized and dismissed — "instant anonymity" and "VPNs are useless" are equally wrong. Here are the 10 most common misconceptions, cleared up one by one.
 
-![VPN Privacy Myths](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-privacy-myths/cover.en.svg)
-
 ---
 
 ## Myth 1: "A VPN makes me fully anonymous"

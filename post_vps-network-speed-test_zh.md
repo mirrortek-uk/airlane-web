@@ -2,8 +2,6 @@
 
 拿到 VPS 后**别急着当节点用**——先跑一套测速：延迟、带宽、丢包、路径四样全过一遍，才知道这台机器是"能跑"还是"废铁"。测速不用复杂工具，五个命令搞定。
 
-![VPS Network Speed Test](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vps-network-speed-test/cover.zh.svg)
-
 ---
 
 ## 测速的四个维度

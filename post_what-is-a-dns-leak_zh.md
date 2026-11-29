@@ -2,8 +2,6 @@
 
 DNS 泄漏 = **流量走了隧道，但域名查询还在裸奔**。你访问 google.com 的流量可能加密着，但"查询 google.com 对应哪个 IP"这个动作明文发给了运营商——等于你做的事全藏了，但你要去的目的地全暴露了。
 
-![DNS Leak](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-dns-leak/cover.zh.svg)
-
 ---
 
 ## 为什么会泄漏

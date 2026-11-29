@@ -2,8 +2,6 @@
 
 "这个节点快不快"是个比想象复杂的问题——延迟、带宽、抖动是三个独立维度，测法完全不同。这篇讲清楚代理测速的正确姿势：**测什么、用什么测、怎么解读**。
 
-![Speed Test Guide](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-speed-test-guide/cover.zh.svg)
-
 ---
 
 ## 先分清三个维度
@@ -149,4 +147,4 @@ YouTube 秒开只代表"首页带宽够"——**4K 视频实际拉起来才知�
 5. 跨目标测试（美国/日本/欧洲各试）→ 确认要去的方向 OK
 ```
 
-相关阅读：[延迟是什么](/blog/what-is-latency) · [抖动延迟丢包](/blog/proxy-latency-jitter-packet-loss) · [自动选节点](/blog/automatic-proxy-selection)
+相关阅读：[延迟是什么](/blog/what-is-network-latency) · [抖动延迟丢包](/blog/jitter-vs-latency-vs-packet-loss) · [自动选节点](/blog/automatic-proxy-selection)

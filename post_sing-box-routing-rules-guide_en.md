@@ -2,8 +2,6 @@
 
 sing-box's `route.rules` is the client's brain — **each rule = match conditions + outbound**. Hand-written JSON looks complex, but the pattern is fixed: know five match types + rule ordering + rule_set references, and you can express any split.
 
-![sing-box Routing Rules](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-routing-rules-guide/cover.en.svg)
-
 ---
 
 ## Basic rule structure

@@ -2,8 +2,6 @@
 
 **结论先行：新项目选 sing-box，存量生态用 Clash/mihomo。** Clash 系沉淀了十年的规则生态和用户习惯；sing-box 是架构更新的通用内核——协议更全、模型更统一，是 2027 年的技术方向。[AirLane](/download) 选它做内核就是这个判断的产物。
 
-![sing-box vs Clash](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-vs-clash-2027/cover.zh.svg)
-
 ---
 
 ## 逐维度对比

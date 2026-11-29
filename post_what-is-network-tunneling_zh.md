@@ -2,8 +2,6 @@
 
 网络隧道（tunneling）是**把一种协议的包封装进另一种协议里传输**的技术——你的原始包是"乘客"，隧道协议是"车厢"。VPN、代理、专线备份、IPv6 过渡——凡是"让流量看起来像别的东西"或"在不可达网络上走通"的技术，底层都是隧道。
 
-![Network Tunneling](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-tunneling/cover.zh.svg)
-
 ---
 
 ## 封装：隧道的本质

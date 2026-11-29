@@ -2,8 +2,6 @@
 
 **Verdict first: new projects pick sing-box; existing ecosystems stay on Clash/mihomo.** Clash carries a decade of rules ecosystem and user habits; sing-box is the newer-architecture universal core — broader protocols, unified model, the direction of 2027. It's the same judgment that made [AirLane](/en/download) pick it as its kernel.
 
-![sing-box vs Clash](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-vs-clash-2027/cover.en.svg)
-
 ---
 
 ## Head-to-head

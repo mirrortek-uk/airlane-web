@@ -2,8 +2,6 @@
 
 IP 地理查询就是拿一个 IP 反查"它在哪、属于谁、是什么类型"——国家、城市、ASN、ISP、是否数据中心/住宅。买 VPS、选代理节点、验证出口位置都靠这一步——**一个说自己是"美国节点"实际 ASN 在欧洲的 IP 能坑你一整天**。
 
-![IP Geolocation Lookup](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/ip-geolocation-lookup/cover.zh.svg)
-
 ---
 
 ## 查 IP 能拿到什么信息

@@ -2,8 +2,6 @@
 
 VPN（虚拟专用网络）在你设备和一台远程服务器之间建立加密隧道，让流量以该服务器的 IP 地址进入互联网。一句话：**你的真实 IP 被隐藏，传输内容被加密，外人只能看到「你在连一台服务器」，看不到你访问了什么。**
 
-![What Is a VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vpn/cover.zh.svg)
-
 ---
 
 ## 没有 VPN 时，谁在看着你的流量

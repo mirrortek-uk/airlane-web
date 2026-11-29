@@ -2,8 +2,6 @@
 
 DNS hijacking is when **a third party tampers with your DNS answers** — you ask where `google.com` lives and get back an IP controlled by someone else. It's a sibling of DNS poisoning: poisoning gives wrong answers, hijacking steers you toward an attacker's destination. Most of a proxy client's DNS module exists to defeat it.
 
-![DNS Hijacking](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-hijacking-explained/cover.en.svg)
-
 ---
 
 ## Why DNS is so fragile
@@ -91,4 +89,4 @@ Same node, badly-configured DNS means the client will:
 
 [AirLane](/en/download)'s DNS module defaults to: TUN takeover + Fake-IP + split resolution + DoH fallback — layered together, it's about as bulletproof as DNS gets on a censored network.
 
-Related: [DNS leaks](/en/blog/what-is-dns-leak) · [Fake-IP mode](/en/blog/what-is-fake-ip-dns) · [Encrypted DNS: DoH vs DoT](/en/blog/what-is-encrypted-dns-doh-vs-dot)
+Related: [DNS leaks](/en/blog/what-is-a-dns-leak) · [Fake-IP mode](/en/blog/what-is-fake-ip-dns) · [Encrypted DNS: DoH vs DoT](/en/blog/encrypted-dns-doh-vs-dot)

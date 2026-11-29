@@ -2,8 +2,6 @@
 
 Choosing a VPS comes down to six dimensions: **location, CPU, RAM, storage, bandwidth, price**. For proxy nodes the priorities are "location + bandwidth" — CPU/RAM needs are tiny (proxying is I/O-bound, not compute-bound); location sets latency, bandwidth sets speed. Here's each dimension broken down for the proxy use case.
 
-![How to Choose a VPS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-choose-a-vps/cover.en.svg)
-
 ---
 
 ## The six-dimension framework

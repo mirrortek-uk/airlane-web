@@ -2,8 +2,6 @@
 
 DNS 和路由问题是代理客户端最隐形的故障源——表面症状是"慢"或"部分网站打不开"，实际是 DNS 分流错或路由规则误配。这篇给一个系统的排查法：**先看 DNS，再看路由，再看规则**。
 
-![DNS Troubleshooting](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-dns-troubleshooting/cover.zh.svg)
-
 ---
 
 ## 症状分类

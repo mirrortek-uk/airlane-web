@@ -2,8 +2,6 @@
 
 专属 IP 是"这个 IP 只有你一个人用"，共享 IP 是"一批用户共用一个 IP"。**专属 IP 买身份稳定性、共享 IP 买便宜**——各自的代价完全不同。
 
-![Dedicated vs Shared IP](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dedicated-ip-vs-shared-ip/cover.zh.svg)
-
 ---
 
 ## 对比

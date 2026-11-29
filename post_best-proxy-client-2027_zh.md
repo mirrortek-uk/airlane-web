@@ -2,8 +2,6 @@
 
 到 2027 年，代理客户端的选择已经不是"哪个能用"而是"哪个适合你的需求"。这篇对比主流选项，给出按场景的选择建议——**基于真实的技术差异，不是营销话术**。
 
-![Best Proxy Client 2027](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/best-proxy-client-2027/cover.zh.svg)
-
 ---
 
 ## 先分清两类客户端
@@ -174,4 +172,4 @@ A：OpenWrt 可以装 sing-box/mihomo——全家设备走代理不用每个都�
 **Q：客户端会影响速度吗？**
 A：内核本身有差异但不大——主要差异在节点选择和路由配置，不在客户端品牌。
 
-相关阅读：[sing-box vs Clash](/blog/sing-box-vs-clash) · [代理客户端是什么](/blog/what-is-proxy-client) · [多协议客户端](/blog/multi-protocol-proxy-clients)
+相关阅读：[sing-box vs Clash](/blog/sing-box-vs-clash-2027) · [代理客户端是什么](/blog/what-is-a-proxy-client) · [多协议客户端](/blog/multi-protocol-proxy-client)

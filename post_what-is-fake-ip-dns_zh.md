@@ -2,8 +2,6 @@
 
 Fake-IP 是代理客户端的一种 DNS 应答策略——**对所有 DNS 查询立即返回假 IP（`198.18.0.0/16` 段），同时记住"假 IP ↔ 域名"映射；应用连假 IP 时客户端查表还原域名再分流**。它把"解析"变成了"路由钩子"，DNS 延迟归零且分流精准到域名。
 
-![Fake-IP DNS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-fake-ip-dns/cover.zh.svg)
-
 ---
 
 ## 它解决的问题
@@ -84,4 +82,4 @@ Clash 系的另一种模式：
 
 Fake-IP 是"看起来最黑科技、用起来最无感"的特性——开了之后 DNS 问题基本从这个客户端消失。
 
-相关阅读：[DNS 劫持与客户端 DNS](/blog/what-is-dns-hijacking) · [TUN 模式](/blog/what-is-tun-mode) · [什么是 DNS 泄漏](/blog/what-is-dns-leak)
+相关阅读：[DNS 劫持与客户端 DNS](/blog/dns-hijacking-explained) · [TUN 模式](/blog/what-is-tun-mode) · [什么是 DNS 泄漏](/blog/what-is-a-dns-leak)

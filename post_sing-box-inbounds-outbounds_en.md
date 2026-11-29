@@ -2,8 +2,6 @@
 
 sing-box's pipeline has exactly three parts: **inbound (where traffic enters) → route (how it splits) → outbound (where it exits)**. Inbounds are the "entry doors", outbounds are the "destinations" — every config is permutations of these two endpoints.
 
-![sing-box Inbounds & Outbounds](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-inbounds-outbounds/cover.en.svg)
-
 ---
 
 ## inbound: the entry doors

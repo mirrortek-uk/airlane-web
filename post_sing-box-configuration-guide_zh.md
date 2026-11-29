@@ -2,8 +2,6 @@
 
 sing-box 用 JSON 配置，核心就三块：**inbound（流量从哪进）、route（怎么分）、outbound（往哪发）**。理解这个管道模型，90% 的配置都能看懂。
 
-![sing-box Configuration](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-configuration-guide/cover.zh.svg)
-
 ---
 
 ## 最小可用配置

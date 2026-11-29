@@ -2,8 +2,6 @@
 
 核心区别一句话：**HTTP 代理"看得懂"HTTP 流量（能读能改），SOCKS5 是"看不见内容"的通用转发**。看懂带来能力（缓存、改头、过滤），看不见带来通用性（任何协议、UDP）。
 
-![HTTP vs SOCKS5](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/http-proxy-vs-socks5/cover.zh.svg)
-
 ---
 
 ## 逐维度对比

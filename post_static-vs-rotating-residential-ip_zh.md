@@ -2,8 +2,6 @@
 
 住宅 IP 服务的两种基本形态——**静态住宅 IP 是"这个 IP 长期属于你"**（固定身份），**旋转住宅 IP 是"每次请求/定时换 IP"**（海量匿名）。选择标准就一个：**你要"稳定身份"还是"广泛分布"**。
 
-![Static vs Rotating](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/static-vs-rotating-residential-ip/cover.zh.svg)
-
 ---
 
 ## 对比

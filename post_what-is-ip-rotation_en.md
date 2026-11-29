@@ -2,8 +2,6 @@
 
 IP rotation is **the mechanism of automatically switching exit IPs by policy** — a new IP per request, per 10-minute window, or per session. It's the core operational mode of IP pools, turning "many identities" from theory into practice.
 
-![IP Rotation](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-ip-rotation/cover.en.svg)
-
 ---
 
 ## Why rotate IPs at all

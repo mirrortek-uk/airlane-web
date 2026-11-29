@@ -2,8 +2,6 @@
 
 住宅 IP（residential IP）是**ISP 分配给家庭宽带用户的公网 IP**——互联网服务看到的是"一个普通家庭用户在上网"，而不是"一台数据中心服务器"。它是 PoolVIP 这类服务的核心产品形态，也是"需要看起来像个真人"场景的必需品。
 
-![Residential IP](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-residential-ip/cover.zh.svg)
-
 ---
 
 ## IP 世界的三个阶层

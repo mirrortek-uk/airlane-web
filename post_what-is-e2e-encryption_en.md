@@ -2,8 +2,6 @@
 
 End-to-end encryption (E2EE) is the model where **only the two communicating ends can read the data** — encrypted on the sender's device, decrypted only on the recipient's; **every middle point (servers, carriers, proxies) sees ciphertext**. It's the highest standard for private communication, and explains "why I still need HTTPS even with a proxy".
 
-![E2E Encryption](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-e2e-encryption/cover.en.svg)
-
 ---
 
 ## E2EE vs transport encryption vs link encryption

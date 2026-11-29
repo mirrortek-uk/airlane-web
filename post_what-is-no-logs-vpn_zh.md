@@ -2,8 +2,6 @@
 
 无日志（no-logs）指 VPN 提供商承诺**不记录你的活动数据**：访问了哪些网站、传输了什么内容、连接的具体时间。它是把"信任 VPN 提供商"这个无法回避的前提压到最低的机制——提供商想看也看不到，因为根本没存。
 
-![What Is a No-Logs VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-no-logs-vpn/cover.zh.svg)
-
 ---
 
 ## "日志"到底指什么

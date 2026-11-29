@@ -2,8 +2,6 @@
 
 DNS routing is the policy of **dispatching DNS queries to different resolvers by domain characteristics** — `google.com` resolves via the proxy or Cloudflare DoH, `baidu.com` via Ali DNS direct, ad domains get `0.0.0.0` straight back. It's the core of a proxy client's DNS module — deciding "who answers each domain's question".
 
-![DNS Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-dns-routing/cover.en.svg)
-
 ---
 
 ## Why DNS needs "routing" too

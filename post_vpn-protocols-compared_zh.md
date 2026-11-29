@@ -2,8 +2,6 @@
 
 **2027 年的答案：WireGuard 是绝大多数场景的最优解**——速度最快、代码最少、最易审计。OpenVPN 是兼容性兜底，IKEv2 是移动端备选。但如果你在网络审查环境，这三个传统协议都不够用，需要伪装型代理协议。
 
-![VPN Protocols Compared](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-protocols-compared/cover.zh.svg)
-
 ---
 
 ## 三协议对比

@@ -2,8 +2,6 @@
 
 VPN 加密的本质是**两段式加密**：先用公钥密码学安全地交换一个临时密钥，再用对称加密高速加密全部流量。这就是为什么 VPN 既能防窃听又不至于拖慢速度。
 
-![How VPN Encryption Works](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-vpn-encryption-works/cover.zh.svg)
-
 ---
 
 ## 两类加密，分工不同

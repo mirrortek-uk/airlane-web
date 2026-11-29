@@ -2,8 +2,6 @@
 
 IP 池是**一批可轮换使用的 IP 地址的集合**——不是你有一个 IP，而是你有一个"几千几万个 IP 的弹药库"，按策略取用。它是住宅代理服务的核心产品形态，也是"为什么爬虫不会被一个 IP 的封禁打死"的工程答案。
 
-![IP Pool](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-ip-pool/cover.zh.svg)
-
 ---
 
 ## 单 IP vs IP 池

@@ -2,8 +2,6 @@
 
 A residential IP is **the public IP an ISP assigns to a home broadband customer** — to internet services it looks like "an ordinary household browsing", not "a datacenter server". It's the core product of services like PoolVIP, and a necessity wherever "looking like a real human" matters.
 
-![Residential IP](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-residential-ip/cover.en.svg)
-
 ---
 
 ## The three IP castes

@@ -2,8 +2,6 @@
 
 sing-box 的管道模型就三段：**inbound（流量从哪进）→ route（怎么分）→ outbound（往哪发）**。入站是"接入口"，出站是"目的地"——所有配置都是围绕这两个端点做排列组合。
 
-![sing-box Inbounds & Outbounds](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-inbounds-outbounds/cover.zh.svg)
-
 ---
 
 ## inbound：流量入口

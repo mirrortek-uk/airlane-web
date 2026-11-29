@@ -2,8 +2,6 @@
 
 延迟（latency）是**数据包从源到目的所花的时间**，通常以毫秒（ms）计。`ping google.com` 显示的 `time=45ms` 就是延迟——一个包去那边再回来要 45 毫秒。它决定了网络的"反应速度"，和带宽一起构成体验的两个维度。
 
-![Network Latency](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-latency/cover.zh.svg)
-
 ---
 
 ## 延迟 vs 带宽：两个不同维度
@@ -96,4 +94,4 @@ RTT = 去程 + 回程
 
 延迟是物理约束，但**调度能在约束内做最优**——选近节点、选好协议、少绕路。
 
-相关阅读：[抖动 vs 延迟 vs 丢包](/blog/jitter-vs-latency-vs-packet-loss) · [怎么测节点延迟](/blog/proxy-speed-test) · [自动选节点](/blog/automatic-proxy-selection)
+相关阅读：[抖动 vs 延迟 vs 丢包](/blog/jitter-vs-latency-vs-packet-loss) · [怎么测节点延迟](/blog/proxy-speed-test-guide) · [自动选节点](/blog/automatic-proxy-selection)

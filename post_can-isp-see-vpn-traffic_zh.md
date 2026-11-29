@@ -2,8 +2,6 @@
 
 **能看到"你在用 VPN"，看不到"你在干什么"**。运营商能看到你和 VPN 服务器之间加密流量的存在、大小、时间，甚至能从特征认出这是 VPN 流量——但隧道里装了什么、最终去了哪些网站，他们看不到。
 
-![Can ISP See VPN Traffic](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/can-isp-see-vpn-traffic/cover.zh.svg)
-
 ---
 
 ## 运营商能看到的

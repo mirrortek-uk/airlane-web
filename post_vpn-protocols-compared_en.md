@@ -2,8 +2,6 @@
 
 **The 2027 answer: WireGuard is the best choice for most scenarios** — fastest, smallest codebase, most auditable. OpenVPN is the compatibility fallback; IKEv2 is the mobile alternative. But in censored networks none of the three suffices — you need camouflage proxy protocols instead.
 
-![VPN Protocols Compared](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-protocols-compared/cover.en.svg)
-
 ---
 
 ## Head-to-head

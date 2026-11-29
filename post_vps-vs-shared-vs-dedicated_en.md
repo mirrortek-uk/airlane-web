@@ -2,8 +2,6 @@
 
 Three hosting forms, three resource philosophies — **shared hosting is a hostel bunk (crowded, cheap), a VPS is a partitioned apartment (private-ish, shared building), dedicated is the whole villa (all yours)**. Pick wrong and you either waste money or can't run anything.
 
-![VPS vs Shared vs Dedicated](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vps-vs-shared-vs-dedicated/cover.en.svg)
-
 ---
 
 ## Quick comparison

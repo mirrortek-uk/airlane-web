@@ -2,8 +2,6 @@
 
 选 VPS 看六个维度：**位置、CPU、内存、存储、带宽、价格**。代理场景的核心是"位置 + 带宽"——CPU/内存要求极低（代理是 IO 密集型不是计算密集型），位置决定延迟，带宽决定能跑多快。这篇按代理节点需求拆每个维度。
 
-![How to Choose a VPS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-choose-a-vps/cover.zh.svg)
-
 ---
 
 ## 六维决策框架

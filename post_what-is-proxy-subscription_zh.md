@@ -2,8 +2,6 @@
 
 代理订阅是"**一键更新节点列表的机制**"——机场给你一个订阅链接，客户端定期拉取，节点更新/失效自动同步，不用手动一个个填服务器。它是"机场模式"的核心交互约定。
 
-![What is a Proxy Subscription](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-proxy-subscription/cover.zh.svg)
-
 ---
 
 ## 订阅解决什么问题

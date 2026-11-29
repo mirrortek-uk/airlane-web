@@ -2,8 +2,6 @@
 
 故障转移路由（failover routing）是**主路径失效时自动切到备用路径**的机制——节点 A 挂了，流量无缝切到节点 B，用户感知不到中断。它是"节点会死"这个现实的产品级解法：不追求"节点不死"，追求"死了也不影响你"。
 
-![Failover Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-failover-routing/cover.zh.svg)
-
 ---
 
 ## 为什么需要 failover

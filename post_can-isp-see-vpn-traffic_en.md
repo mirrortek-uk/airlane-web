@@ -2,8 +2,6 @@
 
 **They can see "you're using a VPN" — not "what you're doing"**. Your ISP can observe encrypted traffic between you and the VPN server, its size and timing, and often recognize VPN fingerprints — but what travels inside the tunnel and where it ultimately goes stays invisible.
 
-![Can ISP See VPN Traffic](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/can-isp-see-vpn-traffic/cover.en.svg)
-
 ---
 
 ## What your ISP can see

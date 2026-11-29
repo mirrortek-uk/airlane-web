@@ -2,8 +2,6 @@
 
 自动选节点（automatic proxy selection）是客户端**代替你挑节点**的机制——不用手动一个个试，它按延迟/带宽/健康状态自动挑当前最优。最常见的实现是 sing-box 的 `urltest` 和 Clash 的 `url-test`/`fallback` 组策略。它把"选节点"从人肉工作变成后台服务。
 
-![Automatic Proxy Selection](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/automatic-proxy-selection/cover.zh.svg)
-
 ---
 
 ## 手动 vs 自动选节点

@@ -2,8 +2,6 @@
 
 **会，但幅度可大可小**——加密开销通常 <5%，真正的减速来自服务器距离、节点拥挤和运营商对代理流量的限速。选近节点 + WireGuard + 付费带宽，减速可以压到基本无感；选错节点或免费拥挤时段，减速可以到 50% 以上。
 
-![Does VPN Slow Internet](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/does-vpn-slow-internet/cover.zh.svg)
-
 ---
 
 ## 减速的四个来源

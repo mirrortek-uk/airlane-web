@@ -2,8 +2,6 @@
 
 TUN (network TUNnel) is a **virtual layer-3 network interface** provided by the OS — a "network card that doesn't exist". The kernel drops IP packets into it for a user-space program to read; packets the program writes back are treated as received. It's the underlying primitive behind TUN mode, VPN clients, and WireGuard.
 
-![TUN Interface](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-tun-interface/cover.en.svg)
-
 ---
 
 ## TUN vs TAP vs physical NICs

@@ -2,8 +2,6 @@
 
 VPN encryption is fundamentally **two-stage**: public-key cryptography securely exchanges a temporary key, then symmetric encryption carries all traffic at high speed. That's why VPNs can be both eavesdrop-proof and fast.
 
-![How VPN Encryption Works](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-vpn-encryption-works/cover.en.svg)
-
 ---
 
 ## Two kinds of encryption, two jobs

@@ -2,8 +2,6 @@
 
 Mesh VPN and traditional VPN are **two fundamentally different network organization philosophies** — traditional VPN is "every device dials into a central gateway", mesh VPN is "devices connect to each other directly". Not an old/new replacement — **different optimal answers for different scenarios**. Picking the wrong architecture costs more than picking the wrong product.
 
-![Mesh VPN vs Traditional VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/mesh-vpn-vs-traditional-vpn/cover.en.svg)
-
 ---
 
 ## Architecture comparison

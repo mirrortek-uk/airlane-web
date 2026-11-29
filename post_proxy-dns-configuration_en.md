@@ -2,8 +2,6 @@
 
 A proxy client's DNS config decides "where each domain gets resolved" — get it wrong and you get poisoned answers, leaked queries, or suboptimal CDN IPs. Modern clients (sing-box/AirLane) break DNS into four elements: **takeover, resolvers, routing, Fake-IP**. Configure these right and you're set.
 
-![Proxy DNS Configuration](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-dns-configuration/cover.en.svg)
-
 ---
 
 ## The four DNS elements

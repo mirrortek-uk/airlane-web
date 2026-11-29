@@ -2,8 +2,6 @@
 
 IP 信誉是**这个 IP 地址的"历史信用记录"**——有没有被用于发垃圾邮件、扫描、滥注册、刷量——决定了目标服务对这个 IP 的态度。同一个 IP，干净的像"清白公民"能过所有门，脏的像"惯犯"进不了任何店。**买 VPS/代理本质是买 IP 信誉**。
 
-![IP Reputation](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-ip-reputation/cover.zh.svg)
-
 ---
 
 ## 信誉从哪来：多方打分

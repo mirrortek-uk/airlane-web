@@ -2,8 +2,6 @@
 
 Trojan 是一个**把代理流量完全伪装成 HTTPS 网站访问**的代理协议——客户端和服务器跑正常的 TLS 握手，握手完成后把代理数据当 HTTPS 内容传。审查者看到的是"和某个网站的标准 HTTPS 会话"，协议本身不留指纹。
 
-![Trojan Protocol](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-trojan-proxy/cover.zh.svg)
-
 ---
 
 ## 先澄清：Trojan ≠ 木马病毒

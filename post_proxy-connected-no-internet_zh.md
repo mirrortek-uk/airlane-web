@@ -2,8 +2,6 @@
 
 "已连接但没网"是代理客户端最让人懵的状态——UI 显示一切正常，但浏览器打不开任何网页。这种情况说明**代理隧道本身通了，但某个环节断了**。这篇按"层"排查，从最远端到最近端。
 
-![Connected No Internet](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-connected-no-internet/cover.zh.svg)
-
 ---
 
 ## 先分层：哪里断了

@@ -2,8 +2,6 @@
 
 TUN（network TUNnel）是操作系统提供的**虚拟三层网络接口**——一块"不存在的网卡"，内核把 IP 包丢给它，用户态程序读走；用户态程序写进去的包，内核当作收到的包处理。它是 TUN 模式、VPN 客户端、WireGuard 的底层原语。
 
-![TUN Interface](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-tun-interface/cover.zh.svg)
-
 ---
 
 ## TUN vs TAP vs 物理网卡

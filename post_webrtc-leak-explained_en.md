@@ -2,8 +2,6 @@
 
 A WebRTC leak = **your browser's real-time communication feature bypasses the VPN and exposes your real IP**. To build peer-to-peer audio/video connections, WebRTC enumerates all your network interfaces' IPs (LAN and public alike) — and that lookup doesn't go through HTTP proxies, rendering VPN/proxy protection useless for it.
 
-![WebRTC Leak](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/webrtc-leak-explained/cover.en.svg)
-
 ---
 
 ## Why WebRTC leaks

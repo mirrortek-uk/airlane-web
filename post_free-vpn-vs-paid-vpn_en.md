@@ -2,8 +2,6 @@
 
 The real difference isn't "free vs paid" on the price tag — it's the **business model**. Paid VPNs earn from subscriptions; free VPNs either run on a paid tier subsidizing them (trustworthy) or monetize your data (dangerous). Bottom line first: **genuinely usable free VPNs exist, but you trade away nodes, speed, and features. Anything claiming "free forever, unlimited" with no paid product is probably monetizing you.**
 
-![Free VPN vs Paid VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/free-vpn-vs-paid-vpn/cover.en.svg)
-
 ---
 
 ## Three business models behind "free"

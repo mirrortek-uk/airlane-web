@@ -2,8 +2,6 @@
 
 QUIC 是 Google 发明、IETF 标准化的**基于 UDP 的现代传输协议**——HTTP/3 的底座。它把 TCP 三十年的设计重写了一遍：加密内建、0-RTT 握手、多路复用无队头阻塞、连接可随网络切换而存活。Hysteria2/TUIC 这些现代代理协议全部跑在它上面。
 
-![QUIC Protocol](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic-protocol/cover.zh.svg)
-
 ---
 
 ## TCP 的三个时代性缺陷

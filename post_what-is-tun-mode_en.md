@@ -2,8 +2,6 @@
 
 TUN mode is the most thorough way a proxy client captures traffic — **it creates a virtual network card and routes the whole machine's traffic through the proxy stack**. Apps are completely unaware; programs that "don't support proxies" get captured anyway. It's the default recommended mode in modern clients (sing-box/Clash family).
 
-![TUN Mode](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-tun-mode/cover.en.svg)
-
 ---
 
 ## How proxying works without TUN
@@ -76,4 +74,4 @@ The app thinks it's online normally — actually every IP packet is intercepted.
 
 TUN turns "capture" from a configuration problem into a toggle — arguably the biggest proxy-client UX improvement of the last five years.
 
-Related: [sing-box inbounds/outbounds](/en/blog/sing-box-inbounds-outbounds) · [Proxy clients](/en/blog/what-is-proxy-client) · [TUN interface](/en/blog/what-is-tun-interface)
+Related: [sing-box inbounds/outbounds](/en/blog/sing-box-inbounds-outbounds) · [Proxy clients](/en/blog/what-is-a-proxy-client) · [TUN interface](/en/blog/what-is-tun-interface)

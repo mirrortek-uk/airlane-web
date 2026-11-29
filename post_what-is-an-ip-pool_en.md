@@ -2,8 +2,6 @@
 
 An IP pool is **a collection of rotatable IP addresses** — you don't have one IP, you have an "arsenal of thousands", drawn per policy. It's the core product form of residential proxy services, and the engineering answer to "how scrapers don't die with a single IP ban".
 
-![IP Pool](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-ip-pool/cover.en.svg)
-
 ---
 
 ## Single IP vs IP pool

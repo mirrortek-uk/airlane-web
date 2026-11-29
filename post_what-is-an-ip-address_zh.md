@@ -2,8 +2,6 @@
 
 IP 地址是互联网上门牌号：一组数字标识你设备所在的网络位置，让数据知道该送给谁。问题在于——**它不止标识位置，还标识"你"**：广告商、网站、追踪者靠它把你的线上行为串成一个完整的你。
 
-![What Is an IP Address](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-ip-address/cover.zh.svg)
-
 ---
 
 ## 基础概念

@@ -2,8 +2,6 @@
 
 VPS IP 是**服务商分配给你 VPS 的公网 IP**——它是你节点的"门牌号"，决定了你的流量从哪里"出现"在互联网上。对自建代理来说，IP 质量几乎和 VPS 本身一样重要——同样的机器，配一个被墙的 IP 就是废铁，配一个干净的 IP 才是好节点。
 
-![VPS IP Address](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vps-ip/cover.zh.svg)
-
 ---
 
 ## VPS IP 的本质：数据中心 IP

@@ -2,8 +2,6 @@
 
 Subscription import is the standard "airport model" operation — **paste the provider's subscription link into your client and nodes sync automatically**. Three minutes of work, but sloppy details bite: leaked links, unrecognized formats, subscription conflicts, invisible quotas. This walks the whole flow.
 
-![Import Proxy Subscription](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/import-proxy-subscription/cover.en.svg)
-
 ---
 
 ## Step 1: get the subscription link

@@ -2,8 +2,6 @@
 
 路径追踪（path tracing / traceroute）是**看清你的包经过了哪些路由器**的诊断技术——不是"到不到"，是"怎么走到的"。`traceroute google.com` 显示你的包从你电脑出发，经过本地网关、ISP、骨干网、国际出口、目标 IDC，跳数清楚、每跳延迟清楚。它是排查"慢在哪一跳"和"路由是否最优"的唯一手段。
 
-![Network Path Tracing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-path-tracing/cover.zh.svg)
-
 ---
 
 ## traceroute 的原理：TTL 的妙用

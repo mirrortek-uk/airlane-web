@@ -2,8 +2,6 @@
 
 Choosing a VPN isn't research — **define your scenario, check three hard criteria (logging policy, speed, price), then add features as needed**. Three tiers: free starter, everyday paid, deep customization.
 
-![How to Choose a VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-choose-a-vpn/cover.en.svg)
-
 ---
 
 ## Step 1: Define the scenario

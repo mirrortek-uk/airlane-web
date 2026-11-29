@@ -2,8 +2,6 @@
 
 A multi-node proxy architecture is **system design that assumes no single node can be trusted** — nodes will die, but your network must not die with them. It elevates nodes from "resources" to "pools", and composes health checks, auto-selection, load balancing, failover, and multi-protocol redundancy into **a system that assumes failure by default**. This is the engineering behind AirLane's exit pools.
 
-![Multi-Node Proxy Architecture](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multi-node-proxy-architecture/cover.en.svg)
-
 ---
 
 ## Why a single node is doomed

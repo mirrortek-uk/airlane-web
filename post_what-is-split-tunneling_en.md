@@ -2,8 +2,6 @@
 
 Split tunneling sends **some traffic through the VPN tunnel and the rest directly over your local network**. It's no longer an all-or-nothing switch — Netflix tunnels through a US exit while your banking app stays local, the two paths never interfering.
 
-![Split Tunneling](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-split-tunneling/cover.en.svg)
-
 ---
 
 ## Why it exists

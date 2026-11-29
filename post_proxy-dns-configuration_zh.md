@@ -2,8 +2,6 @@
 
 代理客户端的 DNS 配置决定"每个域名去哪解析"——配错了要么被污染、要么被泄漏、要么解析到次优 CDN。现代客户端（sing-box/AirLane）的 DNS 模块有四个要素：**接管、解析器、路由、Fake-IP**，按这套配就稳了。
 
-![Proxy DNS Configuration](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-dns-configuration/cover.zh.svg)
-
 ---
 
 ## DNS 配置的四个要素

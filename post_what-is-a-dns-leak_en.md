@@ -2,8 +2,6 @@
 
 A DNS leak = **your traffic takes the tunnel, but your domain lookups run naked**. The bytes to google.com may be encrypted, but the "which IP is google.com" query goes plaintext to your ISP — everything you *did* is hidden while every destination you *went to* is exposed.
 
-![DNS Leak](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-dns-leak/cover.en.svg)
-
 ---
 
 ## Why leaks happen

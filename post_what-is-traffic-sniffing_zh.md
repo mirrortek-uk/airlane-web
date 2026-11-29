@@ -2,8 +2,6 @@
 
 流量嗅探（traffic sniffing）是代理客户端**从连接本身"偷看"出目标域名/协议**的能力——应用只发了个连 `142.250.x.x` 的 TCP 包，但 sniffing 从 TLS 握手的 SNI 里读出"这是 google.com"。它让域名分流在**应用跳过 DNS 的场景**下依然有效。
 
-![Traffic Sniffing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-traffic-sniffing/cover.zh.svg)
-
 ---
 
 ## 为什么需要嗅探

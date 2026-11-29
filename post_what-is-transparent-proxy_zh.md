@@ -2,8 +2,6 @@
 
 透明代理 = **用户无感知、无配置的中间代理**——流量在网络层被自动截获转发，你的应用以为自己直连互联网，实际全程经过了代理。"透明"指的不是隐私保护（恰恰相反），而是**它的存在对客户端不可见**。
 
-![Transparent Proxy](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-transparent-proxy/cover.zh.svg)
-
 ---
 
 ## 和普通代理的区别

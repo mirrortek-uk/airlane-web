@@ -2,8 +2,6 @@
 
 代理节点（node）就是**一台帮你转发流量的服务器**——每个节点是一个具体的 IP/域名 + 端口 + 协议 + 凭证的组合。客户端里的"节点列表"本质上是几十上百个这样服务器的目录，你在选一个出口。
 
-![What is a Proxy Node](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-proxy-node/cover.zh.svg)
-
 ---
 
 ## 节点的解剖
@@ -68,4 +66,4 @@
 
 [AirLane](/download) 的节点管理就是这个思路：导入的节点进统一的**出口池**，健康检测自动跑，策略树决定"什么流量走哪个池"——你不用管"哪个节点还活着"，只管"什么流量要什么出口"。
 
-相关阅读：[代理服务器组](/blog/what-is-proxy-server-group) · [什么是代理订阅](/blog/what-is-proxy-subscription) · [什么是代理客户端](/blog/what-is-proxy-client)
+相关阅读：[代理服务器组](/blog/what-is-proxy-server-group) · [什么是代理订阅](/blog/what-is-proxy-subscription) · [什么是代理客户端](/blog/what-is-a-proxy-client)

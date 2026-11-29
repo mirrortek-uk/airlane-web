@@ -2,8 +2,6 @@
 
 A proxy server group (proxy group / outbound group) is a **logical grouping of nodes** — you classify dozens of servers by "purpose" into a few groups, and rules say "use the US group" rather than "use us-node-01". It's the abstraction layer of node management: nodes die, groups don't.
 
-![Proxy Server Group](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-proxy-server-group/cover.en.svg)
-
 ---
 
 ## Why group at all

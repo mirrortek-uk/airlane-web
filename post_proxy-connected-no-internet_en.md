@@ -2,8 +2,6 @@
 
 "Connected but no internet" is proxy clients' most confusing state — the UI says everything's fine, but no website loads. This means **the tunnel handshake succeeded, but something downstream is broken**. This guide debugs layer by layer, from the far end inward.
 
-![Connected No Internet](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-connected-no-internet/cover.en.svg)
-
 ---
 
 ## First, where is it broken?

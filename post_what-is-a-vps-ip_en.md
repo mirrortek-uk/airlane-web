@@ -2,8 +2,6 @@
 
 A VPS IP is **the public IP your provider assigns to the server** — your node's "street address", the point where your traffic "emerges" onto the internet. For self-built proxies, IP quality matters almost as much as the VPS itself — the same machine with a blocked IP is scrap metal; with a clean IP it's a good node.
 
-![VPS IP Address](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vps-ip/cover.en.svg)
-
 ---
 
 ## The nature of VPS IPs: datacenter IPs

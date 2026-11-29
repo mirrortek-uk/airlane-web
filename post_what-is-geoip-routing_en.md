@@ -2,8 +2,6 @@
 
 GeoIP routing **splits traffic by the destination IP's geographic ownership** — `geoip-cn → direct` means "Chinese IPs go direct", `geoip-us → US group` means "US traffic via US nodes". It's the ace form of IP routing — one rule covers an entire country's traffic without enumerating prefixes.
 
-![GeoIP Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-geoip-routing/cover.en.svg)
-
 ---
 
 ## What GeoIP is

@@ -2,8 +2,6 @@
 
 三者的核心差异：**VPN 是设备级加密隧道，代理是应用级流量中转，Tor 是多跳匿名网络**。要快选 VPN/代理，要极致匿名选 Tor——但 Tor 的速度和显眼特征让它不适合日常翻墙。
 
-![VPN vs Proxy vs Tor](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-vs-proxy-vs-tor/cover.zh.svg)
-
 ---
 
 ## 一张表看懂

@@ -2,8 +2,6 @@
 
 代理客户端的初始设置其实就四步：**装客户端 → 导入节点 → 选模式 → 启动**。但每一步都有坑——这篇按 2027 年主流工具（sing-box 系/Clash 系）走一遍完整流程，把坑标出来。
 
-![Set Up Proxy Client](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/set-up-proxy-client-guide/cover.zh.svg)
-
 ---
 
 ## Step 0：决定你要哪类客户端
@@ -139,4 +137,4 @@
 
 进阶才考虑 MirrorSpeed（零配置服务）或自建 VPS——先把客户端玩熟。
 
-相关阅读：[怎么导入订阅](/blog/import-proxy-subscription) · [多节点配置](/blog/multiple-proxy-nodes-one-client) · [什么是代理客户端](/blog/what-is-proxy-client)
+相关阅读：[怎么导入订阅](/blog/import-proxy-subscription) · [多节点配置](/blog/multiple-proxy-nodes-one-client) · [什么是代理客户端](/blog/what-is-a-proxy-client)

@@ -2,8 +2,6 @@
 
 Hysteria2 和 TUIC 是**同代、同底层（QUIC/UDP）的现代代理协议**——都靠 UDP+自研拥塞控制打高延迟链路。差异在哲学：Hy2 走"性能怪兽+主动拥塞算法"，TUIC 走"轻量化+QUIC 原生"。2027 年 Hy2 生态明显占优。
 
-![Hysteria2 vs TUIC](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/hysteria2-vs-tuic/cover.zh.svg)
-
 ---
 
 ## 同一个时代，同一个底座

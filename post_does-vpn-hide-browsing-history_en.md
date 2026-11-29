@@ -2,8 +2,6 @@
 
 **Partially** — a VPN hides your history *in transit* (your ISP and network admins can't see what you visit), but it doesn't touch local records on your device (browser history) or the traces you leave on destination sites (anything you do while logged in). Understanding "hidden from whom" is the key to knowing what a VPN actually protects.
 
-![Does VPN Hide Browsing History](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/does-vpn-hide-browsing-history/cover.en.svg)
-
 ---
 
 ## Hidden from whom, not from whom

@@ -2,8 +2,6 @@
 
 IP geolocation lookup means reverse-checking an IP for "where it is, who owns it, what type it is" — country, city, ASN, ISP, datacenter/residential. It's essential for buying VPSes, picking proxy nodes, and verifying exit locations — **an IP sold as "US node" whose ASN sits in Europe will ruin your whole day**.
 
-![IP Geolocation Lookup](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/ip-geolocation-lookup/cover.en.svg)
-
 ---
 
 ## What a lookup returns

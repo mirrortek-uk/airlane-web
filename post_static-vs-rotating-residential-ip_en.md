@@ -2,8 +2,6 @@
 
 The two basic forms of residential IP services — **a static residential IP is "this IP belongs to you long-term"** (fixed identity), **a rotating residential IP is "a new IP every request or interval"** (mass anonymity). The selection criterion is one question: **do you need "a stable identity" or "wide distribution"?**
 
-![Static vs Rotating](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/static-vs-rotating-residential-ip/cover.en.svg)
-
 ---
 
 ## Comparison

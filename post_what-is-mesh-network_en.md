@@ -2,8 +2,6 @@
 
 A mesh network is a topology of **direct device-to-device links, multi-path forwarding, and no central node** — traditional networks run "every device connects to one central router"; mesh runs "every device can reach every other, and traffic takes the current best path". It underpins AirLane's mesh networking and modern VPNs like Tailscale/ZeroTier.
 
-![Mesh Network](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-mesh-network/cover.en.svg)
-
 ---
 
 ## Star vs mesh

@@ -2,8 +2,6 @@
 
 WebRTC 泄漏 = **浏览器的实时通信功能绕过 VPN，直接暴露你的真实 IP**。WebRTC 为了建点对点音视频连接，会收集本机所有网卡的 IP（包括局域网 IP 和公网 IP）——这个查询不经过 HTTP 代理，VPN/代理防护形同虚设。
 
-![WebRTC Leak](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/webrtc-leak-explained/cover.zh.svg)
-
 ---
 
 ## 为什么 WebRTC 会泄漏

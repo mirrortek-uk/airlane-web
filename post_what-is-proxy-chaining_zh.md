@@ -2,8 +2,6 @@
 
 代理链（proxy chaining / multi-hop proxy）是**让流量连续穿过多个代理节点**的技术——`你 → 节点A → 节点B → 节点C → 目标`。每经过一跳，目标看到的来源就换一层，追踪难度倍增。代价是延迟叠加和链路复杂度。
 
-![Proxy Chaining](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-proxy-chaining/cover.zh.svg)
-
 ---
 
 ## 单跳 vs 多跳
@@ -75,4 +73,4 @@ Tor 牺牲性能换匿名性保证；代理链是你按需求定制的灵活版�
 
 多数用户用不到多跳，但当你需要"中间加一跳"（比如落地节点、IP 混合）时，AirLane 让它的配置成本接近单跳。
 
-相关阅读：[什么是代理服务器组](/blog/what-is-proxy-server-group) · [sing-box 入站出站](/blog/sing-box-inbounds-outbounds) · [Tor vs VPN vs 代理](/blog/vpn-vs-proxy-vs-tor-2027)
+相关阅读：[什么是代理服务器组](/blog/what-is-proxy-server-group) · [sing-box 入站出站](/blog/sing-box-inbounds-outbounds) · [Tor vs VPN vs 代理](/blog/vpn-vs-proxy-vs-tor)

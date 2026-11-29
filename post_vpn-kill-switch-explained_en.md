@@ -2,8 +2,6 @@
 
 A kill switch is a VPN's safety fuse: **the moment the tunnel drops, it cuts all network access**, preventing traffic from leaking out unprotected. Without it, those few seconds of a dropped VPN expose your real IP and traffic directly.
 
-![VPN Kill Switch](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-kill-switch-explained/cover.en.svg)
-
 ---
 
 ## The problem

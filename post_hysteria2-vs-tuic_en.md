@@ -2,8 +2,6 @@
 
 Hysteria2 and TUIC are **same-generation, same-foundation (QUIC/UDP) modern proxy protocols** — both beat high-latency links through UDP + custom congestion control. The difference is philosophy: Hy2 is the "performance monster + aggressive congestion algorithm", TUIC is the "lightweight + QUIC-native" option. In 2027, Hy2's ecosystem clearly leads.
 
-![Hysteria2 vs TUIC](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/hysteria2-vs-tuic/cover.en.svg)
-
 ---
 
 ## Same era, same foundation

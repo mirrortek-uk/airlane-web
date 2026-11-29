@@ -2,8 +2,6 @@
 
 多节点配置的核心不是"把节点都导入"——是**"让几十个节点协同工作"**：按地区分组、按用途分池、自动选优、失效切换。单个节点是资源，**节点池才是系统**。
 
-![Multiple Proxy Nodes](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multiple-proxy-nodes-one-client/cover.zh.svg)
-
 ---
 
 ## 为什么需要多节点

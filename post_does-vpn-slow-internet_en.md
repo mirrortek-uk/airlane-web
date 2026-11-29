@@ -2,8 +2,6 @@
 
 **Yes, but the degree varies wildly** — encryption overhead is typically under 5%, and the real slowdown comes from server distance, node congestion, and ISP throttling of proxy traffic. Pick a nearby server + WireGuard + paid bandwidth and the slowdown is basically imperceptible; pick wrong or hit free-tier peak hours and it can exceed 50%.
 
-![Does VPN Slow Internet](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/does-vpn-slow-internet/cover.en.svg)
-
 ---
 
 ## Four sources of slowdown

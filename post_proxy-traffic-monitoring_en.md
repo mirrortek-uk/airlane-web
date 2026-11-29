@@ -2,8 +2,6 @@
 
 Traffic monitoring is a proxy client's "cockpit" — **watching every connection's destination, exit, and volume in real time**. It's the shared foundation of debugging, performance tuning, and security auditing. The best policy tree means nothing if monitoring is a black box.
 
-![Proxy Traffic Monitoring](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-traffic-monitoring/cover.en.svg)
-
 ---
 
 ## Five questions monitoring answers

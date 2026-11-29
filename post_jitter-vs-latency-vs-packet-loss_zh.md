@@ -2,8 +2,6 @@
 
 延迟、抖动、丢包是衡量网络质量的**三个独立维度**——延迟管"多快"、抖动管"稳不稳"、丢包管"丢不丢"。很多人只会看 ping 值，但实际上**一个 50ms 但抖动 100ms 的连接，体验比 150ms 稳定连接差得多**——这就是为什么"延迟低"不代表"网好"。
 
-![Jitter vs Latency vs Packet Loss](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/jitter-vs-latency-vs-packet-loss/cover.zh.svg)
-
 ---
 
 ## 三个指标的定义
@@ -107,4 +105,4 @@ ping 结果：
 | 抖动大 | 避开拥塞时段 / 换稳定节点 / QoS 优先级 |
 | 丢包高 | 换节点 / 换协议（TCP 类抗丢包） / 启用 BBR |
 
-相关阅读：[什么是延迟](/blog/what-is-network-latency) · [怎么测节点质量](/blog/proxy-speed-test) · [网络路径追踪](/blog/what-is-network-path-tracing)
+相关阅读：[什么是延迟](/blog/what-is-network-latency) · [怎么测节点质量](/blog/proxy-speed-test-guide) · [网络路径追踪](/blog/what-is-network-path-tracing)

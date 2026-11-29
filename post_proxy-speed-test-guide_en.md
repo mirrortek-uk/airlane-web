@@ -2,8 +2,6 @@
 
 "Is this node fast?" is more complex than it seems — latency, bandwidth, and jitter are three independent dimensions with completely different measurement methods. This guide covers the right way to test proxy speed: **what to measure, with what, and how to interpret it**.
 
-![Speed Test Guide](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-speed-test-guide/cover.en.svg)
-
 ---
 
 ## Three separate dimensions
@@ -149,4 +147,4 @@ Run through this before committing to a node:
 5. Cross-target tests (US/JP/EU) → confirm your direction works
 ```
 
-Related: [What is latency](/en/blog/what-is-latency) · [Latency, jitter, packet loss](/en/blog/proxy-latency-jitter-packet-loss) · [Automatic node selection](/en/blog/automatic-proxy-selection)
+Related: [What is latency](/en/blog/what-is-network-latency) · [Latency, jitter, packet loss](/en/blog/jitter-vs-latency-vs-packet-loss) · [Automatic node selection](/en/blog/automatic-proxy-selection)

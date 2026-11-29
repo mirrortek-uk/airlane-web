@@ -2,8 +2,6 @@
 
 代理服务器组（proxy group / outbound group）是**节点的逻辑分组**——把几十个节点按"用途"归类成几个组，规则只写"走美国组"而不是"走 us-01 这台服务器"。它是节点管理的抽象层：节点会死，组不会。
 
-![Proxy Server Group](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-proxy-server-group/cover.zh.svg)
-
 ---
 
 ## 为什么要分组

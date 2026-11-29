@@ -2,8 +2,6 @@
 
 Reality is the **ultimate camouflage layer for VLESS** — it disguises proxy traffic as "an HTTPS session with a real, well-known website", and **the server doesn't need to own that site, or even hold any certificate**. By 2027 it's the de facto anti-censorship standard; VMess+TLS and Trojan have both been surpassed.
 
-![VLESS Reality](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-vless-reality/cover.en.svg)
-
 ---
 
 ## The problem: TLS camouflage had a blind spot

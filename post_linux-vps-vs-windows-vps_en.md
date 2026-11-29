@@ -2,8 +2,6 @@
 
 For self-hosted proxies/servers, **pick Linux 99% of the time** — Windows VPSes exist mainly for Windows-specific software (legacy .NET apps, remote-desktop work, certain commercial tools), not general use. Here's the real difference and that 1% exception.
 
-![Linux vs Windows VPS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/linux-vps-vs-windows-vps/cover.en.svg)
-
 ---
 
 ## Core comparison

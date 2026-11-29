@@ -2,8 +2,6 @@
 
 By 2027 the mainstream proxy protocols have converged to a handful: VLESS+Reality, Hysteria2, TUIC, VMess+WS+TLS, Trojan — plus SS-2022/WireGuard at the edges. **Choosing isn't "which is strongest" — it's a three-variable combination: your network environment, your workload, and your adversary.** This is a workable decision framework.
 
-![Choose Proxy Protocol](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/choose-proxy-protocol/cover.en.svg)
-
 ---
 
 ## Three questions first

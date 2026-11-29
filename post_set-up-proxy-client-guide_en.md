@@ -2,8 +2,6 @@
 
 Setting up a proxy client is really four steps: **install → import nodes → pick mode → launch**. Each step has traps — this guide walks through 2027's mainstream tools (sing-box family/Clash family) and flags every pit.
 
-![Set Up Proxy Client](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/set-up-proxy-client-guide/cover.en.svg)
-
 ---
 
 ## Step 0: decide which client path you're on
@@ -139,4 +137,4 @@ The simplest on-ramp:
 
 MirrorSpeed (zero-config) or self-built VPSes come later — get comfortable with the client first.
 
-Related: [Importing subscriptions](/en/blog/import-proxy-subscription) · [Multi-node config](/en/blog/multiple-proxy-nodes-one-client) · [Proxy clients](/en/blog/what-is-proxy-client)
+Related: [Importing subscriptions](/en/blog/import-proxy-subscription) · [Multi-node config](/en/blog/multiple-proxy-nodes-one-client) · [Proxy clients](/en/blog/what-is-a-proxy-client)

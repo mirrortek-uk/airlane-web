@@ -2,8 +2,6 @@
 
 Latency, jitter, and packet loss are **three independent dimensions of network quality** — latency is "how fast", jitter is "how steady", loss is "how reliable". Most people only check ping, but **a 50ms connection with 100ms jitter feels worse than a stable 150ms one** — which is why "low latency" doesn't mean "good network".
 
-![Jitter vs Latency vs Packet Loss](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/jitter-vs-latency-vs-packet-loss/cover.en.svg)
-
 ---
 
 ## The three metrics
@@ -107,4 +105,4 @@ Total ≈ dominated by the node (that hop is the bottleneck)
 | High jitter | Off-peak use / stable nodes / QoS priority |
 | High loss | Different node / TCP-class protocol (loss-tolerant) / enable BBR |
 
-Related: [What is latency](/en/blog/what-is-network-latency) · [Testing node quality](/en/blog/proxy-speed-test) · [Network path tracing](/en/blog/what-is-network-path-tracing)
+Related: [What is latency](/en/blog/what-is-network-latency) · [Testing node quality](/en/blog/proxy-speed-test-guide) · [Network path tracing](/en/blog/what-is-network-path-tracing)

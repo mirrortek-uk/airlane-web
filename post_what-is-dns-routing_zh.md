@@ -2,8 +2,6 @@
 
 DNS 路由是**"按域名特征把 DNS 查询分发给不同的解析器"**的策略——`google.com` 的查询走代理解析或 Cloudflare DoH，`baidu.com` 的查询走阿里 DNS 直连，广告域名直接返回 `0.0.0.0`。它是代理客户端 DNS 模块的核心——决定了"每个域名找谁问路"。
 
-![DNS Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-dns-routing/cover.zh.svg)
-
 ---
 
 ## 为什么 DNS 也需要"路由"

@@ -2,8 +2,6 @@
 
 Network tunneling is the technique of **encapsulating packets of one protocol inside another** — your original packet is the "passenger", the tunnel protocol is the "vehicle". VPNs, proxies, leased-line backups, IPv6 transition — any technology that "makes traffic look like something else" or "runs across an otherwise-unreachable network" is built on tunnels.
 
-![Network Tunneling](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-tunneling/cover.en.svg)
-
 ---
 
 ## Encapsulation: the essence

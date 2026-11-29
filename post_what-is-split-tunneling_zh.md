@@ -2,8 +2,6 @@
 
 分流隧道让**一部分流量走 VPN 隧道，另一部分直接走本地网络**。不再是非此即彼的全局开关——Netflix 走 VPN 解锁美区，网银直连本地，两条路互不干扰。
 
-![Split Tunneling](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-split-tunneling/cover.zh.svg)
-
 ---
 
 ## 为什么需要它

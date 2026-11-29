@@ -2,8 +2,6 @@
 
 An IP address is the internet's street address: a number identifying where your device sits on the network so data knows where to go. The problem — **it identifies more than a location; it identifies *you***. Advertisers, websites, and trackers use it to stitch your online behavior into one profile.
 
-![What Is an IP Address](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-ip-address/cover.en.svg)
-
 ---
 
 ## The basics

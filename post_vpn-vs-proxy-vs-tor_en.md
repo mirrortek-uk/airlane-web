@@ -2,8 +2,6 @@
 
 The core difference: **a VPN is a device-level encrypted tunnel, a proxy is application-level traffic relaying, and Tor is a multi-hop anonymity network**. For speed pick VPN/proxy; for extreme anonymity pick Tor — but Tor's slow speeds and conspicuous fingerprint make it a poor daily-driver for circumvention.
 
-![VPN vs Proxy vs Tor](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-vs-proxy-vs-tor/cover.en.svg)
-
 ---
 
 ## One table to rule them all

@@ -177,6 +177,10 @@ export const Route = createFileRoute("/blog/$slug")({
   component: BlogPostView,
 });
 
+export function localizedCover(url: string, lang: string): string {
+  return lang === "en" ? url.replace(/cover\.zh\.svg$/, "cover.en.svg") : url;
+}
+
 export function BlogPostView() {
   const { slug } = useParams({ strict: false }) as { slug: string };
   const { locale, t } = useI18n();
@@ -235,7 +239,7 @@ export function BlogPostView() {
 
       {post.cover_url ? (
         <img
-          src={post.cover_url}
+          src={localizedCover(post.cover_url, lang)}
           alt={pick(post, "title", lang)}
           className="mt-8 w-full rounded-2xl border border-ink/10"
           loading="lazy"

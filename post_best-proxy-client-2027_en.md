@@ -2,8 +2,6 @@
 
 By 2027, choosing a proxy client is less "which one works" than "which one fits your needs." This guide compares the main options with scenario-based recommendations — **based on real technical differences, not marketing**.
 
-![Best Proxy Client 2027](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/best-proxy-client-2027/cover.en.svg)
-
 ---
 
 ## Two categories to distinguish
@@ -174,4 +172,4 @@ A: OpenWrt can run sing-box/mihomo — whole-household proxying without per-devi
 **Q: Does the client affect speed?**
 A: Kernels differ slightly but not much — the main differences are node selection and routing config, not the client brand.
 
-Related: [sing-box vs Clash](/en/blog/sing-box-vs-clash) · [What is a proxy client](/en/blog/what-is-proxy-client) · [Multi-protocol clients](/en/blog/multi-protocol-proxy-clients)
+Related: [sing-box vs Clash](/en/blog/sing-box-vs-clash-2027) · [What is a proxy client](/en/blog/what-is-a-proxy-client) · [Multi-protocol clients](/en/blog/multi-protocol-proxy-client)

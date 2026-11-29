@@ -2,8 +2,6 @@
 
 A proxy node is **one specific server that relays your traffic** — a concrete combination of IP/hostname + port + protocol + credentials. Your client's "node list" is just a directory of hundreds of these servers; picking one means picking an exit point.
 
-![What is a Proxy Node](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-proxy-node/cover.en.svg)
-
 ---
 
 ## Anatomy of a node
@@ -66,4 +64,4 @@ Any single node will eventually die; the healthy pattern is **pooling**:
 
 [AirLane](/en/download)'s node management works exactly this way: imported nodes go into a unified **exit pool**, health checks run continuously, the policy tree decides "which traffic gets which pool" — you don't track "which node is alive", you declare "what each flow needs".
 
-Related: [Proxy server groups](/en/blog/what-is-proxy-server-group) · [Proxy subscriptions](/en/blog/what-is-proxy-subscription) · [Proxy clients](/en/blog/what-is-proxy-client)
+Related: [Proxy server groups](/en/blog/what-is-proxy-server-group) · [Proxy subscriptions](/en/blog/what-is-proxy-subscription) · [Proxy clients](/en/blog/what-is-a-proxy-client)

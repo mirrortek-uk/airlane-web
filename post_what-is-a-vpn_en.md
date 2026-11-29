@@ -2,8 +2,6 @@
 
 A VPN (Virtual Private Network) creates an encrypted tunnel between your device and a remote server, so your traffic enters the internet with that server's IP address. In one sentence: **your real IP is hidden, your traffic is encrypted, and observers can only see "you're connected to a server" — not what you're doing.**
 
-![What Is a VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vpn/cover.en.svg)
-
 ---
 
 ## Without a VPN, who can see your traffic

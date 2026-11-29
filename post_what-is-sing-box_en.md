@@ -2,8 +2,6 @@
 
 sing-box is the **universal proxy core built by the SagerNet team**: one program natively speaks dozens of protocols (VLESS, Hysteria2, Trojan, Shadowsocks, WireGuard…), turning "pick a protocol" into "edit one config line". Since 2023 it's been the mainstream foundation for multi-protocol clients — and it's the kernel inside AirLane.
 
-![What Is sing-box](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-sing-box/cover.en.svg)
-
 ---
 
 ## Positioning: not a client — a kernel

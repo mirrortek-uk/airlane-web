@@ -2,8 +2,6 @@
 
 IP 轮换是**按策略自动更换出口 IP** 的机制——每请求换一个 IP、每 10 分钟换一个 IP、或 session 切换时换 IP。它是 IP 池的核心操作模式，让"多身份"从理论变成实操。
 
-![IP Rotation](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-ip-rotation/cover.zh.svg)
-
 ---
 
 ## 为什么需要换 IP

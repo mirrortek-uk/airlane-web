@@ -2,8 +2,6 @@
 
 住宅代理和数据中心代理的区别在**"IP 属于谁"**——住宅 IP 来自真实家庭宽带，数据中心 IP 来自机房。这一个差异决定了**"目标网站是否把你当真人"**——进而决定能不能过流媒体解锁、账户注册、反爬这些关卡。
 
-![Residential vs Datacenter Proxy](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/residential-vs-datacenter-proxy/cover.zh.svg)
-
 ---
 
 ## 一句话对比

@@ -2,8 +2,6 @@
 
 Similar names, completely different layers: **SOCKS5 is a generic relay protocol (unencrypted); Shadowsocks is an encrypted circumvention protocol derived from the SOCKS5 idea**. One line: SOCKS5 is "relay", Shadowsocks is "relay + end-to-end encryption + purpose-built for evasion".
 
-![Shadowsocks vs SOCKS5](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/shadowsocks-vs-socks5/cover.en.svg)
-
 ---
 
 ## Side by side

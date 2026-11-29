@@ -2,8 +2,6 @@
 
 直接回答：**取决于它靠什么赚钱**。Proton、MirrorSpeed 这类靠付费档补贴的免费 VPN 是安全的；应用商店里大量"永久免费无限流量"的 VPN 已被实锤卖用户数据、植入追踪甚至打包成僵尸网络——它们不是工具，是收割机。
 
-![Is Free VPN Safe](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/is-free-vpn-safe/cover.zh.svg)
-
 ---
 
 ## 主要风险

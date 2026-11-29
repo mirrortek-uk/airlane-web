@@ -2,8 +2,6 @@
 
 A proxy subscription is a **"one-URL node list" mechanism** — a provider gives you a subscription link, the client polls it periodically, and node updates/removals sync automatically. No hand-entering servers. It's the core interaction convention of the "airport" model.
 
-![What is a Proxy Subscription](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-proxy-subscription/cover.en.svg)
-
 ---
 
 ## The problem it solves

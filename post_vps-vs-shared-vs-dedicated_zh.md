@@ -2,8 +2,6 @@
 
 三种托管形态对应三种资源分配哲学——**共享主机是"合租房"（挤但便宜）、VPS 是"隔断公寓"（独立但共享楼）、独立服务器是"整栋别墅"（全是你的）**。选错了要么花冤枉钱，要么什么都干不了。
 
-![VPS vs Shared vs Dedicated](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vps-vs-shared-vs-dedicated/cover.zh.svg)
-
 ---
 
 ## 一图速览

@@ -2,8 +2,6 @@
 
 IP reputation is **an IP address's "credit history"** — whether it's been used for spam, scanning, mass signups, or abuse — and it determines how target services treat that IP. Same IP: clean = welcomed like a citizen, dirty = barred like a repeat offender. **Buying a VPS/proxy is really buying IP reputation**.
 
-![IP Reputation](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-ip-reputation/cover.en.svg)
-
 ---
 
 ## Where reputation comes from: multi-source scoring

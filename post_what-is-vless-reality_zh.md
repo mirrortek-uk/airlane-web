@@ -2,8 +2,6 @@
 
 Reality 是 VLESS 协议上的**终极伪装层**——它把代理流量伪装成"和某个真实知名网站的 HTTPS 会话"，而且**服务端不需要真的拥有那个网站、甚至不需要证书**。2027 年它是抗审查伪装的事实标准，VMess+TLS 和 Trojan 都被它超越。
 
-![VLESS Reality](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-vless-reality/cover.zh.svg)
-
 ---
 
 ## 要解决的问题：TLS 伪装的死角

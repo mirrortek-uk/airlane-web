@@ -2,8 +2,6 @@
 
 SOCKS5 is the most popular general-purpose proxy protocol: **it doesn't care what your traffic contains — it just relays**. Packets go from your app to the target server and back, untouched. It handles TCP and UDP, works with any application-layer protocol (HTTP, SMTP, P2P…), making it the universal middleman.
 
-![SOCKS5 Proxy](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-socks5-proxy/cover.en.svg)
-
 ---
 
 ## Core traits

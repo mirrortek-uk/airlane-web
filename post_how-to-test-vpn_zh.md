@@ -2,8 +2,6 @@
 
 三分钟自检法：**查 IP、查 DNS、查 WebRTC、查速度**——四项全过才算 VPN 真在保护你，缺一都是漏洞。
 
-![How to Test VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-test-vpn/cover.zh.svg)
-
 ---
 
 ## 第一步：IP 变了没有（30 秒）

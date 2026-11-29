@@ -2,8 +2,6 @@
 
 代理客户端是装在你设备上的软件，负责**接管流量、按规则转发到代理服务器**。如果说代理服务器是"中转站"，代理客户端就是"调度中心"——决定哪条流量走哪条路、用什么协议、走哪个节点。
 
-![What Is a Proxy Client](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-proxy-client/cover.zh.svg)
-
 ---
 
 ## 代理客户端 vs VPN：先有客户端还是先有协议？

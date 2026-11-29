@@ -2,8 +2,6 @@
 
 Mesh 网络是**设备间直接互联、多路径转发、无中心节点**的拓扑——传统网络是"所有设备连一个中心路由器"，Mesh 是"每个设备都能和其他设备直连，流量按当前最优路径走"。它是 AirLane Mesh 组网的底层思想，也是现代 VPN（Tailscale/ZeroTier 系）的基础。
 
-![Mesh Network](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-mesh-network/cover.zh.svg)
-
 ---
 
 ## 星型 vs Mesh

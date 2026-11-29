@@ -2,8 +2,6 @@
 
 选 VPN 不用做科研——**先定场景，再看三个硬指标（日志政策、速度、价格）**，最后按需求加减功能。按需求分三档：免费起步档、日常付费档、深度定制档。
 
-![How to Choose a VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-choose-a-vpn/cover.zh.svg)
-
 ---
 
 ## 第一步：定场景

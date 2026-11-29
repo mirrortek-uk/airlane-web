@@ -2,8 +2,6 @@
 
 代理负载均衡是**把流量分摊到多个节点**的技术——不是"选一个最快的用"，是"多个节点同时用，分担总流量"。和 failover（主备切换）是兄弟：failover 是"一个死了换下一个"，负载均衡是"大家一起干"。
 
-![Proxy Load Balancing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-load-balancing/cover.zh.svg)
-
 ---
 
 ## failover vs 负载均衡 vs urltest

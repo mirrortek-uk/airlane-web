@@ -2,8 +2,6 @@
 
 规则路由（rule-based routing）是代理客户端的核心能力——**按"流量的特征"决定每条连接走哪条出路**：域名是 `google.com` → 走美国节点；是 `baidu.com` → 直连；是广告域名 → 直接丢弃。它把代理从"全局开关"变成"按流量精修的调度系统"。
 
-![Rule-Based Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-rule-based-routing/cover.zh.svg)
-
 ---
 
 ## 没有规则时：两种极端

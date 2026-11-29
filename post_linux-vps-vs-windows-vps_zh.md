@@ -2,8 +2,6 @@
 
 自建代理/服务器 99% 的场景**选 Linux**——Windows VPS 存在主要是为了跑 Windows 专属软件（.NET 老应用、远程桌面工作、某些商业软件），不是一般用途的选项。这篇说清两派的实际差异和那个 1% 的例外。
 
-![Linux vs Windows VPS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/linux-vps-vs-windows-vps/cover.zh.svg)
-
 ---
 
 ## 核心对比

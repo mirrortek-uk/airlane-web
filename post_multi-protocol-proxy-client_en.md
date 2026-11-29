@@ -2,8 +2,6 @@
 
 A multi-protocol proxy client = **one client speaking many proxy protocols natively** (VLESS, Hysteria2, Trojan, Shadowsocks, WireGuard…). No more one-app-per-protocol — a single core orchestrates them all and picks the best one per traffic type.
 
-![Multi-Protocol Proxy Client](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multi-protocol-proxy-client/cover.en.svg)
-
 ---
 
 ## Why single-protocol clients died out

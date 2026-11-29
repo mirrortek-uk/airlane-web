@@ -2,8 +2,6 @@
 
 按域名分流是代理客户端最常用的分流方式——**根据"目标域名"决定连接走哪条路**：`google.com` 走代理、`baidu.com` 直连、`ads.tracker.com` 直接丢弃。它精准、可维护、贴近人的直觉（我们说的是"上 Google"而不是"连 142.250.x.x"）。
 
-![Domain-Based Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/domain-based-routing/cover.zh.svg)
-
 ---
 
 ## 为什么域名是最自然的分流维度

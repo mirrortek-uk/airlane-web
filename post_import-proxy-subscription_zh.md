@@ -2,8 +2,6 @@
 
 订阅导入是"机场模式"的标准操作——**把机场给的订阅链接粘到客户端，自动同步节点**。三分钟就能配好，但细节处理不好会踩坑：链接泄露、格式不识别、订阅冲突、流量看不到。这篇走完整个流程。
 
-![Import Proxy Subscription](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/import-proxy-subscription/cover.zh.svg)
-
 ---
 
 ## 第一步：拿到订阅链接

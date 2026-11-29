@@ -2,8 +2,6 @@
 
 Random proxy disconnects (every few minutes/hours) are the most annoying proxy problem — one symptom, a dozen possible causes. This checklist orders causes by frequency so you can pinpoint yours in 10 minutes.
 
-![Proxy Keeps Disconnecting](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-keeps-disconnecting-fix/cover.en.svg)
-
 ---
 
 ## First classify: what kind of disconnect

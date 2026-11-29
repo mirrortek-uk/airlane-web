@@ -2,8 +2,6 @@
 
 Failover routing is the mechanism of **automatically switching to a backup path when the primary fails** — node A dies, traffic moves to node B seamlessly, the user never notices. It's the product-level answer to "nodes die": not "make nodes immortal", but "dying shouldn't affect you".
 
-![Failover Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-failover-routing/cover.en.svg)
-
 ---
 
 ## Why failover is needed

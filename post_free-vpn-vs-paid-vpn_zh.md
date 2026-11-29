@@ -2,8 +2,6 @@
 
 核心区别不在"免费 vs 付费"这几个字，而在**商业模式**：付费 VPN 靠订阅赚钱，免费 VPN 要么靠付费档补贴（可信），要么靠你的数据赚钱（危险）。先说结论：**存在真正可用的免费 VPN，但比付费版少了节点、速度和功能；声称"永久免费无限"又没有付费产品的大多不能碰。**
 
-![Free VPN vs Paid VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/free-vpn-vs-paid-vpn/cover.zh.svg)
-
 ---
 
 ## 免费 VPN 的三种商业模式

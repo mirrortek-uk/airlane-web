@@ -2,8 +2,6 @@
 
 Split routing is the general concept of **sending different traffic down different network paths** — some flows through a proxy, some direct; or some through node A, others through node B. Rule-based routing is its implementation mechanism, VPN split tunneling is its cousin, and domain/IP/process splitting are its concrete forms.
 
-![Split Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-split-routing/cover.en.svg)
-
 ---
 
 ## Split vs global
@@ -98,4 +96,4 @@ Traffic enters the proxy first, then splits — mostly "landing node" scenarios 
 
 Traditional clients' "split rules" are linear lists; AirLane makes it a tree — branches, nesting, priority visualized. That's splitting's complexity engineered into a manageable shape.
 
-Related: [Rule-based routing](/en/blog/what-is-rule-based-routing) · [Domain routing](/en/blog/domain-based-routing) · [Process routing](/en/blog/process-based-routing)
+Related: [Rule-based routing](/en/blog/what-is-rule-based-routing) · [Domain routing](/en/blog/domain-based-routing) · [Process routing](/en/blog/what-is-rule-based-routing)

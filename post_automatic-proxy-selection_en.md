@@ -2,8 +2,6 @@
 
 Automatic proxy selection is the client **picking nodes for you** — no hand-trying each one; it picks the current best by latency/bandwidth/health. The most common implementations are sing-box's `urltest` and Clash's `url-test`/`fallback` group policies. It turns "choose a node" from manual labor into a background service.
 
-![Automatic Proxy Selection](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/automatic-proxy-selection/cover.en.svg)
-
 ---
 
 ## Manual vs automatic

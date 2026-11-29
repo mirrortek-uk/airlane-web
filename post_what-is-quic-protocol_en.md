@@ -2,8 +2,6 @@
 
 QUIC is a **modern UDP-based transport protocol** invented by Google and standardized by the IETF — the foundation of HTTP/3. It rewrites thirty years of TCP design: built-in encryption, 0-RTT handshakes, multiplexing without head-of-line blocking, and connections that survive network switches. Modern proxy protocols like Hysteria2 and TUIC all run on it.
 
-![QUIC Protocol](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic-protocol/cover.en.svg)
-
 ---
 
 ## TCP's three generational flaws

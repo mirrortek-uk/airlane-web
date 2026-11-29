@@ -2,8 +2,6 @@
 
 名字像，但层次完全不同：**SOCKS5 是通用转发协议（不加密），Shadowsocks 是基于 SOCKS5 思路改造的加密翻墙协议**。一句话：SOCKS5 是"中间人转发"，Shadowsocks 是"中间人转发 + 全程加密 + 专为抗审查设计"。
 
-![Shadowsocks vs SOCKS5](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/shadowsocks-vs-socks5/cover.zh.svg)
-
 ---
 
 ## 对比表

@@ -2,8 +2,6 @@
 
 端到端加密（E2EE）是**"只有通信两端能读消息"**的加密模型——数据从发件设备加密，只在收件设备解密，**中间所有节点（服务器、运营商、代理）看到的都是密文**。它是私密通信的最高标准，也解释了"为什么我用了代理还得用 HTTPS"。
 
-![E2E Encryption](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-e2e-encryption/cover.zh.svg)
-
 ---
 
 ## E2EE vs 传输加密 vs 链路加密

@@ -2,8 +2,6 @@
 
 sing-box 的 `route.rules` 是整个客户端的大脑——**每条规则 = 匹配条件 + 出站**。手写 JSON 看着复杂，但模式很固定：懂五种匹配类型 + 规则顺序 + rule_set 引用，你能写出任何分流需求。
 
-![sing-box Routing Rules](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-routing-rules-guide/cover.zh.svg)
-
 ---
 
 ## 规则的基本结构

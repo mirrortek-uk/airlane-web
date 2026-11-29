@@ -2,8 +2,6 @@
 
 Kill Switch（网络锁）是 VPN 的保险丝：**一旦 VPN 隧道断开，立刻切断你的全部网络连接**，防止流量在未被保护的状态下裸奔出去。没有它，VPN 断连的那几秒，你的真实 IP 和流量会直接暴露。
 
-![VPN Kill Switch](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-kill-switch-explained/cover.zh.svg)
-
 ---
 
 ## 问题场景

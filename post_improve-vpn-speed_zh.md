@@ -2,8 +2,6 @@
 
 VPN 提速的核心思路：**缩短路径、换对协议、避开拥挤**。按效果排序：换近节点 > 换协议 > 付费带宽 > 分流减负 > 调 MTU。
 
-![Improve VPN Speed](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/improve-vpn-speed/cover.zh.svg)
-
 ---
 
 ## 先定位瓶颈再动手

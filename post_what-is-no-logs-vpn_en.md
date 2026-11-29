@@ -2,8 +2,6 @@
 
 No-logs means the VPN provider commits to **not recording your activity data**: which sites you visit, what you transfer, exactly when you connect. It minimizes the unavoidable "trust the provider" premise — they can't see what was never stored.
 
-![What Is a No-Logs VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-no-logs-vpn/cover.en.svg)
-
 ---
 
 ## What "logs" actually means

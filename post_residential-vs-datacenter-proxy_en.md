@@ -2,8 +2,6 @@
 
 The difference between residential and datacenter proxies is **"who owns the IP"** — residential IPs come from real households, datacenter IPs from server farms. That single difference determines **whether target services treat you as human** — which decides whether you can pass streaming unlocks, account signups, and anti-bot gates.
 
-![Residential vs Datacenter Proxy](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/residential-vs-datacenter-proxy/cover.en.svg)
-
 ---
 
 ## One-line comparison

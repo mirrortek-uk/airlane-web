@@ -2,8 +2,6 @@
 
 Traffic sniffing is a proxy client's ability to **extract the target domain/protocol from the connection itself** — the app only sent a TCP packet toward `142.250.x.x`, but sniffing reads "this is google.com" from the TLS handshake's SNI. It keeps domain-based routing working **when apps skip DNS**.
 
-![Traffic Sniffing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-traffic-sniffing/cover.en.svg)
-
 ---
 
 ## Why sniffing is needed

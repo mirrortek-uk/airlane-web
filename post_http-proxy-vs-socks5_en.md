@@ -2,8 +2,6 @@
 
 One-line core difference: **an HTTP proxy "understands" HTTP traffic (can read and modify it); SOCKS5 is a content-blind generic relay**. Understanding brings capabilities (caching, header rewriting, filtering); blindness brings universality (any protocol, UDP).
 
-![HTTP vs SOCKS5](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/http-proxy-vs-socks5/cover.en.svg)
-
 ---
 
 ## Dimension by dimension

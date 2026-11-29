@@ -2,8 +2,6 @@
 
 分流（split routing）是**让不同流量走不同网络路径**的通用概念——一部分流量走代理，一部分直连；或一部分走节点 A，一部分走节点 B。规则路由是它的实现方式，VPN 的 split tunneling 是它的同类，按域名/IP/进程分流是它的具体形态。
 
-![Split Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-split-routing/cover.zh.svg)
-
 ---
 
 ## 分流 vs 全局
@@ -98,4 +96,4 @@ Split tunneling 是分流的最简形态（两个出口选一）；现代代理�
 
 传统客户端的"分流规则"是一个线性列表；AirLane 把它做成树——分支、嵌套、优先级可视化，这就是把分流的复杂度工程化。
 
-相关阅读：[规则路由](/blog/what-is-rule-based-routing) · [域名分流](/blog/domain-based-routing) · [按进程分流](/blog/process-based-routing)
+相关阅读：[规则路由](/blog/what-is-rule-based-routing) · [域名分流](/blog/domain-based-routing) · [按进程分流](/blog/what-is-rule-based-routing)

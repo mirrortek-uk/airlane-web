@@ -2,8 +2,6 @@
 
 Straight answer: **it depends on how they make money**. Free tiers subsidized by a paid product — Proton, MirrorSpeed — are safe. The flood of "free forever, unlimited" VPN apps has been caught repeatedly selling user data, injecting trackers, and even renting devices as botnet exits. Those aren't tools; they're harvesters.
 
-![Is Free VPN Safe](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/is-free-vpn-safe/cover.en.svg)
-
 ---
 
 ## The main risks

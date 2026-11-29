@@ -2,8 +2,6 @@
 
 A proxy chain makes traffic **traverse multiple proxy nodes in sequence** — `you → nodeA → nodeB → nodeC → destination`. Each hop rewrites the apparent source, multiplying the difficulty of tracing. The cost: stacked latency and compounding complexity.
 
-![Proxy Chaining](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-proxy-chaining/cover.en.svg)
-
 ---
 
 ## Single-hop vs multi-hop
@@ -75,4 +73,4 @@ Tor trades performance for anonymity guarantees; chains are the flexible custom 
 
 Most users never need multi-hop, but when you do want "one extra hop" (landing node, IP mixing), AirLane makes it cost about as much as single-hop.
 
-Related: [Proxy server groups](/en/blog/what-is-proxy-server-group) · [sing-box inbounds/outbounds](/en/blog/sing-box-inbounds-outbounds) · [Tor vs VPN vs proxy](/en/blog/vpn-vs-proxy-vs-tor-2027)
+Related: [Proxy server groups](/en/blog/what-is-proxy-server-group) · [sing-box inbounds/outbounds](/en/blog/sing-box-inbounds-outbounds) · [Tor vs VPN vs proxy](/en/blog/vpn-vs-proxy-vs-tor)

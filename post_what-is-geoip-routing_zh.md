@@ -2,8 +2,6 @@
 
 GeoIP 路由是**按目标 IP 的地理归属分流**——`geoip-cn → direct` 表示"中国 IP 直连"、`geoip-us → 美国组` 表示"美国流量走美国节点"。它是 IP 分流的王牌形态——一条规则覆盖整个国家的流量，不用枚举 IP 段。
 
-![GeoIP Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-geoip-routing/cover.zh.svg)
-
 ---
 
 ## GeoIP 是什么

@@ -2,8 +2,6 @@
 
 代理断连（每隔几分钟/几小时掉线）是最烦人的代理问题——症状统一但病因有十几种。这篇按"出现频率"排序给出排查清单，让你 10 分钟内定位到具体原因。
 
-![Proxy Keeps Disconnecting](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-keeps-disconnecting-fix/cover.zh.svg)
-
 ---
 
 ## 先分类：是哪种断

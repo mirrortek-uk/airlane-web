@@ -2,8 +2,6 @@
 
 VPS（Virtual Private Server，虚拟专用服务器）是**把一台物理服务器虚拟化成多个独立"小服务器"**的技术——你花几美元/月租一个，得到独立的操作系统、root 权限、公网 IP，但底层硬件和别人共享。它是自建代理节点、个人网站、小型服务的标准载体。
 
-![What is a VPS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vps/cover.zh.svg)
-
 ---
 
 ## VPS 在托管光谱中的位置

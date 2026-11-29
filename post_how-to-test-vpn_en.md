@@ -2,8 +2,6 @@
 
 A 3-minute self-audit: **check IP, DNS, WebRTC, speed**. Pass all four and the VPN is genuinely protecting you; fail any one and you have a hole.
 
-![How to Test VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-test-vpn/cover.en.svg)
-
 ---
 
 ## Step 1: Did your IP change? (30s)

@@ -2,8 +2,6 @@
 
 An ASN (Autonomous System Number) is **the internet routing layer's "organization ID"** — every entity that routes IP traffic independently (ISPs, cloud providers, universities, large companies) holds an ASN announcing which IP ranges it manages. When checking an IP, the ASN matters far more than "which city" — **it directly tells you who owns this IP and what kind it is**.
 
-![What is an ASN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-asn/cover.en.svg)
-
 ---
 
 ## The internet is a federation of ASes

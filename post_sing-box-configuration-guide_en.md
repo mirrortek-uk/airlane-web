@@ -2,8 +2,6 @@
 
 sing-box runs on JSON config built around three blocks: **inbound (where traffic enters), route (how it's split), outbound (where it exits)**. Understand that pipeline model and 90% of any config becomes readable.
 
-![sing-box Configuration](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-configuration-guide/cover.en.svg)
-
 ---
 
 ## Minimal working config

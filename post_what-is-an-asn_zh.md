@@ -2,8 +2,6 @@
 
 ASN（Autonomous System Number，自治系统号）是**互联网路由层的"机构身份证号"**——每个能独立路由 IP 流量的组织（ISP、云厂商、大学、大企业）都有一个 ASN，它宣告自己管哪些 IP 段。查 IP 时 ASN 比"在哪个城市"重要得多——**它直接告诉你这个 IP 属于谁、什么性质**。
 
-![What is an ASN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-asn/cover.zh.svg)
-
 ---
 
 ## 互联网是"自治系统的联邦"

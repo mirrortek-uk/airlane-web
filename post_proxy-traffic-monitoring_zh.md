@@ -2,8 +2,6 @@
 
 流量监控是代理客户端的"仪表盘"——**实时看每条连接去哪、走哪个出口、耗多少流量**。它是排错、性能优化、安全审计的共同基础。配再好的策略树，不看监控就是黑盒飞行。
 
-![Proxy Traffic Monitoring](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-traffic-monitoring/cover.zh.svg)
-
 ---
 
 ## 监控要回答的五个问题

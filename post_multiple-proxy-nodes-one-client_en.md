@@ -2,8 +2,6 @@
 
 Multi-node configuration isn't "import all the nodes" — it's **"make dozens of nodes work together"**: grouped by region, pooled by purpose, auto-selected, auto-failed-over. A single node is a resource; **a node pool is a system**.
 
-![Multiple Proxy Nodes](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multiple-proxy-nodes-one-client/cover.en.svg)
-
 ---
 
 ## Why multiple nodes at all

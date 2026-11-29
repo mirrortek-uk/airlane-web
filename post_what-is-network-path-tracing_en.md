@@ -2,8 +2,6 @@
 
 Path tracing (traceroute) is the diagnostic technique of **seeing which routers your packets actually traverse** — not "can it get there", but "how did it get there". `traceroute google.com` shows your packet leaving your machine, crossing your gateway, ISP, backbone, international egress, and the destination DC — hop by hop, with per-hop latency. It's the only way to answer "which hop is slow" and "is my route optimal".
 
-![Network Path Tracing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-path-tracing/cover.en.svg)
-
 ---
 
 ## How traceroute works: the TTL trick

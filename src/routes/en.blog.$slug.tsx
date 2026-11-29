@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { BlogPostView, POST_META, type BlogSlugLoaderData } from "@/routes/blog.$slug";
+import { BlogPostView, POST_META, localizedCover, type BlogSlugLoaderData } from "@/routes/blog.$slug";
 import { fetchPostBySlug } from "@/lib/blog";
 import { canonical, blogPostSchema, breadcrumbSchema, jsonLd, organizationSchema } from "@/lib/seo";
 
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/en/blog/$slug")({
           ? [
               { property: "article:published_time", content: post.published_at },
               ...(post.cover_url
-                ? [{ property: "og:image", content: canonical(post.cover_url) }]
+                ? [{ property: "og:image", content: canonical(localizedCover(post.cover_url, "en")) }]
                 : []),
             ]
           : []),

@@ -2,8 +2,6 @@
 
 DNS and routing are the most invisible fault sources in proxy clients — surface symptoms look like "slow" or "some sites won't open," but the actual cause is misconfigured DNS routing or routing rules. This guide gives a systematic approach: **check DNS first, then routing, then rules**.
 
-![DNS Troubleshooting](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-dns-troubleshooting/cover.en.svg)
-
 ---
 
 ## Symptom categories

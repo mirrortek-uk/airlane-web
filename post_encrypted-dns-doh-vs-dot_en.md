@@ -2,8 +2,6 @@
 
 Encrypted DNS wraps DNS queries in TLS/HTTPS — **classic DNS is plaintext UDP (anyone can read it, anyone can alter it); encrypted DNS elevates queries to the same ciphertext class as HTTPS**. Two mainstream schemes: DoH (inside HTTPS on port 443) and DoT (dedicated TLS on port 853).
 
-![Encrypted DNS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/encrypted-dns-doh-vs-dot/cover.en.svg)
-
 ---
 
 ## Why DNS needs encryption
@@ -83,4 +81,4 @@ Foreign domains  → resolved via proxy, or Cloudflare DoH
 - **DoH is not a VPN**: it protects only the DNS hop; your traffic itself stays unencrypted
 - Public DoH servers see your queries — pick trustworthy providers (Cloudflare/Quad9 no-logs commitments)
 
-Related: [DNS hijacking](/en/blog/what-is-dns-hijacking) · [Fake-IP mode](/en/blog/what-is-fake-ip-dns) · [DNS leaks](/en/blog/what-is-dns-leak)
+Related: [DNS hijacking](/en/blog/dns-hijacking-explained) · [Fake-IP mode](/en/blog/what-is-fake-ip-dns) · [DNS leaks](/en/blog/what-is-a-dns-leak)

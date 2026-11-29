@@ -2,8 +2,6 @@
 
 Domain-based routing is the most common splitting method in proxy clients — **deciding each connection's path by its destination domain**: `google.com` through the proxy, `baidu.com` direct, `ads.tracker.com` dropped. It's precise, maintainable, and matches human intuition (we say "visit Google", not "connect to 142.250.x.x").
 
-![Domain-Based Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/domain-based-routing/cover.en.svg)
-
 ---
 
 ## Why domains are the natural splitting dimension

@@ -2,8 +2,6 @@
 
 Fake-IP is a DNS answering strategy in proxy clients — **it instantly returns fake IPs (`198.18.0.0/16`) for every query while remembering the fake-IP ↔ domain mapping; when the app connects to a fake IP, the client looks up the domain and routes it**. It turns "resolution" into a routing hook — zero DNS latency and domain-precise splitting.
 
-![Fake-IP DNS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-fake-ip-dns/cover.en.svg)
-
 ---
 
 ## The problem it solves
@@ -84,4 +82,4 @@ So real configs are **fake-ip + whitelist**: everything fake by default, an exce
 
 Fake-IP is "the most black-magic-looking, most invisible-in-practice" feature — once it's on, DNS problems effectively disappear from the client.
 
-Related: [DNS hijacking & client DNS](/en/blog/what-is-dns-hijacking) · [TUN mode](/en/blog/what-is-tun-mode) · [DNS leaks](/en/blog/what-is-dns-leak)
+Related: [DNS hijacking & client DNS](/en/blog/dns-hijacking-explained) · [TUN mode](/en/blog/what-is-tun-mode) · [DNS leaks](/en/blog/what-is-a-dns-leak)

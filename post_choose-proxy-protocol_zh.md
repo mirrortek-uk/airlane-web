@@ -2,8 +2,6 @@
 
 2027 年主流代理协议已经收敛到四五个：VLESS+Reality、Hysteria2、TUIC、VMess+WS+TLS、Trojan，以及边缘的 SS-2022/WireGuard。**选协议不是"哪个最强"，是"你的网络环境 + 使用场景 + 对手是谁"三个变量的组合题**。这篇给一个可操作的决策框架。
 
-![Choose Proxy Protocol](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/choose-proxy-protocol/cover.zh.svg)
-
 ---
 
 ## 先问三个问题

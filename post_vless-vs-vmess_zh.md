@@ -2,8 +2,6 @@
 
 VMess 是 V2Ray 平台的**带认证的加密协议**（2016），VLESS 是它的**瘦身进化版**（2020，来自 Xray 社区）——剥掉了 VMess 自带的加密层，只留认证，把加密交给外层 TLS。一句话：**VLESS = VMess 减去加密层 = 更轻、更快、更适合现代伪装**。
 
-![VLESS vs VMess](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vless-vs-vmess/cover.zh.svg)
-
 ---
 
 ## 核心区别：加密放哪

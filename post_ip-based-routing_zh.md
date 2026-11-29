@@ -2,8 +2,6 @@
 
 IP 分流是**按目标 IP/网段决定路由**的分流方式——`8.8.8.0/24` 走代理、`192.168.0.0/16` 直连、`geoip-cn` 直连。比域名分流粗，但它是**不依赖 DNS 的兜底层**——裸 IP 应用、DNS 失败、域名规则未命中时，全靠 IP 规则接住。
 
-![IP-Based Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/ip-based-routing/cover.zh.svg)
-
 ---
 
 ## IP 分流的定位：域名分流的补充层

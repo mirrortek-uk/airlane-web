@@ -2,8 +2,6 @@
 
 多协议代理客户端 = **一个客户端同时支持多种代理协议**（VLESS、Hysteria2、Trojan、Shadowsocks、WireGuard…）——不再一个协议装一个软件，而是一个内核调度所有协议，按流量类型选最合适的。
 
-![Multi-Protocol Proxy Client](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multi-protocol-proxy-client/cover.zh.svg)
-
 ---
 
 ## 为什么单协议客户端被淘汰

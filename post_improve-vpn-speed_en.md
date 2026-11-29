@@ -2,8 +2,6 @@
 
 The core logic of VPN speedups: **shorten the path, pick the right protocol, avoid congestion**. Ordered by impact: closer node > better protocol > paid bandwidth > split routing > MTU tuning.
 
-![Improve VPN Speed](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/improve-vpn-speed/cover.en.svg)
-
 ---
 
 ## Diagnose before you tweak

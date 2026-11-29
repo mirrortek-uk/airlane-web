@@ -2,8 +2,6 @@
 
 A proxy client is software on your device that **captures traffic and forwards it to proxy servers per rules**. If the proxy server is the "relay station", the client is the "dispatcher" — deciding which traffic takes which route, over which protocol, through which node.
 
-![What Is a Proxy Client](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-proxy-client/cover.en.svg)
-
 ---
 
 ## Proxy client vs VPN: which comes first — client or protocol?

@@ -2,8 +2,6 @@
 
 Latency is **the time a packet takes from source to destination**, measured in milliseconds (ms). `ping google.com` showing `time=45ms` is latency — one packet needs 45 milliseconds there and back. It determines your network's "responsiveness" and, alongside bandwidth, forms the two dimensions of experience.
 
-![Network Latency](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-latency/cover.en.svg)
-
 ---
 
 ## Latency vs bandwidth: two different axes
@@ -96,4 +94,4 @@ But **good node placement minimizes the addition**:
 
 Latency is physics, but **scheduling finds the optimum within constraints** — closer nodes, better protocols, fewer detours.
 
-Related: [Jitter vs latency vs loss](/en/blog/jitter-vs-latency-vs-packet-loss) · [Testing node latency](/en/blog/proxy-speed-test) · [Auto selection](/en/blog/automatic-proxy-selection)
+Related: [Jitter vs latency vs loss](/en/blog/jitter-vs-latency-vs-packet-loss) · [Testing node latency](/en/blog/proxy-speed-test-guide) · [Auto selection](/en/blog/automatic-proxy-selection)

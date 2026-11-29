@@ -2,8 +2,6 @@
 
 多节点代理架构是**"不依赖单节点"的系统设计**——节点会死，但你的网络不能因为节点死就断。它把节点从"资源"提升为"池"，用健康检测、自动选择、负载均衡、failover、多协议冗余组建成一个**假设节点随时会挂的系统**。这是 AirLane 出口池背后的工程思想。
 
-![Multi-Node Proxy Architecture](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multi-node-proxy-architecture/cover.zh.svg)
-
 ---
 
 ## 为什么单节点注定不可靠

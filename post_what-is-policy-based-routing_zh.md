@@ -2,8 +2,6 @@
 
 策略路由（Policy-Based Routing, PBR）是**"不按最短路径、而按策略决定流量走向"**的路由思想——传统路由问"到目标最短的路是哪条"，PBR 问"这个流量应该走哪条路"。它起源于路由器/企业网络，在代理客户端语境下演化成了我们熟悉的分流/规则路由。
 
-![Policy-Based Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-policy-based-routing/cover.zh.svg)
-
 ---
 
 ## PBR vs 传统路由

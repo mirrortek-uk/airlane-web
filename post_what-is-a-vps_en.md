@@ -2,8 +2,6 @@
 
 A VPS (Virtual Private Server) is **one physical server virtualized into multiple independent "mini-servers"** — rent one for a few dollars a month and get your own OS, root access, and a public IP, while sharing the underlying hardware. It's the standard vehicle for self-built proxy nodes, personal sites, and small services.
 
-![What is a VPS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vps/cover.en.svg)
-
 ---
 
 ## Where VPS sits on the hosting spectrum

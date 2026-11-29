@@ -2,8 +2,6 @@
 
 IP-based routing is **deciding paths by destination IP/subnet** — `8.8.8.0/24` via proxy, `192.168.0.0/16` direct, `geoip-cn` direct. Coarser than domain routing, but it's the **DNS-independent catch-all** — raw-IP apps, DNS failures, and domain-rule misses all get caught by IP rules.
 
-![IP-Based Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/ip-based-routing/cover.en.svg)
-
 ---
 
 ## Position: domain routing's complementary layer

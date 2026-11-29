@@ -2,8 +2,6 @@
 
 Policy-Based Routing is the idea of **routing traffic by policy rather than by shortest path** — traditional routing asks "what's the shortest path to the destination", PBR asks "which path should this flow take". Born in routers/enterprise networks, in proxy clients it evolved into what we know as split/rule routing.
 
-![Policy-Based Routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-policy-based-routing/cover.en.svg)
-
 ---
 
 ## PBR vs traditional routing
