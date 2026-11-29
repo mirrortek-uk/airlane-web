@@ -18,6 +18,7 @@ import { Route as DevicesRouteImport } from './routes/devices'
 import { Route as DocsRouteImport } from './routes/docs'
 import { Route as DownloadRouteImport } from './routes/download'
 import { Route as EnRouteImport } from './routes/en'
+import { Route as FeedDotxmlRouteImport } from './routes/feed[.]xml'
 import { Route as HiddifyAlternativeRouteImport } from './routes/hiddify-alternative'
 import { Route as Hysteria2ClientRouteImport } from './routes/hysteria2-client'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
@@ -123,6 +124,11 @@ const DownloadRoute = DownloadRouteImport.update({
 const EnRoute = EnRouteImport.update({
   id: '/en',
   path: '/en',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FeedDotxmlRoute = FeedDotxmlRouteImport.update({
+  id: '/feed.xml',
+  path: '/feed.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HiddifyAlternativeRoute = HiddifyAlternativeRouteImport.update({
@@ -443,6 +449,7 @@ export interface FileRoutesByFullPath {
   '/docs': typeof DocsRouteWithChildren
   '/download': typeof DownloadRoute
   '/en': typeof EnRouteWithChildren
+  '/feed.xml': typeof FeedDotxmlRoute
   '/hiddify-alternative': typeof HiddifyAlternativeRoute
   '/hysteria2-client': typeof Hysteria2ClientRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -512,6 +519,7 @@ export interface FileRoutesByTo {
   '/clash-alternative': typeof ClashAlternativeRoute
   '/devices': typeof DevicesRoute
   '/download': typeof DownloadRoute
+  '/feed.xml': typeof FeedDotxmlRoute
   '/hiddify-alternative': typeof HiddifyAlternativeRoute
   '/hysteria2-client': typeof Hysteria2ClientRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -583,6 +591,7 @@ export interface FileRoutesById {
   '/docs': typeof DocsRouteWithChildren
   '/download': typeof DownloadRoute
   '/en': typeof EnRouteWithChildren
+  '/feed.xml': typeof FeedDotxmlRoute
   '/hiddify-alternative': typeof HiddifyAlternativeRoute
   '/hysteria2-client': typeof Hysteria2ClientRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -657,6 +666,7 @@ export interface FileRouteTypes {
     | '/docs'
     | '/download'
     | '/en'
+    | '/feed.xml'
     | '/hiddify-alternative'
     | '/hysteria2-client'
     | '/llms.txt'
@@ -726,6 +736,7 @@ export interface FileRouteTypes {
     | '/clash-alternative'
     | '/devices'
     | '/download'
+    | '/feed.xml'
     | '/hiddify-alternative'
     | '/hysteria2-client'
     | '/llms.txt'
@@ -796,6 +807,7 @@ export interface FileRouteTypes {
     | '/docs'
     | '/download'
     | '/en'
+    | '/feed.xml'
     | '/hiddify-alternative'
     | '/hysteria2-client'
     | '/llms.txt'
@@ -869,6 +881,7 @@ export interface RootRouteChildren {
   DocsRoute: typeof DocsRouteWithChildren
   DownloadRoute: typeof DownloadRoute
   EnRoute: typeof EnRouteWithChildren
+  FeedDotxmlRoute: typeof FeedDotxmlRoute
   HiddifyAlternativeRoute: typeof HiddifyAlternativeRoute
   Hysteria2ClientRoute: typeof Hysteria2ClientRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
@@ -963,6 +976,13 @@ declare module '@tanstack/react-router' {
       path: '/en'
       fullPath: '/en'
       preLoaderRoute: typeof EnRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/feed.xml': {
+      id: '/feed.xml'
+      path: '/feed.xml'
+      fullPath: '/feed.xml'
+      preLoaderRoute: typeof FeedDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/hiddify-alternative': {
@@ -1511,6 +1531,7 @@ const rootRouteChildren: RootRouteChildren = {
   DocsRoute: DocsRouteWithChildren,
   DownloadRoute: DownloadRoute,
   EnRoute: EnRouteWithChildren,
+  FeedDotxmlRoute: FeedDotxmlRoute,
   HiddifyAlternativeRoute: HiddifyAlternativeRoute,
   Hysteria2ClientRoute: Hysteria2ClientRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,

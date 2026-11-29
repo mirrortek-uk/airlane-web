@@ -150,18 +150,21 @@ def wrap_en(t, width=24):
     lines = textwrap.wrap(t, width=width)
     return lines[:4]
 
+def xesc(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
 def cover_svg(title_lines, badge, num, color, font, footer):
     n = len(title_lines)
     y0 = 300 - (n - 1) * 34
     tspan = "".join(
         f'<text x="600" y="{y0 + i * 78}" font-family="{font}" font-size="56" font-weight="700" '
-        f'fill="#f1f5f9" text-anchor="middle">{l}</text>' for i, l in enumerate(title_lines)
+        f'fill="#f1f5f9" text-anchor="middle">{xesc(l)}</text>' for i, l in enumerate(title_lines)
     )
     return f'''<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
   <rect width="1200" height="630" fill="#0f172a"/>
   <rect x="60" y="60" width="1080" height="510" rx="24" fill="#1e293b" stroke="#334155" stroke-width="2"/>
   <rect x="450" y="100" width="300" height="46" rx="23" fill="#0f172a" stroke="{color}" stroke-width="1.5"/>
-  <text x="600" y="131" font-family="{font}" font-size="21" font-weight="600" fill="{color}" text-anchor="middle">{badge} · {num:02d}/90</text>
+  <text x="600" y="131" font-family="{font}" font-size="21" font-weight="600" fill="{color}" text-anchor="middle">{xesc(badge)} · {num:02d}/90</text>
   {tspan}
   <line x1="480" y1="470" x2="720" y2="470" stroke="{color}" stroke-width="2" opacity="0.5"/>
   <text x="600" y="515" font-family="{font}" font-size="20" fill="#64748b" text-anchor="middle">{footer}</text>

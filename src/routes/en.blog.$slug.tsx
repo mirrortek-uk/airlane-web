@@ -31,7 +31,7 @@ export const Route = createFileRoute("/en/blog/$slug")({
           ? [
               { property: "article:published_time", content: post.published_at },
               ...(post.cover_url
-                ? [{ property: "og:image", content: canonical(localizedCover(post.cover_url, "en")) }]
+                ? [{ property: "og:image", content: canonical(localizedCover(post.cover_url, "en", "png")) }]
                 : []),
             ]
           : []),

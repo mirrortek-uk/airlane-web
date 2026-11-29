@@ -135,7 +135,7 @@ export const Route = createFileRoute("/blog/$slug")({
           ? [
               { property: "article:published_time", content: post.published_at },
               ...(post.cover_url
-                ? [{ property: "og:image", content: canonical(post.cover_url) }]
+                ? [{ property: "og:image", content: canonical(localizedCover(post.cover_url, "zh", "png")) }]
                 : []),
             ]
           : []),
@@ -177,8 +177,8 @@ export const Route = createFileRoute("/blog/$slug")({
   component: BlogPostView,
 });
 
-export function localizedCover(url: string, lang: string): string {
-  return lang === "en" ? url.replace(/cover\.zh\.svg$/, "cover.en.svg") : url;
+export function localizedCover(url: string, lang: string, ext = "svg"): string {
+  return url.replace(/cover\.(zh|en)\.svg$/, `cover.${lang}.${ext}`);
 }
 
 export function BlogPostView() {
