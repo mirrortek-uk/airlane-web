@@ -22,6 +22,11 @@ const GA_ID =
   (typeof process !== "undefined" ? process.env["VITE_GA_MEASUREMENT_ID"] : "") ||
   "";
 
+const GTM_ID =
+  (import.meta.env["VITE_GTM_ID"] as string | undefined) ||
+  (typeof process !== "undefined" ? process.env["VITE_GTM_ID"] : "") ||
+  "GTM-TQTMC5MX";
+
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -143,18 +148,29 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
     ],
     scripts: [
-      ...(GA_ID
+      ...(GTM_ID
         ? [
             {
-              src: `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`,
+              src: `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`,
               async: true,
             },
             {
               type: "text/javascript",
-              children: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","${GA_ID}");`,
+              children: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());`,
             },
           ]
-        : []),
+        : GA_ID
+          ? [
+              {
+                src: `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`,
+                async: true,
+              },
+              {
+                type: "text/javascript",
+                children: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","${GA_ID}");`,
+              },
+            ]
+          : []),
       {
         type: "text/javascript",
         children: `(function(){var el=document.createElement("script");el.src="https://lf1-cdn-tos.bytegoofy.com/goofy/ttzz/push.js?6e895f7e62d42eef227e6ff26cfd4125c89e58d9d9edada312b745660308be8d65e0a2ada1d5e86b11e7de7c1a83287d04743a02fd1ee8dd8558a8cad50e91cb354f8c6f3f78e5fd97613c481f678e6d";el.id="ttzz";var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(el,s);})(window)`,
