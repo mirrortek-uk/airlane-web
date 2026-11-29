@@ -45,3 +45,4 @@ _extract/
 
 # Supabase CLI temp
 supabase/.temp/
+__pycache__/
