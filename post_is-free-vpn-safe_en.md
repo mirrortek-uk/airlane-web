@@ -4,6 +4,9 @@ Straight answer: **it depends on how they make money**. Free tiers subsidized by
 
 ---
 
+
+![In this guide — Is Using a Free VPN Safe? Risks, Benefit…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/is-free-vpn-safe/points.en.svg)
+
 ## The main risks
 
 ### 1. Data monetization (most common)

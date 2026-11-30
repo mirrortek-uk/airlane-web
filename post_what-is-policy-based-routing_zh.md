@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 策略路由（PBR）是什么](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-policy-based-routing/points.zh.svg)
+
 ## PBR vs 传统路由
 
 **传统路由（目的路由）**：

@@ -4,6 +4,9 @@ A proxy client's DNS config decides "where each domain gets resolved" — get it
 
 ---
 
+
+![In this guide — How to Configure DNS Settings in a Proxy…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-dns-configuration/points.en.svg)
+
 ## The four DNS elements
 
 | Element | Role | Recommended |

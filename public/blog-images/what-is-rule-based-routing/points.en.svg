@@ -1,0 +1,37 @@
+<svg width="1200" height="836" viewBox="0 0 1200 836" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="836" rx="24" fill="#1e293b"/>
+  <rect x="0" y="0" width="10" height="836" fill="#f59e0b"/>
+  <text x="60" y="78" font-family="'Space Grotesk',sans-serif" font-size="38" font-weight="700" fill="#f1f5f9">In this guide</text>
+  <line x1="60" y1="106" x2="1140" y2="106" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="102" cy="148" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="157" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">01</text>
+  <text x="162" y="159" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Without rules: two extremes</text>
+  <line x1="162" y1="190" x2="1140" y2="190" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="232" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="241" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">02</text>
+  <text x="162" y="243" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">What a rule looks like</text>
+  <line x1="162" y1="274" x2="1140" y2="274" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="316" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="325" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">03</text>
+  <text x="162" y="327" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Match dimensions</text>
+  <line x1="162" y1="358" x2="1140" y2="358" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="400" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="409" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">04</text>
+  <text x="162" y="411" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Action types</text>
+  <line x1="162" y1="442" x2="1140" y2="442" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="484" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="493" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">05</text>
+  <text x="162" y="495" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Rule sets: community-maintained libraries</text>
+  <line x1="162" y1="526" x2="1140" y2="526" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="568" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="577" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">06</text>
+  <text x="162" y="579" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">A typical rule stack</text>
+  <line x1="162" y1="610" x2="1140" y2="610" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="652" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="661" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">07</text>
+  <text x="162" y="663" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">The engineering problems</text>
+  <line x1="162" y1="694" x2="1140" y2="694" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="736" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="745" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">08</text>
+  <text x="162" y="747" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">AirLane's policy tree = visualized rule routing</text>
+</svg>

@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 代理订阅是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-proxy-subscription/points.zh.svg)
+
 ## 订阅解决什么问题
 
 代理节点是**动态的**：

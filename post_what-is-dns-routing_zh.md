@@ -4,6 +4,9 @@ DNS 路由是**"按域名特征把 DNS 查询分发给不同的解析器"**的�
 
 ---
 
+
+![本文速览 — DNS 路由是什么？为什么它很重要](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-dns-routing/points.zh.svg)
+
 ## 为什么 DNS 也需要"路由"
 
 单一 DNS 在代理场景下会出三种问题：

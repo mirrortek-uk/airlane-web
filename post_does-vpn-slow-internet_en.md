@@ -4,6 +4,9 @@
 
 ---
 
+
+![In this guide — Does a VPN Slow Down Your Internet Conne…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/does-vpn-slow-internet/points.en.svg)
+
 ## Four sources of slowdown
 
 | Source | Impact | Controllable? |

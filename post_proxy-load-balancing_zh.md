@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 代理网络中的负载均衡是什么](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-load-balancing/points.zh.svg)
+
 ## failover vs 负载均衡 vs urltest
 
 | | failover | urltest | 负载均衡 |

@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — WireGuard、OpenVPN、IKEv2：哪个 VPN 协议最好](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-protocols-compared/points.zh.svg)
+
 ## 三协议对比
 
 | | WireGuard | OpenVPN | IKEv2/IPsec |

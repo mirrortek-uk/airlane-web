@@ -4,6 +4,9 @@ A dedicated IP is "this IP is yours alone"; a shared IP is "one IP serving many 
 
 ---
 
+
+![In this guide — Dedicated IP vs Shared IP: Benefits and…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dedicated-ip-vs-shared-ip/points.en.svg)
+
 ## Comparison
 
 | | Dedicated IP | Shared IP |

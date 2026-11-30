@@ -4,6 +4,9 @@ sing-box 的 `route.rules` 是整个客户端的大脑——**每条规则 = 匹
 
 ---
 
+
+![本文速览 — 怎么在 sing-box 里写自定义路由规则](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-routing-rules-guide/points.zh.svg)
+
 ## 规则的基本结构
 
 ```json

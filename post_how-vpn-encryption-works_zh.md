@@ -4,6 +4,9 @@ VPN 加密的本质是**两段式加密**：先用公钥密码学安全地交换
 
 ---
 
+
+![本文速览 — VPN 加密是怎么工作的？通俗技术讲解](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-vpn-encryption-works/points.zh.svg)
+
 ## 两类加密，分工不同
 
 | | 非对称加密（公钥） | 对称加密（密钥） |

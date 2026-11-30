@@ -4,6 +4,9 @@ End-to-end encryption (E2EE) is the model where **only the two communicating end
 
 ---
 
+
+![In this guide — What Is End-to-End Encryption in Network…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-e2e-encryption/points.en.svg)
+
 ## E2EE vs transport encryption vs link encryption
 
 Three encryption types cover different spans:

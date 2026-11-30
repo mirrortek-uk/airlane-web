@@ -4,6 +4,9 @@ VMess 是 V2Ray 平台的**带认证的加密协议**（2016），VLESS 是它�
 
 ---
 
+
+![本文速览 — VLESS 和 VMess 是什么？区别在哪](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vless-vs-vmess/points.zh.svg)
+
 ## 核心区别：加密放哪
 
 | | VMess | VLESS |

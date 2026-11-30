@@ -4,6 +4,9 @@ Trojan 是一个**把代理流量完全伪装成 HTTPS 网站访问**的代理�
 
 ---
 
+
+![本文速览 — Trojan 代理协议是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-trojan-proxy/points.zh.svg)
+
 ## 先澄清：Trojan ≠ 木马病毒
 
 这个名字是作者开的玩笑——**"最危险的地方就是最安全的地方"**。Trojan 协议的设计哲学是"藏在 HTTPS 里"（像特洛伊木马藏士兵），所以叫 Trojan。**它是合法的代理协议，和恶意软件同名而已**——这是最容易被误解的点，甚至有技术文章把它写成了病毒分析。

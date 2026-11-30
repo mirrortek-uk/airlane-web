@@ -4,6 +4,9 @@ sing-box 用 JSON 配置，核心就三块：**inbound（流量从哪进）、ro
 
 ---
 
+
+![本文速览 — sing-box 配置详解：新手入门指南](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-configuration-guide/points.zh.svg)
+
 ## 最小可用配置
 
 ```json

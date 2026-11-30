@@ -4,6 +4,9 @@ DNS 和路由问题是代理客户端最隐形的故障源——表面症状是"
 
 ---
 
+
+![本文速览 — 怎么诊断代理客户端的 DNS 和路由问题](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-dns-troubleshooting/points.zh.svg)
+
 ## 症状分类
 
 | 症状 | 大概率层 |

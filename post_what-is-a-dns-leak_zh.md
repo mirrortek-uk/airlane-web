@@ -4,6 +4,9 @@ DNS 泄漏 = **流量走了隧道，但域名查询还在裸奔**。你访问 go
 
 ---
 
+
+![本文速览 — DNS 泄漏是什么？如何预防](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-dns-leak/points.zh.svg)
+
 ## 为什么会泄漏
 
 DNS 是互联网的电话簿：输入域名前先查它对应哪个 IP。正常情况下 VPN 会把 DNS 查询也塞进隧道；泄漏发生在这些场景：

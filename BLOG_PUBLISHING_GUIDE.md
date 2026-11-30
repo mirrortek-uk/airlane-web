@@ -20,7 +20,7 @@
 | 排期发布 | `published_at` 字段 | 设为未来时间 = 定时自动上线（无 cron） |
 | 本地备份 | `post_<slug>_zh.md` 和 `post_<slug>_en.md` | 文章 Markdown 源文件备份 |
 
-> **批量生产管线**：90 篇规模的批量文章用 `blog_queue.py`（注册表 + 封面生成 + 排期入库 + status 检查），本文档描述单篇手动发布流程。管线用法见文件顶部 docstring 和 `python blog_queue.py` 帮助。
+> **批量生产管线**：90 篇规模的批量文章用 `blog_queue.py`（注册表 + 封面生成 + 正文速览插图生成 + 排期入库 + status 检查），本文档描述单篇手动发布流程。管线用法见文件顶部 docstring 和 `python blog_queue.py` 帮助。
 
 ---
 
@@ -184,6 +184,25 @@ New-Item -ItemType Directory -Path "public\blog-images\what-is-quic" -Force
 - **SVG 中文字必须 XML 转义**（`&`→`&amp;`，`<`→`&lt;`）——浏览器宽容但严格解析器（resvg、部分代理）会报错
 - **正文里不要再内嵌封面图**——模板已自动渲染 `cover_url` 头图，正文内嵌会显示双封面
 
+### 正文速览插图（自动生成，推荐）
+
+`blog_queue.py art` 会为每篇文章自动生成一张"本文速览"信息图 `points.{zh,en}.svg`：
+
+- **内容来源**：自动提取正文的 `##`（H2）小节标题，渲染成编号路线图卡片——永远和正文结构一致，不会图文脱节
+- **设计语言**：与封面同一套（深底 `#1e293b`、cluster 色左边条、Space Grotesk 字体、编号圆圈）
+- **插入位置**：导语之后、第一个 `##` 之前（"在本文中你将看到"的位置）
+- **容量**：最多展示 8 个小节，超出显示 "…… 共 N 个小节"
+- **幂等**：已嵌入 `points.*.svg` 的正文不会重复插入，可安全重跑
+
+```powershell
+python blog_queue.py art        # 全部 90 篇
+python blog_queue.py art 1 2 3  # 指定篇目
+```
+
+生成后需要 `python blog_queue.py insert <nums>` 把更新后的正文重新入库（`art` 只改本地 md 文件）。
+
+> 手动发单篇文章时也可以仿照这个格式自制速览图，或直接引用其他示意图——只要放在 `public/blog-images/<slug>/` 用 jsDelivr URL 引用即可。
+
 ### SVG 图表制作要点
 
 - 设置 `width="900"` 左右，`height="400-500"` 左右
@@ -236,6 +255,8 @@ New-Item -ItemType Directory -Path "public\blog-images\what-is-quic" -Force
 简短导语（1-2 段），说明文章主题和读者价值。
 
 ---
+
+![本文速览 — 文章标题](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/<slug>/points.zh.svg)
 
 ## 第一部分标题
 
@@ -462,6 +483,7 @@ git push origin main
 public/blog-images/<slug>/              # 新建：图片目录（存储在 GitHub，通过 jsDelivr CDN 分发）
   ├── cover.zh.svg + cover.en.svg        # 新建：双语言封面（内联显示用）
   ├── cover.zh.png + cover.en.png        # 新建：PNG 孪生（og:image/feed 用，resvg 渲染）
+  ├── points.zh.svg + points.en.svg      # 可选：本文速览插图（blog_queue.py art 自动生成并嵌入）
   ├── diagram1.svg                       # 可选：示意图
   └── ...
 post_<slug>_zh.md                       # 新建：中文 Markdown 备份

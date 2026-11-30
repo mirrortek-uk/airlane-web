@@ -4,6 +4,9 @@ WebRTC 泄漏 = **浏览器的实时通信功能绕过 VPN，直接暴露你的�
 
 ---
 
+
+![本文速览 — WebRTC 泄漏 IP 是什么？怎么检测](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/webrtc-leak-explained/points.zh.svg)
+
 ## 为什么 WebRTC 会泄漏
 
 WebRTC 是浏览器内置的视频通话技术（Google Meet、Discord 网页版都在用）。建立 P2P 连接需要知道"你能被谁直接连到"——所以它枚举本机所有候选地址（ICE candidates）：本地 IP、NAT 公网 IP、中继 IP。

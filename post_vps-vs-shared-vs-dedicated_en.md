@@ -4,6 +4,9 @@ Three hosting forms, three resource philosophies — **shared hosting is a hoste
 
 ---
 
+
+![In this guide — VPS vs Shared Hosting vs Dedicated Serve…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vps-vs-shared-vs-dedicated/points.en.svg)
+
 ## Quick comparison
 
 | Dimension | Shared hosting | VPS | Dedicated |

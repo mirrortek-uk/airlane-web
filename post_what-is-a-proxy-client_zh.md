@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 代理客户端是什么？新手完全指南](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-proxy-client/points.zh.svg)
+
 ## 代理客户端 vs VPN：先有客户端还是先有协议？
 
 经常混淆的一组关系：

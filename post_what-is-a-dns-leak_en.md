@@ -4,6 +4,9 @@ A DNS leak = **your traffic takes the tunnel, but your domain lookups run naked*
 
 ---
 
+
+![In this guide — What Is a DNS Leak and How Can You Preve…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-dns-leak/points.en.svg)
+
 ## Why leaks happen
 
 DNS is the internet's phone book: before loading a domain you look up its IP. Normally a VPN pushes those queries into the tunnel too; leaks happen when:

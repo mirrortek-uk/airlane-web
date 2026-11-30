@@ -4,6 +4,9 @@ TUN mode is the most thorough way a proxy client captures traffic — **it creat
 
 ---
 
+
+![In this guide — What Is a TUN Mode Proxy and How Does It…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-tun-mode/points.en.svg)
+
 ## How proxying works without TUN
 
 Traditional mode: the client opens local ports:

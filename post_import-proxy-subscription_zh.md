@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 怎么导入和管理代理订阅](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/import-proxy-subscription/points.zh.svg)
+
 ## 第一步：拿到订阅链接
 
 机场/代理服务注册后一般给两类链接：

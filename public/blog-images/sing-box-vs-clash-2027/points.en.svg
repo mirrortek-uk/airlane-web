@@ -1,0 +1,25 @@
+<svg width="1200" height="584" viewBox="0 0 1200 584" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="584" rx="24" fill="#1e293b"/>
+  <rect x="0" y="0" width="10" height="584" fill="#3b82f6"/>
+  <text x="60" y="78" font-family="'Space Grotesk',sans-serif" font-size="38" font-weight="700" fill="#f1f5f9">In this guide</text>
+  <line x1="60" y1="106" x2="1140" y2="106" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="102" cy="148" r="26" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <text x="102" y="157" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#3b82f6" text-anchor="middle">01</text>
+  <text x="162" y="159" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Head-to-head</text>
+  <line x1="162" y1="190" x2="1140" y2="190" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="232" r="26" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <text x="102" y="241" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#3b82f6" text-anchor="middle">02</text>
+  <text x="162" y="243" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">The real technical difference</text>
+  <line x1="162" y1="274" x2="1140" y2="274" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="316" r="26" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <text x="102" y="325" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#3b82f6" text-anchor="middle">03</text>
+  <text x="162" y="327" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Which to pick</text>
+  <line x1="162" y1="358" x2="1140" y2="358" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="400" r="26" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <text x="102" y="409" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#3b82f6" text-anchor="middle">04</text>
+  <text x="162" y="411" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">About migration</text>
+  <line x1="162" y1="442" x2="1140" y2="442" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="484" r="26" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <text x="102" y="493" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#3b82f6" text-anchor="middle">05</text>
+  <text x="162" y="495" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Deeper point: pick the client, not the kernel</text>
+</svg>

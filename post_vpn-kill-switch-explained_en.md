@@ -4,6 +4,9 @@ A kill switch is a VPN's safety fuse: **the moment the tunnel drops, it cuts all
 
 ---
 
+
+![In this guide — What Is a VPN Kill Switch and Why Do You…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-kill-switch-explained/points.en.svg)
+
 ## The problem
 
 ```

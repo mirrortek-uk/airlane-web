@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — VPN 会拖慢网速吗](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/does-vpn-slow-internet/points.zh.svg)
+
 ## 减速的四个来源
 
 | 来源 | 影响 | 可控性 |

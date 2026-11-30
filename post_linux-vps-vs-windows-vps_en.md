@@ -4,6 +4,9 @@ For self-hosted proxies/servers, **pick Linux 99% of the time** — Windows VPSe
 
 ---
 
+
+![In this guide — Linux VPS vs Windows VPS: Which Should Y…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/linux-vps-vs-windows-vps/points.en.svg)
+
 ## Core comparison
 
 | Dimension | Linux VPS | Windows VPS |

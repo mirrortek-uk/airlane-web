@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 静态住宅 IP vs 轮换住宅 IP：哪个更好](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/static-vs-rotating-residential-ip/points.zh.svg)
+
 ## 对比
 
 | | 静态住宅 IP | 旋转住宅 IP |

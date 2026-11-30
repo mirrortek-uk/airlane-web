@@ -4,6 +4,9 @@ A VPS IP is **the public IP your provider assigns to the server** — your node'
 
 ---
 
+
+![In this guide — What Is a VPS IP Address and Why Does It…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vps-ip/points.en.svg)
+
 ## The nature of VPS IPs: datacenter IPs
 
 VPS IPs belong to **datacenter IP ranges** — a different class from residential broadband and mobile IPs:

@@ -4,6 +4,9 @@ A proxy server group (proxy group / outbound group) is a **logical grouping of n
 
 ---
 
+
+![In this guide — What Is a Proxy Server Group and How Doe…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-proxy-server-group/points.en.svg)
+
 ## Why group at all
 
 Without groups, rules look like:

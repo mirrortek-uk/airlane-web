@@ -4,6 +4,9 @@ GeoIP 路由是**按目标 IP 的地理归属分流**——`geoip-cn → direct`
 
 ---
 
+
+![本文速览 — GeoIP 路由是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-geoip-routing/points.zh.svg)
+
 ## GeoIP 是什么
 
 IP 地址不是随机分的——**IANA/RIR 把地址块分配给各国家和地区**，有规律可查。GeoIP 数据库就是把"IP 段 → 归属地"的对应关系做成了可查库：

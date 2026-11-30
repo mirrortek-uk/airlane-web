@@ -4,6 +4,9 @@ IP 地理查询就是拿一个 IP 反查"它在哪、属于谁、是什么类型
 
 ---
 
+
+![本文速览 — 怎么查 IP 的归属地、ASN 和运营商信息](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/ip-geolocation-lookup/points.zh.svg)
+
 ## 查 IP 能拿到什么信息
 
 ```

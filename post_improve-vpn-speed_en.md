@@ -4,6 +4,9 @@ The core logic of VPN speedups: **shorten the path, pick the right protocol, avo
 
 ---
 
+
+![In this guide — How to Improve VPN Connection Speed and…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/improve-vpn-speed/points.en.svg)
+
 ## Diagnose before you tweak
 
 Don't tune blind — find the bottleneck first:

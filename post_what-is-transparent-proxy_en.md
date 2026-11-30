@@ -4,6 +4,9 @@ A transparent proxy = **an invisible, zero-config middleman** — traffic is int
 
 ---
 
+
+![In this guide — What Is a Transparent Proxy and When Is…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-transparent-proxy/points.en.svg)
+
 ## vs regular proxies
 
 | | Regular proxy | Transparent proxy |

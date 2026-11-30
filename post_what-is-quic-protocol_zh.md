@@ -4,6 +4,9 @@ QUIC 是 Google 发明、IETF 标准化的**基于 UDP 的现代传输协议**�
 
 ---
 
+
+![本文速览 — QUIC 是什么？为什么它对现代网络很重要](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic-protocol/points.zh.svg)
+
 ## TCP 的三个时代性缺陷
 
 理解 QUIC 先看它解决什么：

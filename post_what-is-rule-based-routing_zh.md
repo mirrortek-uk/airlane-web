@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 规则路由是什么？实用指南](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-rule-based-routing/points.zh.svg)
+
 ## 没有规则时：两种极端
 
 早期代理只有两种模式：

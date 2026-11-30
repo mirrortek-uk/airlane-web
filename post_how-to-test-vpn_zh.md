@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 怎么检查你的 VPN 是不是真的在工作](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-test-vpn/points.zh.svg)
+
 ## 第一步：IP 变了没有（30 秒）
 
 1. 不开 VPN，访问 `ipinfo.io` 或 `ipleak.net`，记录你的真实 IP 和归属地

@@ -4,6 +4,9 @@ Setting up a proxy client is really four steps: **install → import nodes → p
 
 ---
 
+
+![In this guide — How to Set Up a Proxy Client: A Step-by-…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/set-up-proxy-client-guide/points.en.svg)
+
 ## Step 0: decide which client path you're on
 
 Three routes to pick from first:

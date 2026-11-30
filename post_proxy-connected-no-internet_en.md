@@ -4,6 +4,9 @@
 
 ---
 
+
+![In this guide — Proxy Connected but No Internet? How to…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-connected-no-internet/points.en.svg)
+
 ## First, where is it broken?
 
 "Connected" usually only means **"client↔node handshake succeeded"** — the remaining chain has four segments:

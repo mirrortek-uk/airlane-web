@@ -4,6 +4,9 @@
 
 ---
 
+
+![In this guide — WireGuard vs OpenVPN vs IKEv2: Which VPN…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-protocols-compared/points.en.svg)
+
 ## Head-to-head
 
 | | WireGuard | OpenVPN | IKEv2/IPsec |

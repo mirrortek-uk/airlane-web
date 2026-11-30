@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 网络路径追踪是什么？有什么用](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-path-tracing/points.zh.svg)
+
 ## traceroute 的原理：TTL 的妙用
 
 IP 包头有个字段叫 **TTL（Time To Live）**——每经过一个路由器减 1，减到 0 包被丢弃并回发一个 "Time Exceeded" 通知。traceroute 就是**故意从 TTL=1 开始发，逐次 +1**：

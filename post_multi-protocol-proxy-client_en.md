@@ -4,6 +4,9 @@ A multi-protocol proxy client = **one client speaking many proxy protocols nativ
 
 ---
 
+
+![In this guide — What Is a Multi-Protocol Proxy Client?](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multi-protocol-proxy-client/points.en.svg)
+
 ## Why single-protocol clients died out
 
 The early ecosystem ran one client per protocol: Shadowsocks-Windows for SS, v2rayN for VMess, a separate Trojan app. Evolution exposed the problems:

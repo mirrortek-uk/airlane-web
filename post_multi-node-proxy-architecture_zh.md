@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 如何设计可靠的多节点代理架构](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multi-node-proxy-architecture/points.zh.svg)
+
 ## 为什么单节点注定不可靠
 
 任何一个节点都面临：

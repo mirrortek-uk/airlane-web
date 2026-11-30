@@ -4,6 +4,9 @@ Path tracing (traceroute) is the diagnostic technique of **seeing which routers 
 
 ---
 
+
+![In this guide — What Is Network Path Tracing and Why Is…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-path-tracing/points.en.svg)
+
 ## How traceroute works: the TTL trick
 
 Every IP packet carries a **TTL (Time To Live)** — decremented at each router; at zero the packet dies and a "Time Exceeded" notice comes back. Traceroute **deliberately starts at TTL=1 and increments**:

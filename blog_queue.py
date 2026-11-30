@@ -5,14 +5,17 @@ Usage:
   python blog_queue.py status                 # schedule overview / missing bodies
   python blog_queue.py covers                 # generate cover zh/en SVGs for all posts
   python blog_queue.py covers 1 2 3           # covers for specific posts
+  python blog_queue.py art                    # points.<lang>.svg infographic + embed into body
+  python blog_queue.py art 1 2                # art for specific posts
   python blog_queue.py insert                 # upsert posts that have post_<slug>_{zh,en}.md
   python blog_queue.py insert 1 2             # upsert only those numbers
 
 Bodies live in repo root: post_<slug>_zh.md / post_<slug>_en.md
 Covers live in public/blog-images/<slug>/cover.{zh,en}.svg
+Inline art lives in public/blog-images/<slug>/points.{zh,en}.svg
 Schedule: post N goes live START + (N-1) days at 00:00 US Eastern (UTC-5 winter).
 """
-import datetime, json, os, sys, textwrap, urllib.request, urllib.error
+import datetime, json, os, re, sys, textwrap, urllib.request, urllib.error
 from dotenv import dotenv_values
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -236,6 +239,75 @@ def insert(p):
     return "insert " + str(r.status)
 
 
+# ---------- inline art ----------
+
+ART_FONT_ZH = "'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif"
+ART_FONT_EN = "'Space Grotesk',sans-serif"
+ART_CONF = {
+    "zh": {"label": "本文速览", "font": ART_FONT_ZH, "wrap": 28,
+           "more": lambda n: f"…… 共 {n + 8} 个小节"},
+    "en": {"label": "In this guide", "font": ART_FONT_EN, "wrap": 56,
+           "more": lambda n: f"… +{n} more sections"},
+}
+
+def _trunc(s, w):
+    s = re.sub(r"[*_`#]+", "", s).strip()
+    return s if len(s) <= w else s[:w].rstrip(" ，,。:：") + "…"
+
+def points_svg(items, label, color, font):
+    n = len(items)
+    h = 132 + n * 84 + 32
+    parts = [f'''<svg width="1200" height="{h}" viewBox="0 0 1200 {h}" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="{h}" rx="24" fill="#1e293b"/>
+  <rect x="0" y="0" width="10" height="{h}" fill="{color}"/>
+  <text x="60" y="78" font-family="{font}" font-size="38" font-weight="700" fill="#f1f5f9">{xesc(label)}</text>
+  <line x1="60" y1="106" x2="1140" y2="106" stroke="#334155" stroke-width="1.5"/>''']
+    for i, it in enumerate(items):
+        y = 148 + i * 84
+        parts.append(f'''
+  <circle cx="102" cy="{y}" r="26" fill="none" stroke="{color}" stroke-width="2.5"/>
+  <text x="102" y="{y + 9}" font-family="{font}" font-size="25" font-weight="700" fill="{color}" text-anchor="middle">{i + 1:02d}</text>
+  <text x="162" y="{y + 11}" font-family="{font}" font-size="30" font-weight="600" fill="#cbd5e1">{xesc(it)}</text>''')
+        if i < n - 1:
+            parts.append(f'''
+  <line x1="162" y1="{y + 42}" x2="1140" y2="{y + 42}" stroke="#334155" stroke-width="1"/>''')
+    parts.append("\n</svg>\n")
+    return "".join(parts)
+
+def art(p):
+    """Generate points.<lang>.svg from the post's H2s and embed it after the intro.
+    Idempotent: skips embedding if the file already references the image."""
+    num, slug = p[0], p[1]
+    c = cluster_of(p)
+    d = os.path.join(BASE, "public", "blog-images", slug)
+    os.makedirs(d, exist_ok=True)
+    out = []
+    for lang, cfg in ART_CONF.items():
+        fp = body_path(slug, lang)
+        if not os.path.exists(fp):
+            out.append(f"{lang}:no body"); continue
+        md = open(fp, encoding="utf-8").read()
+        h2 = re.findall(r"^## +(.+?)\s*$", md, re.M)
+        if not h2:
+            out.append(f"{lang}:no h2"); continue
+        items = [_trunc(h, cfg["wrap"]) for h in h2[:8]]
+        if len(h2) > 8:
+            items[-1] = cfg["more"](len(h2) - 8)
+        fname = f"points.{lang}.svg"
+        with open(os.path.join(d, fname), "w", encoding="utf-8") as f:
+            f.write(points_svg(items, cfg["label"], c["color"], cfg["font"]))
+        if fname not in md:
+            url = f"{CDN}/{slug}/{fname}"
+            alt = f"{cfg['label']} — {_trunc(p[4] if lang == 'zh' else p[3], 40)}"
+            i = md.find("\n## ")
+            if i > 0:
+                md = md[:i] + f"\n\n![{alt}]({url})\n" + md[i:]
+                with open(fp, "w", encoding="utf-8") as f:
+                    f.write(md)
+        out.append(f"{lang}:ok({len(h2)}h2)")
+    return " ".join(out)
+
+
 # ---------- cli ----------
 
 def selected(args):
@@ -257,6 +329,9 @@ if __name__ == "__main__":
         for p in selected(args):
             gen_cover(p)
             print("cover", p[0], p[1])
+    elif cmd == "art":
+        for p in selected(args):
+            print(p[0], p[1], art(p))
     elif cmd == "insert":
         for p in selected(args):
             print(p[0], p[1], insert(p))

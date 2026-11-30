@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 代理客户端的流量嗅探是什么](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-traffic-sniffing/points.zh.svg)
+
 ## 为什么需要嗅探
 
 域名分流的理想前提是"客户端知道目标域名"——Fake-IP 模式下从 DNS 查询就知道。但现实流量有 DNS 看不见的：

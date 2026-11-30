@@ -4,6 +4,9 @@ VPNs are both mythologized and dismissed — "instant anonymity" and "VPNs are u
 
 ---
 
+
+![In this guide — VPN Privacy Myths: 10 Common Misconcepti…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-privacy-myths/points.en.svg)
+
 ## Myth 1: "A VPN makes me fully anonymous"
 
 ❌ A VPN hides your IP and transit path. Cookies, browser fingerprints, and logged-in accounts still identify you — anonymity is a stack of habits, not a toggle.

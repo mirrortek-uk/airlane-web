@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 故障转移路由是什么？它如何提升可靠性](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-failover-routing/points.zh.svg)
+
 ## 为什么需要 failover
 
 代理节点的真实可用性远不到 100%：

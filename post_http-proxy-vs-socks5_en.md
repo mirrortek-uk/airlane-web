@@ -4,6 +4,9 @@ One-line core difference: **an HTTP proxy "understands" HTTP traffic (can read a
 
 ---
 
+
+![In this guide — HTTP Proxy vs SOCKS5 Proxy: Key Differen…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/http-proxy-vs-socks5/points.en.svg)
+
 ## Dimension by dimension
 
 | | HTTP proxy | SOCKS5 proxy |

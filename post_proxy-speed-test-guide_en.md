@@ -4,6 +4,9 @@
 
 ---
 
+
+![In this guide — How to Test Proxy Speed, Latency and Con…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-speed-test-guide/points.en.svg)
+
 ## Three separate dimensions
 
 | Metric | Unit | Affects | How to test |

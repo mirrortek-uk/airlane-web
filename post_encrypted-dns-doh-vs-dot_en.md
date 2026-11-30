@@ -4,6 +4,9 @@ Encrypted DNS wraps DNS queries in TLS/HTTPS — **classic DNS is plaintext UDP 
 
 ---
 
+
+![In this guide — What Is Encrypted DNS? DoH vs DoT Explai…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/encrypted-dns-doh-vs-dot/points.en.svg)
+
 ## Why DNS needs encryption
 
 Classic DNS (port 53 UDP) has three sins:

@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — Linux VPS vs Windows VPS：怎么选](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/linux-vps-vs-windows-vps/points.zh.svg)
+
 ## 核心对比
 
 | 维度 | Linux VPS | Windows VPS |

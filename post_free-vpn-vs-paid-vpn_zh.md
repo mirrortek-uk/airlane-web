@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 免费 VPN vs 付费 VPN：真正的区别是什么](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/free-vpn-vs-paid-vpn/points.zh.svg)
+
 ## 免费 VPN 的三种商业模式
 
 | 模式 | 代表 | 可信度 |

@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 自动选择代理节点是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/automatic-proxy-selection/points.zh.svg)
+
 ## 手动 vs 自动选节点
 
 **手动选**：打开节点列表 → 凭感觉挑一个 → 发现慢/挂了 → 再换一个……节点有 50 个时这是不可能的。

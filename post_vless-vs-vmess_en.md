@@ -4,6 +4,9 @@ VMess is V2Ray's **authenticated, self-encrypting protocol** (2016); VLESS is it
 
 ---
 
+
+![In this guide — What Are VLESS and VMess? Understanding…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vless-vs-vmess/points.en.svg)
+
 ## The core difference: where encryption lives
 
 | | VMess | VLESS |

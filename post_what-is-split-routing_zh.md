@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 分流路由是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-split-routing/points.zh.svg)
+
 ## 分流 vs 全局
 
 **全局代理**：所有流量一个出口——简单但浪费（国内流量绕海外）、有风险（公司内网走外网节点）。

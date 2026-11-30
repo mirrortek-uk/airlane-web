@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 日常使用怎么选 VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-choose-a-vpn/points.zh.svg)
+
 ## 第一步：定场景
 
 | 场景 | 需求重点 |

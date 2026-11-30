@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 如何在代理客户端里监控网络流量](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-traffic-monitoring/points.zh.svg)
+
 ## 监控要回答的五个问题
 
 | 问题 | 对应数据 |

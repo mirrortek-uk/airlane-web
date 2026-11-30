@@ -4,6 +4,9 @@ Mesh VPN and traditional VPN are **two fundamentally different network organizat
 
 ---
 
+
+![In this guide — Mesh VPN vs Traditional VPN: Architectur…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/mesh-vpn-vs-traditional-vpn/points.en.svg)
+
 ## Architecture comparison
 
 **Traditional VPN (star/hub)**:

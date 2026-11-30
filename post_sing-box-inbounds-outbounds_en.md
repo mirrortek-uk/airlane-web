@@ -4,6 +4,9 @@ sing-box's pipeline has exactly three parts: **inbound (where traffic enters) �
 
 ---
 
+
+![In this guide — What Are Proxy Inbounds and Outbounds in…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-inbounds-outbounds/points.en.svg)
+
 ## inbound: the entry doors
 
 How traffic gets into sing-box:

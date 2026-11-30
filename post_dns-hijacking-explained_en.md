@@ -4,6 +4,9 @@ DNS hijacking is when **a third party tampers with your DNS answers** — you as
 
 ---
 
+
+![In this guide — What Is DNS Hijacking and How Can Proxy…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-hijacking-explained/points.en.svg)
+
 ## Why DNS is so fragile
 
 Classic DNS (port 53, UDP) is **plaintext + unauthenticated**:

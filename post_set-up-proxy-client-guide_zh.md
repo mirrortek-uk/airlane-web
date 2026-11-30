@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 怎么配置代理客户端：新手分步指南](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/set-up-proxy-client-guide/points.zh.svg)
+
 ## Step 0：决定你要哪类客户端
 
 三条路线先想清楚：

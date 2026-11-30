@@ -4,6 +4,9 @@ A WebRTC leak = **your browser's real-time communication feature bypasses the VP
 
 ---
 
+
+![In this guide — What Is WebRTC IP Leakage and How Can Yo…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/webrtc-leak-explained/points.en.svg)
+
 ## Why WebRTC leaks
 
 WebRTC is the browser's built-in calling tech (Google Meet, Discord web, and friends use it). Establishing a P2P connection requires knowing "who can reach you directly" — so it enumerates every candidate address (ICE candidates): local IPs, NAT public IPs, relay IPs.

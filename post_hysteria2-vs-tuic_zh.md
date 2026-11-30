@@ -4,6 +4,9 @@ Hysteria2 和 TUIC 是**同代、同底层（QUIC/UDP）的现代代理协议**�
 
 ---
 
+
+![本文速览 — Hysteria2 vs TUIC：现代代理协议对比](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/hysteria2-vs-tuic/points.zh.svg)
+
 ## 同一个时代，同一个底座
 
 两者都是"后 SS/VMess 时代"的产物，共同特征：

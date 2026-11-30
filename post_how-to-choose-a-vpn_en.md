@@ -4,6 +4,9 @@ Choosing a VPN isn't research — **define your scenario, check three hard crite
 
 ---
 
+
+![In this guide — How to Choose a VPN for Everyday Interne…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-choose-a-vpn/points.en.svg)
+
 ## Step 1: Define the scenario
 
 | Scenario | What matters |

@@ -4,6 +4,9 @@ sing-box 的管道模型就三段：**inbound（流量从哪进）→ route（�
 
 ---
 
+
+![本文速览 — sing-box 的入站和出站是什么](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-inbounds-outbounds/points.zh.svg)
+
 ## inbound：流量入口
 
 "流量怎么进入 sing-box"的几种方式：

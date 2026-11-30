@@ -4,6 +4,9 @@ VPN 被神化也被污名化——"开了就匿名"和"VPN 没用"都是错的�
 
 ---
 
+
+![本文速览 — VPN 隐私十大误区，逐一击破](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-privacy-myths/points.zh.svg)
+
 ## 误区 1："VPN 让我完全匿名"
 
 ❌ VPN 只隐藏你的 IP 和传输路径。Cookie、浏览器指纹、登录账号照样识别你——匿名是整套习惯的产物，不是一个开关。

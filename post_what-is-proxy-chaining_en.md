@@ -4,6 +4,9 @@ A proxy chain makes traffic **traverse multiple proxy nodes in sequence** — `y
 
 ---
 
+
+![In this guide — What Is a Proxy Chain? How Multi-Hop Pro…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-proxy-chaining/points.en.svg)
+
 ## Single-hop vs multi-hop
 
 **Single-hop (normal)**:

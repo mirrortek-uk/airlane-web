@@ -4,6 +4,9 @@ An ASN (Autonomous System Number) is **the internet routing layer's "organizatio
 
 ---
 
+
+![In this guide — What Is an ASN and How Does It Relate to…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-asn/points.en.svg)
+
 ## The internet is a federation of ASes
 
 The internet isn't one network — it's **a federation of tens of thousands of autonomous systems**:

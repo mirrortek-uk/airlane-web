@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 怎么为你的网络选对代理协议](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/choose-proxy-protocol/points.zh.svg)
+
 ## 先问三个问题
 
 **1. 你的对手是谁？**

@@ -4,6 +4,9 @@ An IP address is the internet's street address: a number identifying where your 
 
 ---
 
+
+![In this guide — What Is an IP Address and Why Does It Ma…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-ip-address/points.en.svg)
+
 ## The basics
 
 - **IPv4**: `203.0.113.42`-style four-octet numbers, ~4.3 billion total, exhausted

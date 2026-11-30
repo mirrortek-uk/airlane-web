@@ -4,6 +4,9 @@ IP 池是**一批可轮换使用的 IP 地址的集合**——不是你有一个
 
 ---
 
+
+![本文速览 — IP 池是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-ip-pool/points.zh.svg)
+
 ## 单 IP vs IP 池
 
 **单 IP 代理**：

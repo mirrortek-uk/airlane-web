@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — sing-box vs Clash：代理平台怎么选](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-vs-clash-2027/points.zh.svg)
+
 ## 逐维度对比
 
 | | sing-box | Clash / mihomo |

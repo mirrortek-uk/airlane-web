@@ -4,6 +4,9 @@ A proxy client is software on your device that **captures traffic and forwards i
 
 ---
 
+
+![In this guide — What Is a Proxy Client? A Complete Guide…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-proxy-client/points.en.svg)
+
 ## Proxy client vs VPN: which comes first — client or protocol?
 
 A commonly confused relationship:

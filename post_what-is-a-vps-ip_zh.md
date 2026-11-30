@@ -4,6 +4,9 @@ VPS IP 是**服务商分配给你 VPS 的公网 IP**——它是你节点的"门
 
 ---
 
+
+![本文速览 — VPS 的 IP 地址是什么？为什么它很重要](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vps-ip/points.zh.svg)
+
 ## VPS IP 的本质：数据中心 IP
 
 VPS 的 IP 属于**数据中心段（datacenter IP range）**——和住宅宽带 IP、移动 IP 是不同类别：

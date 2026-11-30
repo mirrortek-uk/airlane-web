@@ -4,6 +4,9 @@ The difference between residential and datacenter proxies is **"who owns the IP"
 
 ---
 
+
+![In this guide — Residential Proxy vs Datacenter Proxy: K…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/residential-vs-datacenter-proxy/points.en.svg)
+
 ## One-line comparison
 
 | | Residential proxy | Datacenter proxy |

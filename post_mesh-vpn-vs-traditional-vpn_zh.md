@@ -4,6 +4,9 @@ Mesh VPN 和传统 VPN 是**两种根本不同的网络组织哲学**——传�
 
 ---
 
+
+![本文速览 — Mesh VPN vs 传统 VPN：架构与适用场景](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/mesh-vpn-vs-traditional-vpn/points.zh.svg)
+
 ## 架构对比
 
 **传统 VPN（星型/集线式）**：

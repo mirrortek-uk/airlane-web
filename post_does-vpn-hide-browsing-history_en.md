@@ -4,6 +4,9 @@
 
 ---
 
+
+![In this guide — Does a VPN Hide Your Browsing History? W…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/does-vpn-hide-browsing-history/points.en.svg)
+
 ## Hidden from whom, not from whom
 
 | Observer | After connecting a VPN |

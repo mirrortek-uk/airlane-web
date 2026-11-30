@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 网络隧道是什么？类型、协议与用途](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-tunneling/points.zh.svg)
+
 ## 封装：隧道的本质
 
 ```

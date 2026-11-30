@@ -4,6 +4,9 @@ A proxy subscription is a **"one-URL node list" mechanism** — a provider gives
 
 ---
 
+
+![In this guide — What Is a Proxy Subscription and How Doe…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-proxy-subscription/points.en.svg)
+
 ## The problem it solves
 
 Proxy nodes are **volatile**:

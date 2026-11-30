@@ -4,6 +4,9 @@ IP 地址是互联网上门牌号：一组数字标识你设备所在的网络�
 
 ---
 
+
+![本文速览 — IP 地址是什么？为什么它关乎你的隐私](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-ip-address/points.zh.svg)
+
 ## 基础概念
 
 - **IPv4**：`203.0.113.42` 这种四段数字，约 43 亿个，已耗尽

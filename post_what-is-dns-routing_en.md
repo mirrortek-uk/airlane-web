@@ -4,6 +4,9 @@ DNS routing is the policy of **dispatching DNS queries to different resolvers by
 
 ---
 
+
+![In this guide — What Is DNS Routing and Why Does It Matt…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-dns-routing/points.en.svg)
+
 ## Why DNS needs "routing" too
 
 A single resolver causes three problems in proxy setups:

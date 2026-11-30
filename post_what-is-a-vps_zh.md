@@ -4,6 +4,9 @@ VPS（Virtual Private Server，虚拟专用服务器）是**把一台物理服�
 
 ---
 
+
+![本文速览 — VPS 是什么？新手完全指南](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vps/points.zh.svg)
+
 ## VPS 在托管光谱中的位置
 
 ```

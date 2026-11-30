@@ -4,6 +4,9 @@
 
 ---
 
+
+![In this guide — Can Your Internet Provider See Your Acti…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/can-isp-see-vpn-traffic/points.en.svg)
+
 ## What your ISP can see
 
 - **You're connected to a VPN server**: the destination IP belongs to known VPN ranges

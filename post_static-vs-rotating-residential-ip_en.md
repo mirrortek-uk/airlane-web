@@ -4,6 +4,9 @@ The two basic forms of residential IP services — **a static residential IP is 
 
 ---
 
+
+![In this guide — Static vs Rotating Residential IPs: Whic…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/static-vs-rotating-residential-ip/points.en.svg)
+
 ## Comparison
 
 | | Static residential | Rotating residential |

@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 怎么为你的网络选最好的代理客户端](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/best-proxy-client-2027/points.zh.svg)
+
 ## 先分清两类客户端
 
 - **内核（kernel）**：sing-box、mihomo(Clash Meta)、Xray——干活的引擎

@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 抖动、延迟、丢包：三者有什么区别](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/jitter-vs-latency-vs-packet-loss/points.zh.svg)
+
 ## 三个指标的定义
 
 | 指标 | 含义 | 单位 | 影响什么 |

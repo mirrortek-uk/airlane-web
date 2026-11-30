@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 网络延迟是什么？怎么降低它](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-latency/points.zh.svg)
+
 ## 延迟 vs 带宽：两个不同维度
 
 | | 延迟 | 带宽 |

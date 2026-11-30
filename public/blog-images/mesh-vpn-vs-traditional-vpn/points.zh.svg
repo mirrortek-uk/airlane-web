@@ -1,0 +1,33 @@
+<svg width="1200" height="752" viewBox="0 0 1200 752" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="752" rx="24" fill="#1e293b"/>
+  <rect x="0" y="0" width="10" height="752" fill="#f59e0b"/>
+  <text x="60" y="78" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="38" font-weight="700" fill="#f1f5f9">本文速览</text>
+  <line x1="60" y1="106" x2="1140" y2="106" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="102" cy="148" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="157" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">01</text>
+  <text x="162" y="159" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">架构对比</text>
+  <line x1="162" y1="190" x2="1140" y2="190" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="232" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="241" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">02</text>
+  <text x="162" y="243" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">关键差异表</text>
+  <line x1="162" y1="274" x2="1140" y2="274" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="316" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="325" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">03</text>
+  <text x="162" y="327" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">各自的典型场景</text>
+  <line x1="162" y1="358" x2="1140" y2="358" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="400" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="409" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">04</text>
+  <text x="162" y="411" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">一个常被混淆的点</text>
+  <line x1="162" y1="442" x2="1140" y2="442" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="484" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="493" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">05</text>
+  <text x="162" y="495" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">为什么两者常常并存</text>
+  <line x1="162" y1="526" x2="1140" y2="526" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="568" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="577" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">06</text>
+  <text x="162" y="579" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">AirLane 把两者合一</text>
+  <line x1="162" y1="610" x2="1140" y2="610" stroke="#334155" stroke-width="1"/>
+  <circle cx="102" cy="652" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="102" y="661" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#f59e0b" text-anchor="middle">07</text>
+  <text x="162" y="663" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">选型速查</text>
+</svg>

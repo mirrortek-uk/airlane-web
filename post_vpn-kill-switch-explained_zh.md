@@ -4,6 +4,9 @@ Kill Switch（网络锁）是 VPN 的保险丝：**一旦 VPN 隧道断开，立
 
 ---
 
+
+![本文速览 — VPN Kill Switch 是什么？为什么你需要它](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-kill-switch-explained/points.zh.svg)
+
 ## 问题场景
 
 ```

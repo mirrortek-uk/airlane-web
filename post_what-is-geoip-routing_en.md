@@ -4,6 +4,9 @@ GeoIP routing **splits traffic by the destination IP's geographic ownership** �
 
 ---
 
+
+![In this guide — What Is GeoIP Routing and How Does It Wo…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-geoip-routing/points.en.svg)
+
 ## What GeoIP is
 
 IP addresses aren't assigned randomly — **IANA/RIRs allocate blocks to countries and regions** in documented patterns. A GeoIP database turns "IP prefix → country" into a queryable table:

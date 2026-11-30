@@ -4,6 +4,9 @@
 
 ---
 
+
+![本文速览 — 怎么在代理客户端里配置 DNS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-dns-configuration/points.zh.svg)
+
 ## DNS 配置的四个要素
 
 | 要素 | 作用 | 推荐值 |
