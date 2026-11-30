@@ -1,4 +1,6 @@
 import { createFileRoute, Link, useLoaderData } from "@tanstack/react-router";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import { ArrowLeft, Download, Github, Monitor, Smartphone } from "lucide-react";
 
 import { useT } from "@/i18n";
@@ -67,7 +69,16 @@ export function DownloadPage() {
     | undefined;
   const release = loaderData?.release;
   const primaryId = loaderData?.primaryId ?? "github";
-  const windowsAssets = release?.assets.filter((a) => /\.(exe|msi)$/i.test(a.name)) ?? [];
+
+  // Map release assets to platform cards by file extension — new platform
+  // builds appear automatically as soon as GitHub ships them.
+  const platformAssetMatch: Record<string, RegExp> = {
+    Windows: /\.(exe|msi)$/i,
+    macOS: /\.(dmg|pkg)$/i,
+    Linux: /\.(appimage|deb|rpm|flatpak)$/i,
+    Android: /\.apk$/i,
+    iOS: /\.ipa$/i,
+  };
 
   const platforms = [
     {
@@ -80,7 +91,7 @@ export function DownloadPage() {
       name: "macOS",
       arch: t("pages.download.platform.macos.arch"),
       icon: Monitor,
-      status: t("pages.download.status.developing"),
+      status: t("pages.download.status.preview"),
     },
     {
       name: "Linux",
@@ -139,7 +150,10 @@ export function DownloadPage() {
 
         <div className="space-y-4">
           {platforms.map((p) => {
-            const assets = p.name === "Windows" ? windowsAssets : [];
+            const assets =
+              release?.assets.filter((a) =>
+                platformAssetMatch[p.name]?.test(a.name),
+              ) ?? [];
             return (
               <div
                 key={p.name}
@@ -209,7 +223,21 @@ export function DownloadPage() {
           })}
         </div>
 
-
+        {release?.body ? (
+          <section className="mt-10 rounded-2xl border border-border bg-card/60 p-6 shadow-card">
+            <h2 className="flex items-center gap-3 font-display text-xl text-foreground">
+              {t("pages.download.releaseNotes")}
+              <span className="font-mono text-xs font-normal text-muted-foreground">
+                {release.tag_name}
+              </span>
+            </h2>
+            <div className="markdown-body mt-4">
+              <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                {release.body}
+              </ReactMarkdown>
+            </div>
+          </section>
+        ) : null}
 
         <div className="mt-8 text-center">
           <a

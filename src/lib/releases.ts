@@ -59,30 +59,40 @@ export type ReleaseInfo = {
 // Last-resort data so the download page never breaks if GitHub is down
 // and the cache is cold. Values from docs/web-release-handoff.md §1.
 const FALLBACK: ReleaseInfo = {
-  tag_name: "v1.0.3",
-  name: "Airlane v1.0.3 Beta",
-  published_at: "2026-09-01T00:00:00Z",
-  html_url: `${RELEASES_REPO}/releases/tag/v1.0.3`,
+  tag_name: "v1.0.8",
+  name: "Airlane v1.0.8 Beta",
+  published_at: "2026-11-30T10:15:13Z",
+  html_url: `${RELEASES_REPO}/releases/tag/v1.0.8`,
   body: "",
   assets: [
     {
-      name: "Airlane_1.0.3_x64-setup.exe",
-      size: 26 * 1024 * 1024,
-      browser_download_url: `${MIRROR_BASE}${MIRROR_PATH}Airlane_1.0.3_x64-setup.exe`,
-      github_url: `${RELEASES_REPO}/releases/download/v1.0.3/Airlane_1.0.3_x64-setup.exe`,
+      name: "Airlane_1.0.8_universal.dmg",
+      size: 77.1 * 1024 * 1024,
+      browser_download_url: `${MIRROR_BASE}${MIRROR_PATH}Airlane_1.0.8_universal.dmg`,
+      github_url: `${RELEASES_REPO}/releases/download/v1.0.8/Airlane_1.0.8_universal.dmg`,
       mirrors: buildMirrors(
-        "Airlane_1.0.3_x64-setup.exe",
-        `${RELEASES_REPO}/releases/download/v1.0.3/Airlane_1.0.3_x64-setup.exe`,
+        "Airlane_1.0.8_universal.dmg",
+        `${RELEASES_REPO}/releases/download/v1.0.8/Airlane_1.0.8_universal.dmg`,
       ),
     },
     {
-      name: "Airlane_1.0.3_x64_en-US.msi",
-      size: 36 * 1024 * 1024,
-      browser_download_url: `${MIRROR_BASE}${MIRROR_PATH}Airlane_1.0.3_x64_en-US.msi`,
-      github_url: `${RELEASES_REPO}/releases/download/v1.0.3/Airlane_1.0.3_x64_en-US.msi`,
+      name: "Airlane_1.0.8_x64-setup.exe",
+      size: 25.6 * 1024 * 1024,
+      browser_download_url: `${MIRROR_BASE}${MIRROR_PATH}Airlane_1.0.8_x64-setup.exe`,
+      github_url: `${RELEASES_REPO}/releases/download/v1.0.8/Airlane_1.0.8_x64-setup.exe`,
       mirrors: buildMirrors(
-        "Airlane_1.0.3_x64_en-US.msi",
-        `${RELEASES_REPO}/releases/download/v1.0.3/Airlane_1.0.3_x64_en-US.msi`,
+        "Airlane_1.0.8_x64-setup.exe",
+        `${RELEASES_REPO}/releases/download/v1.0.8/Airlane_1.0.8_x64-setup.exe`,
+      ),
+    },
+    {
+      name: "Airlane_1.0.8_x64_en-US.msi",
+      size: 35.8 * 1024 * 1024,
+      browser_download_url: `${MIRROR_BASE}${MIRROR_PATH}Airlane_1.0.8_x64_en-US.msi`,
+      github_url: `${RELEASES_REPO}/releases/download/v1.0.8/Airlane_1.0.8_x64_en-US.msi`,
+      mirrors: buildMirrors(
+        "Airlane_1.0.8_x64_en-US.msi",
+        `${RELEASES_REPO}/releases/download/v1.0.8/Airlane_1.0.8_x64_en-US.msi`,
       ),
     },
   ],
