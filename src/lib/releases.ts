@@ -133,6 +133,43 @@ async function fetchUpstream(): Promise<ReleaseInfo> {
   };
 }
 
+const CJK_RANGE = "\\u3400-\\u4dbf\\u4e00-\\u9fff";
+const CJK_RE = new RegExp(`[${CJK_RANGE}]`);
+const CJK_G = new RegExp(`[${CJK_RANGE}]`, "g");
+
+/** zh-titled universal sections and their EN heading. */
+const UNIVERSAL_HEAD_EN: Record<string, string> = {
+  "校验": "Checksums",
+  "校驗": "Checksums",
+  "校验值": "Checksums",
+  "哈希": "Checksums",
+  "哈希值": "Checksums",
+};
+
+/** Pick the parts of a bilingual "## zh / ## en" release body for `lang`.
+ *  Chinese-headed sections go to zh, ASCII-headed sections go to en, and
+ *  sections that are almost entirely ASCII (e.g. the SHA-256 table) count
+ *  as universal and are shown on both — with the heading translated. */
+export function splitReleaseNotes(body: string, lang: "zh" | "en"): string {
+  const sections = body.split(/(?=^## )/m).filter((s) => s.trim());
+  const picked: string[] = [];
+  for (const sec of sections) {
+    const heading = sec.split("\n", 1)[0] ?? "";
+    const headZh = CJK_RE.test(heading);
+    const cjkCount = (sec.match(CJK_G) ?? []).length;
+    if (lang === "zh") {
+      if (headZh) picked.push(sec);
+    } else if (!headZh) {
+      picked.push(sec);
+    } else if (cjkCount < 10) {
+      const title = heading.replace(/^##\s*/, "").trim();
+      const en = UNIVERSAL_HEAD_EN[title];
+      picked.push(en ? sec.replace(heading, `## ${en}`) : sec);
+    }
+  }
+  return picked.join("\n\n");
+}
+
 export async function getLatestRelease(): Promise<ReleaseInfo> {
   if (cache && Date.now() - cache.at < CACHE_TTL_MS) return cache.data;
   if (!inflight) {

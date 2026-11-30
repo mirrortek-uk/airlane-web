@@ -3,11 +3,12 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { ArrowLeft, Download, Github, Monitor, Smartphone } from "lucide-react";
 
-import { useT } from "@/i18n";
+import { useI18n, useT } from "@/i18n";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { canonical, softwareApplicationSchema, breadcrumbSchema, jsonLd, organizationSchema } from "@/lib/seo";
 import { useLocalePrefix } from "@/lib/locale-link";
 import { getLatestReleaseFn } from "@/lib/releases.functions";
+import { splitReleaseNotes } from "@/lib/releases";
 import type { ReleaseInfo } from "@/lib/releases";
 
 export const Route = createFileRoute("/download")({
@@ -63,12 +64,16 @@ function formatSize(bytes: number) {
 
 export function DownloadPage() {
   const t = useT();
+  const locale = useI18n().locale;
   const lp = useLocalePrefix();
   const loaderData = useLoaderData({ strict: false }) as
     | { release: ReleaseInfo; primaryId: string }
     | undefined;
   const release = loaderData?.release;
   const primaryId = loaderData?.primaryId ?? "github";
+  const notes = release?.body
+    ? splitReleaseNotes(release.body, locale.startsWith("zh") ? "zh" : "en")
+    : "";
 
   // Map release assets to platform cards by file extension — new platform
   // builds appear automatically as soon as GitHub ships them.
@@ -223,18 +228,16 @@ export function DownloadPage() {
           })}
         </div>
 
-        {release?.body ? (
+        {notes ? (
           <section className="mt-10 rounded-2xl border border-border bg-card/60 p-6 shadow-card">
             <h2 className="flex items-center gap-3 font-display text-xl text-foreground">
               {t("pages.download.releaseNotes")}
               <span className="font-mono text-xs font-normal text-muted-foreground">
-                {release.tag_name}
+                {release?.tag_name}
               </span>
             </h2>
             <div className="markdown-body mt-4">
-              <ReactMarkdown remarkPlugins={[remarkGfm]}>
-                {release.body}
-              </ReactMarkdown>
+              <ReactMarkdown remarkPlugins={[remarkGfm]}>{notes}</ReactMarkdown>
             </div>
           </section>
         ) : null}

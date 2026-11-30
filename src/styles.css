@@ -529,9 +529,16 @@
   font-style: italic;
 }
 .markdown-body table {
+  display: block;
   width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
   border-collapse: collapse;
   font-size: 0.92rem;
+}
+.markdown-body td code,
+.markdown-body th code {
+  word-break: break-all;
 }
 .markdown-body th,
 .markdown-body td {
