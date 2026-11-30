@@ -1,6 +1,8 @@
-# What Is WebRTC IP Leakage and How Can You Test It?
+# VPN Knowledge Scan: What Is a WebRTC Leak?
 
 A WebRTC leak = **your browser's real-time communication feature bypasses the VPN and exposes your real IP**. To build peer-to-peer audio/video connections, WebRTC enumerates all your network interfaces' IPs (LAN and public alike) — and that lookup doesn't go through HTTP proxies, rendering VPN/proxy protection useless for it.
+
+The "VPN Knowledge Scan" series walks through a VPN's leak blind spots one by one — this entry covers WebRTC, the most overlooked and most direct leak of them all.
 
 ---
 
@@ -12,6 +14,8 @@ A WebRTC leak = **your browser's real-time communication feature bypasses the VP
 WebRTC is the browser's built-in calling tech (Google Meet, Discord web, and friends use it). Establishing a P2P connection requires knowing "who can reach you directly" — so it enumerates every candidate address (ICE candidates): local IPs, NAT public IPs, relay IPs.
 
 The problem: **this enumeration happens at the browser layer, outside HTTP proxy rules**. SOCKS5/HTTP proxies can't intercept it — your proxy config doesn't govern WebRTC's UDP flows. Result: the browser shows a proxy IP while a single line of JS harvests your real IP.
+
+![WebRTC leak paths: HTTP rides the tunnel and shows the proxy IP, while ICE enumeration bypasses it and hands the real IP straight to the site](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/webrtc-leak-explained/webrtc-leak.en.svg)
 
 ## What it leaks
 
@@ -45,4 +49,4 @@ Browser-layer patches plug only the browser hole — other apps (Discord desktop
 - No-fuss approach: [MirrorSpeed](https://www.mirrorspeed.com/) — tunneled DNS + app coverage
 - Root fix: [AirLane](/en/download) TUN mode — system-level capture
 
-Related: [DNS leaks](/en/blog/what-is-a-dns-leak) · [What is TUN mode](/en/blog/what-is-tun-mode)
+Related: [UDP DNS leaks](/en/blog/what-is-a-dns-leak) · [QUIC leaks](/en/blog/what-is-quic-leak) · [What is TUN mode](/en/blog/what-is-tun-mode)

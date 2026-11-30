@@ -1,6 +1,8 @@
-# WebRTC 泄漏 IP 是什么？怎么检测
+# VPN 知识扫描贴：什么是 WebRTC 泄漏
 
 WebRTC 泄漏 = **浏览器的实时通信功能绕过 VPN，直接暴露你的真实 IP**。WebRTC 为了建点对点音视频连接，会收集本机所有网卡的 IP（包括局域网 IP 和公网 IP）——这个查询不经过 HTTP 代理，VPN/代理防护形同虚设。
+
+「VPN 知识扫描贴」系列逐条拆解 VPN 的泄漏盲区——本篇讲最容易被忽略、但泄漏最直接的 WebRTC。
 
 ---
 
@@ -12,6 +14,8 @@ WebRTC 泄漏 = **浏览器的实时通信功能绕过 VPN，直接暴露你的�
 WebRTC 是浏览器内置的视频通话技术（Google Meet、Discord 网页版都在用）。建立 P2P 连接需要知道"你能被谁直接连到"——所以它枚举本机所有候选地址（ICE candidates）：本地 IP、NAT 公网 IP、中继 IP。
 
 问题：**这个枚举发生在浏览器层面，不走 HTTP 代理**。SOCKS5/HTTP 代理拦截不到它——你的代理配置管不到 WebRTC 的 UDP 流量。结果：浏览器表面是代理 IP，WebRTC 接口却把你的真实 IP 拱手交出，网站一行 JS 就能拿到。
+
+![WebRTC 泄漏路径示意：HTTP 走隧道拿到代理 IP，ICE 枚举绕过代理把真实 IP 直送网站](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/webrtc-leak-explained/webrtc-leak.zh.svg)
 
 ## 泄漏什么
 
@@ -45,4 +49,4 @@ WebRTC 是浏览器内置的视频通话技术（Google Meet、Discord 网页版
 - 不折腾方案：[MirrorSpeed](https://www.mirrorspeed.com/) 隧道内 DNS + 应用层覆盖
 - 根治方案：[AirLane](/download) TUN 模式系统级接管
 
-相关阅读：[DNS 泄漏](/blog/what-is-a-dns-leak) · [TUN 模式是什么](/blog/what-is-tun-mode)
+相关阅读：[UDP DNS 泄漏](/blog/what-is-a-dns-leak) · [QUIC 泄漏](/blog/what-is-quic-leak) · [TUN 模式是什么](/blog/what-is-tun-mode)

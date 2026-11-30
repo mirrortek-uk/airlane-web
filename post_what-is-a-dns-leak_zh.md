@@ -1,6 +1,8 @@
-# DNS 泄漏是什么？如何预防
+# VPN 知识扫描贴：什么是 UDP DNS 泄漏（DNS Leak）
 
-DNS 泄漏 = **流量走了隧道，但域名查询还在裸奔**。你访问 google.com 的流量可能加密着，但"查询 google.com 对应哪个 IP"这个动作明文发给了运营商——等于你做的事全藏了，但你要去的目的地全暴露了。
+DNS 泄漏 = **流量走了隧道，但域名查询还在裸奔**。你访问 google.com 的流量可能加密着，但"查询 google.com 对应哪个 IP"这个动作明文发给了运营商——等于你做的事全藏了，但你要去的目的地全暴露了。因为 DNS 默认走 UDP 53，它也是"UDP 类泄漏"里最经典的一种。
+
+「VPN 知识扫描贴」系列逐条拆解 VPN 的泄漏盲区——本篇从最经典的 DNS 泄漏讲起。
 
 ---
 
@@ -16,6 +18,8 @@ DNS 是互联网的电话簿：输入域名前先查它对应哪个 IP。正常�
 - **IPv6 漏网**：VPN 只接 IPv4，IPv6 的 DNS 走默认网卡
 - **智能 DNS 分流**：Windows 的 Smart Multi-Homed Name Resolution 并发查询所有网卡——最快的响应（通常是本地 DNS）胜出
 - **浏览器 DoH 独立**：浏览器自己跑 DoH 到 Cloudflare，绕过了 VPN 的 DNS 控制
+
+![DNS 泄漏路径示意：网页流量加密走隧道，DNS 查询明文直连运营商；修复后 DNS 在隧道出口解析](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-dns-leak/dns-leak-path.zh.svg)
 
 ## 怎么检测
 
@@ -43,4 +47,4 @@ DNS 是互联网的电话簿：输入域名前先查它对应哪个 IP。正常�
 - 一体方案：DNS 处理内置 —— [MirrorSpeed](https://www.mirrorspeed.com/)
 - 想看自己的 DNS 到底怎么走：[AirLane](/download) DNS 配置可视化 + Fake-IP 模式
 
-相关阅读：[WebRTC 泄漏](/blog/webrtc-leak-explained) · [DNS 劫持](/blog/dns-hijacking-explained) · [Fake-IP 模式](/blog/what-is-fake-ip-dns)
+相关阅读：[WebRTC 泄漏](/blog/webrtc-leak-explained) · [QUIC 泄漏](/blog/what-is-quic-leak) · [DNS 劫持](/blog/dns-hijacking-explained) · [Fake-IP 模式](/blog/what-is-fake-ip-dns)
