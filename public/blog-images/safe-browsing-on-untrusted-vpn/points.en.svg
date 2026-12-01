@@ -5,33 +5,33 @@
   <line x1="60" y1="106" x2="1140" y2="106" stroke="#334155" stroke-width="1.5"/>
   <circle cx="102" cy="148" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="157" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">01</text>
-  <text x="162" y="159" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Core principle: never trust the channel</text>
+  <text x="162" y="159" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">First, figure out who you're defending against</text>
   <line x1="162" y1="190" x2="1140" y2="190" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="232" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="241" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">02</text>
-  <text x="162" y="243" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Web browsing: HTTPS-only + encrypted DNS</text>
+  <text x="162" y="243" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">A counterintuitive fact: a VPN doesn't remove trust, it…</text>
   <line x1="162" y1="274" x2="1140" y2="274" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="316" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="325" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">03</text>
-  <text x="162" y="327" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Chat, files, remote access: E2E tools only</text>
+  <text x="162" y="327" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Three layers of defense: content, metadata, endpoint</text>
   <line x1="162" y1="358" x2="1140" y2="358" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="400" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="409" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">04</text>
-  <text x="162" y="411" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Accounts and auth: make a stolen password useless</text>
+  <text x="162" y="411" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Accounts and auth: make a captured password useless</text>
   <line x1="162" y1="442" x2="1140" y2="442" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="484" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="493" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">05</text>
-  <text x="162" y="495" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">System and device hardening: shrink the attack surface</text>
+  <text x="162" y="495" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">How to use a free VPN correctly</text>
   <line x1="162" y1="526" x2="1140" y2="526" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="568" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="577" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">06</text>
-  <text x="162" y="579" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Free-VPN-specific risks (the important part)</text>
+  <text x="162" y="579" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">What to simply never do on these networks</text>
   <line x1="162" y1="610" x2="1140" y2="610" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="652" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="661" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">07</text>
-  <text x="162" y="663" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">What to simply never do on these networks</text>
+  <text x="162" y="663" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">The quick checklist</text>
   <line x1="162" y1="694" x2="1140" y2="694" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="736" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="745" font-family="'Space Grotesk',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">08</text>
-  <text x="162" y="747" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">… +1 more sections</text>
+  <text x="162" y="747" font-family="'Space Grotesk',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">Related tools</text>
 </svg>

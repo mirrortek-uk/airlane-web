@@ -5,33 +5,33 @@
   <line x1="60" y1="106" x2="1140" y2="106" stroke="#334155" stroke-width="1.5"/>
   <circle cx="102" cy="148" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="157" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">01</text>
-  <text x="162" y="159" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">核心原则：信任不能交给链路</text>
+  <text x="162" y="159" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">先想清楚：你到底在防谁</text>
   <line x1="162" y1="190" x2="1140" y2="190" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="232" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="241" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">02</text>
-  <text x="162" y="243" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">网页访问：HTTPS Only + 加密 DNS</text>
+  <text x="162" y="243" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">一个反直觉的事实：VPN 不消除信任，只转移信任</text>
   <line x1="162" y1="274" x2="1140" y2="274" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="316" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="325" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">03</text>
-  <text x="162" y="327" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">聊天、文件、远程：只用端到端加密的工具</text>
+  <text x="162" y="327" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">三层防线：内容、元数据、端点</text>
   <line x1="162" y1="358" x2="1140" y2="358" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="400" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="409" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">04</text>
-  <text x="162" y="411" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">账号与认证：就算密码被截也别让它能登</text>
+  <text x="162" y="411" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">账号认证：就算密码被截，也别让它能登</text>
   <line x1="162" y1="442" x2="1140" y2="442" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="484" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="493" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">05</text>
-  <text x="162" y="495" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">系统与设备层：把暴露面压到最小</text>
+  <text x="162" y="495" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">免费 VPN 的正确使用姿势</text>
   <line x1="162" y1="526" x2="1140" y2="526" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="568" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="577" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">06</text>
-  <text x="162" y="579" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">免费 VPN 的额外风险（重点专项）</text>
+  <text x="162" y="579" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">这类网络上，这些事别做</text>
   <line x1="162" y1="610" x2="1140" y2="610" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="652" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="661" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">07</text>
-  <text x="162" y="663" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">这些操作，这类网络上别做</text>
+  <text x="162" y="663" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">快速落地清单</text>
   <line x1="162" y1="694" x2="1140" y2="694" stroke="#334155" stroke-width="1"/>
   <circle cx="102" cy="736" r="26" fill="none" stroke="#22c55e" stroke-width="2.5"/>
   <text x="102" y="745" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" font-weight="700" fill="#22c55e" text-anchor="middle">08</text>
-  <text x="162" y="747" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">…… 共 9 个小节</text>
+  <text x="162" y="747" font-family="'Space Grotesk','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#cbd5e1">相关产品</text>
 </svg>
