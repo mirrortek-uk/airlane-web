@@ -54,18 +54,32 @@ The core approach is identical — **resolve by domain origin + capture DNS insi
 | --- | --- | --- |
 | Split-DNS | ✅ domestic→local / overseas→encrypted upstream | ✅ domestic→Ali/system / overseas→remote via tunnel |
 | Core DNS capture | ✅ hijacked into core under TUN | ✅ same (sing-box hijack-dns) |
-| **Fake-IP** | ✅ 198.18 virtual IPs — queries never leave, zero latency, domain preserved | ❌ real resolution, no virtual range |
-| **Poisoning detection** | ✅ probes local answers for poisoning, auto-switches to encrypted channel | ❌ static per-domain paths, no runtime probe |
-| **Configurable upstreams** | ✅ three presets + custom DoH/DoT | ❌ hardcoded upstreams (Cloudflare/Google + Ali) |
-| **Encrypted DNS** | ✅ DoH available | ❌ **deliberately plaintext TCP** — more robust on bad nodes |
-| Observability/automation | ✅ chain-trace DNS hop, leak-test DNS dimension, one-click DNS profiles | ❌ none |
+| **Resolution mode** | ✅ Fake-IP virtual range — queries never leave, zero latency, domain preserved | ✅ real resolution — no virtual IPs, compatibility first |
+| **Poisoning response** | ✅ runtime probe + auto-switch to encrypted channel | ✅ static per-domain paths — no runtime probing, predictable |
+| **Upstream config** | ✅ three presets + custom DoH/DoT | ✅ locked to trusted upstreams (Cloudflare/Google + Ali) — zero decisions |
+| **Encrypted DNS** | ✅ DoH available | ✅ **deliberately plaintext TCP** — safe inside the tunnel, tougher on bad nodes |
+| Observability/automation | ✅ chain-trace DNS hop, leak-test DNS dimension, one-click DNS profiles | ✅ minimal by design — no toggles, the product decides for you |
 
 **The difference is fundamentally two user profiles**:
 
 - **AirLane treats DNS as a systems problem** — Fake-IP (queries never leave the device), poisoning detection (auto-bypass on poison), multiple presets + custom encrypted upstreams, and a chain-trace view. The advantage is **maximum control surface and verifiability** for people willing to understand the mechanics — you can see where every domain resolves, and the leak test proves rather than promises
-- **MirrorSpeed treats DNS as a reliability problem** — strips the advanced layers and keeps the most robust core: split + capture + **plaintext TCP DNS**. The advantage is **fault tolerance for free-tier users and bad-node conditions** — not feature-complete, but guaranteed to work on any node that can forward TCP
+- **MirrorSpeed treats DNS as a reliability problem** — same split + capture core, with the configuration surface collapsed to zero decisions: upstreams locked to a trusted set, **deliberate plaintext TCP** for connectivity on bad nodes, and static predictable behavior. The advantage is **fault tolerance for free-tier users and bad-node conditions** — not feature-complete, but guaranteed to work on any node that can forward TCP
 
 One line: **same architecture family — AirLane builds depth, MirrorSpeed builds toughness**.
+
+## What the rest of the market does (and why it doesn't fit China)
+
+Zoom out and you'll see the two products' "split-DNS + core capture" is the **proxy-client ecosystem's** standard — while big all-in-one VPNs took a different road:
+
+| Camp | Examples | DNS approach | China fit |
+| --- | --- | --- | --- |
+| **Big all-in-one VPNs** | ExpressVPN / Nord / Surfshark / Proton / Mullvad | **Full-tunnel resolution**: a private resolver on every server, all DNS through the tunnel unconditionally — ExpressVPN states plainly that all queries go through their servers regardless of split settings | Fine for privacy, but **domestic domains resolve overseas too** → wrong CDN edges, slow domestic sites. No split-DNS because their market doesn't need it |
+| **Rare exceptions** | Windscribe | Genuine split-DNS (per-domain alternate resolver, powered by Control D/ctrld) | Right idea, niche positioning |
+| **Enterprise split DNS** | Windows NRPT / Tailscale | Splits by trust domain: corp names to internal resolvers, rest to public | Different goal — intranet-vs-public, not anti-poisoning |
+| **Public encrypted resolvers** | Cloudflare 1.1.1.1 / NextDNS / AdGuard | Encrypted queries but **resolution only, no routing** | Fixes leaks, not the origin decision |
+| **Proxy-client ecosystem** | Clash/mihomo/sing-box/Shadowrocket, incl. AirLane & MirrorSpeed | **Split-DNS + core capture is the default**, Fake-IP or real resolution optional | The answer Chinese users voted for |
+
+The counterintuitive conclusion: **big vendors' "everything through our resolver" is right for privacy but exactly wrong for China** — it satisfies neither of the dual constraints from the start of this post (overseas needs poison-dodging, domestic needs CDN affinity). That's part of why the domestic mainstream is proxy clients, not all-in-one VPNs — and MirrorSpeed's plain-TCP-DNS trade-off for bad nodes is a detail even most proxy clients don't bother with.
 
 ## Verify your own config
 
