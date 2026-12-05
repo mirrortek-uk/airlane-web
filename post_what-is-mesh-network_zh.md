@@ -5,7 +5,7 @@ Mesh 网络是**设备间直接互联、多路径转发、无中心节点**的�
 ---
 
 
-![本文速览 — Mesh 组网是什么？实用入门](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-mesh-network/points.zh.svg)
+![本文速览 — Mesh 组网是什么？实用入门](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-mesh-network/points.zh.svg)
 
 ## 星型 vs Mesh
 

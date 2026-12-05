@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 代理链是什么？多跳连接是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-proxy-chaining/points.zh.svg)
+![本文速览 — 代理链是什么？多跳连接是怎么工作的](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-proxy-chaining/points.zh.svg)
 
 ## 单跳 vs 多跳
 

@@ -5,7 +5,7 @@ Domain-based routing is the most common splitting method in proxy clients — **
 ---
 
 
-![In this guide — How to Route Network Traffic Based on Do…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/domain-based-routing/points.en.svg)
+![In this guide — How to Route Network Traffic Based on Do…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/domain-based-routing/points.en.svg)
 
 ## Why domains are the natural splitting dimension
 

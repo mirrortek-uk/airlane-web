@@ -5,7 +5,7 @@ Subscription import is the standard "airport model" operation — **paste the pr
 ---
 
 
-![In this guide — How to Import and Manage Proxy Subscript…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/import-proxy-subscription/points.en.svg)
+![In this guide — How to Import and Manage Proxy Subscript…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/import-proxy-subscription/points.en.svg)
 
 ## Step 1: get the subscription link
 

@@ -5,7 +5,7 @@ ASN（Autonomous System Number，自治系统号）是**互联网路由层的"�
 ---
 
 
-![本文速览 — ASN 是什么？它和 IP 地址什么关系](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-asn/points.zh.svg)
+![本文速览 — ASN 是什么？它和 IP 地址什么关系](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-an-asn/points.zh.svg)
 
 ## 互联网是"自治系统的联邦"
 

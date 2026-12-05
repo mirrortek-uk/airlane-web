@@ -5,7 +5,7 @@ Policy-Based Routing is the idea of **routing traffic by policy rather than by s
 ---
 
 
-![In this guide — What Is Policy-Based Routing (PBR)?](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-policy-based-routing/points.en.svg)
+![In this guide — What Is Policy-Based Routing (PBR)?](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-policy-based-routing/points.en.svg)
 
 ## PBR vs traditional routing
 

@@ -6,7 +6,7 @@ DoH = **DNS over HTTPS（RFC 8484）**：把 DNS 查询装进 HTTPS 加密通道
 
 ---
 
-![本文速览 — VPN 知识扫盲贴：什么是 DoH](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-doh/points.zh.svg)
+![本文速览 — VPN 知识扫盲贴：什么是 DoH](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-doh/points.zh.svg)
 
 ## 先补一课：DNS 为什么是隐私短板
 
@@ -17,7 +17,7 @@ DNS 协议诞生于 1983 年，那个年代根本没考虑隐私：查询走 UDP
 
 加密 DNS 就是要堵这两个窟窿：既不让别人看，也不让别人改。
 
-![传统 DNS 明文 vs DoH 加密路径：UDP 53 裸奔被运营商看到篡改，DoH 混进 HTTPS 443 流量无法区分](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-doh/doh-path.zh.svg)
+![传统 DNS 明文 vs DoH 加密路径：UDP 53 裸奔被运营商看到篡改，DoH 混进 HTTPS 443 流量无法区分](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-doh/doh-path.zh.svg)
 
 ## DoH 怎么工作（RFC 8484 讲了什么）
 

@@ -356,7 +356,7 @@ curl -X POST https://www.airlane.cloud/api/public/devices/resources \
 
 ## 9. 版本更新检查与安装包镜像
 
-发布事实源是公开仓库 `mirrortek-uk/AirLane-releases` 的 Releases。
+发布事实源是公开仓库 `MirrorGroup/AirLane-releases` 的 Releases。
 官网提供两个免鉴权接口，客户端把 `update.rs` 里的 `RELEASES_API`
 常量换成 §9.1 即可切换更新源（响应与 GitHub API 同构）。
 

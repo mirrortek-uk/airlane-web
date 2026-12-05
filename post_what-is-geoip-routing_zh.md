@@ -5,7 +5,7 @@ GeoIP 路由是**按目标 IP 的地理归属分流**——`geoip-cn → direct`
 ---
 
 
-![本文速览 — GeoIP 路由是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-geoip-routing/points.zh.svg)
+![本文速览 — GeoIP 路由是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-geoip-routing/points.zh.svg)
 
 ## GeoIP 是什么
 

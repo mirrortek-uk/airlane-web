@@ -1,6 +1,6 @@
 # Best VPNs for China in 2026: Tested & Working Picks (Continuously Updated)
 
-![Best VPNs for China 2026](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/cover.jpg)
+![Best VPNs for China 2026](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/cover.jpg)
 
 As China's network environment keeps evolving, getting reliable access to the global internet has become increasingly complicated. Several once-popular VPNs have seen connection success rates drop and speeds fluctuate — some can no longer reliably reach Google, Netflix, or other overseas services. A VPN that maintains stable connections and consistent access matters more than ever. And while there are plenty of VPN products on the market, quality varies wildly; some are outright misleading.
 
@@ -117,7 +117,7 @@ TrustedServer (RAM-only) infrastructure, audited no-logs policy, kill switch, an
 
 ### 3. [MirrorSpeed](https://www.mirrorspeed.com/) — the new free, unlimited, high-bandwidth option
 
-![MirrorSpeed](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/mirrorspeed-icon.png)
+![MirrorSpeed](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/mirrorspeed-icon.png)
 
 MirrorSpeed is a newer independent VPN client taking a different route from the traditional brands: **it runs a large pool of free, unlimited-traffic, high-bandwidth servers.** The free nodes alone cover everyday browsing, research and video; the paid tier unlocks all 20+ locations and up to 1000 Mbps per user.
 
@@ -228,7 +228,7 @@ StealthVPN/OpenWeb protocols keep working when others fail; pricey but dependabl
 
 ### 7. [MirrorSpeed](https://www.mirrorspeed.com/) — the free, unlimited newcomer
 
-![MirrorSpeed](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/mirrorspeed-icon.png)
+![MirrorSpeed](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/mirrorspeed-icon.png)
 
 Why we recommend it:
 
@@ -262,7 +262,7 @@ Sounds great on paper — dedicated IP, unmetered traffic, your own rules. In pr
 
 Everything above is finished VPN services. If you already hold an **airport subscription** (Clash/Mihomo/sing-box subscription links or share URIs) — or bought VPS/residential-IP resources on platforms like PoolVIP — you still need a good **client** to run them. A new airport-client tool worth knowing: **[AirLane](https://www.airlane.cloud)** ([https://www.airlane.cloud](https://www.airlane.cloud)).
 
-![AirLane](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/brand/og-image.svg)
+![AirLane](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/brand/og-image.svg)
 
 AirLane is a visual proxy client built on the sing-box core — positioned as a modern management surface for airport subscriptions and self-owned nodes:
 

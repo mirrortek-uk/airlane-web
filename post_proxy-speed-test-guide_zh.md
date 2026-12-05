@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 怎么测代理的速度、延迟和连接质量](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-speed-test-guide/points.zh.svg)
+![本文速览 — 怎么测代理的速度、延迟和连接质量](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/proxy-speed-test-guide/points.zh.svg)
 
 ## 先分清三个维度
 

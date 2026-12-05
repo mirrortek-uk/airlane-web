@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — VPN 能隐藏浏览记录吗？你需要知道的真相](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/does-vpn-hide-browsing-history/points.zh.svg)
+![本文速览 — VPN 能隐藏浏览记录吗？你需要知道的真相](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/does-vpn-hide-browsing-history/points.zh.svg)
 
 ## 对谁隐藏，对谁不隐藏
 

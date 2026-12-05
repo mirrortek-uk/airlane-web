@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 怎么导入和管理代理订阅](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/import-proxy-subscription/points.zh.svg)
+![本文速览 — 怎么导入和管理代理订阅](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/import-proxy-subscription/points.zh.svg)
 
 ## 第一步：拿到订阅链接
 

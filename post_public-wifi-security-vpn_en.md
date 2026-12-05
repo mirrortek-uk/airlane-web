@@ -5,7 +5,7 @@ The fundamental risk of public Wi-Fi: **you're sharing a local network with stra
 ---
 
 
-![In this guide — Public Wi-Fi Security: Why Should You Us…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/public-wifi-security-vpn/points.en.svg)
+![In this guide — Public Wi-Fi Security: Why Should You Us…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/public-wifi-security-vpn/points.en.svg)
 
 ## Real attacks on public Wi-Fi
 

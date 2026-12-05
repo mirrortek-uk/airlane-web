@@ -5,7 +5,7 @@ import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 
 /**
  * Upload an image to the GitHub repo's public/images/ directory.
- * The image is served via jsDelivr CDN: https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/images/<path>
+ * The image is served via jsDelivr CDN: https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/images/<path>
  *
  * Requires GITHUB_TOKEN environment variable with repo write access.
  */
@@ -24,7 +24,7 @@ export const uploadImage = createServerFn({ method: "POST" })
       throw new Error("GITHUB_TOKEN is not configured on the server");
     }
 
-    const repo = "mirrortek-uk/airlane-web";
+    const repo = "MirrorGroup/airlane-web";
     const branch = "main";
     // Sanitize subdir and filename to prevent path traversal
     const safeSubdir = data.subdir.replace(/[^a-zA-Z0-9-_]/g, "");

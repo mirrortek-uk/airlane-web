@@ -5,7 +5,7 @@ Random proxy disconnects (every few minutes/hours) are the most annoying proxy p
 ---
 
 
-![In this guide — How to Fix a Proxy Connection That Keeps…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-keeps-disconnecting-fix/points.en.svg)
+![In this guide — How to Fix a Proxy Connection That Keeps…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/proxy-keeps-disconnecting-fix/points.en.svg)
 
 ## First classify: what kind of disconnect
 

@@ -5,7 +5,7 @@ Similar names, completely different layers: **SOCKS5 is a generic relay protocol
 ---
 
 
-![In this guide — Shadowsocks vs SOCKS5: How Are They Diff…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/shadowsocks-vs-socks5/points.en.svg)
+![In this guide — Shadowsocks vs SOCKS5: How Are They Diff…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/shadowsocks-vs-socks5/points.en.svg)
 
 ## Side by side
 

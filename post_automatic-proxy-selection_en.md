@@ -5,7 +5,7 @@ Automatic proxy selection is the client **picking nodes for you** — no hand-tr
 ---
 
 
-![In this guide — How Does Automatic Proxy Server Selectio…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/automatic-proxy-selection/points.en.svg)
+![In this guide — How Does Automatic Proxy Server Selectio…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/automatic-proxy-selection/points.en.svg)
 
 ## Manual vs automatic
 

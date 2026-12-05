@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 代理显示已连接但上不了网？排查指南](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-connected-no-internet/points.zh.svg)
+![本文速览 — 代理显示已连接但上不了网？排查指南](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/proxy-connected-no-internet/points.zh.svg)
 
 ## 先分层：哪里断了
 

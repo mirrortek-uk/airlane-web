@@ -21,7 +21,7 @@ def req(method, path, payload=None):
     raw = urllib.request.urlopen(r).read()
     return json.loads(raw) if raw else []
 
-IMG = 'https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images'
+IMG = 'https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images'
 
 SECTIONS = [
     {'slug': 'getting-started', 'title_zh': '开始使用', 'title_en': 'Getting Started', 'position': 1},
@@ -33,8 +33,8 @@ SECTIONS = [
     {'slug': 'protocols', 'title_zh': '参考', 'title_en': 'Reference', 'position': 7},
 ]
 
-STUB_ZH = '> 本页正在编写中。可以先看看相关页面，或到 [GitHub](https://github.com/mirrortek-uk/airlane-web/issues) 提问。\n\n- [欢迎使用 AirLane](/docs/welcome)\n- [Mesh 是什么](/docs/mesh-intro)\n- [共享网络资源池](/docs/poolvip)\n'
-STUB_EN = '> This page is being written. In the meantime, check related pages or ask on [GitHub](https://github.com/mirrortek-uk/airlane-web/issues).\n\n- [Welcome to AirLane](/en/docs/welcome)\n- [What is Mesh](/en/docs/mesh-intro)\n- [Shared resource pool](/en/docs/poolvip)\n'
+STUB_ZH = '> 本页正在编写中。可以先看看相关页面，或到 [GitHub](https://github.com/MirrorGroup/airlane-web/issues) 提问。\n\n- [欢迎使用 AirLane](/docs/welcome)\n- [Mesh 是什么](/docs/mesh-intro)\n- [共享网络资源池](/docs/poolvip)\n'
+STUB_EN = '> This page is being written. In the meantime, check related pages or ask on [GitHub](https://github.com/MirrorGroup/airlane-web/issues).\n\n- [Welcome to AirLane](/en/docs/welcome)\n- [What is Mesh](/en/docs/mesh-intro)\n- [Shared resource pool](/en/docs/poolvip)\n'
 
 PAGES = []
 
@@ -1227,7 +1227,7 @@ PAGES.append({
 
 - 切「直连」分流方案确认基础网络正常 → 再切回来二分定位。
 - [决策追踪](/docs/decision-trace)回放一条失败连接：卡在哪一跳一目了然。
-- 到 [GitHub](https://github.com/mirrortek-uk/airlane-web/issues) 提 issue，附上诊断结果截图。''',
+- 到 [GitHub](https://github.com/MirrorGroup/airlane-web/issues) 提 issue，附上诊断结果截图。''',
  'body_en': '''Don't debug by hand first — Tools → Network diagnostics exists for exactly this: a dozen checks in one pass, and most problems get pinpointed immediately.
 
 <div class="shot"><div class="frame"><span class="frame-t">Tools · Diagnostics</span><img class="frame-img" src="{IMG}/health/diagnostics.png" alt="Network diagnostics results"></div><p class="cap">Every check comes back with a result and a fix hint (UI in Chinese)</p></div>
@@ -1252,7 +1252,7 @@ Tools → Config check scans for port conflicts, dead rulesets and broken profil
 
 - Switch to the "Direct" profile to confirm base connectivity, then bisect from there.
 - Replay a failed connection in [decision tracing](/en/docs/decision-trace) — the broken hop is obvious.
-- File an issue on [GitHub](https://github.com/mirrortek-uk/airlane-web/issues) with a diagnostics screenshot.''',
+- File an issue on [GitHub](https://github.com/MirrorGroup/airlane-web/issues) with a diagnostics screenshot.''',
 })
 
 PAGES.append({
@@ -1408,7 +1408,7 @@ PAGES.append({
 
 - **更新后异常**：分流方案快照可回滚；订阅有[版本历史](/docs/nodes)。
 - **日志在哪**：[洞察 → 内核日志](/docs/connections)，反馈问题时附上。
-- 还不行 → [GitHub Issues](https://github.com/mirrortek-uk/airlane-web/issues)。''',
+- 还不行 → [GitHub Issues](https://github.com/MirrorGroup/airlane-web/issues)。''',
  'body_en': '''## Windows
 
 - **Won't open / white screen**: missing WebView2 runtime — install Microsoft's WebView2 Runtime and retry.
@@ -1436,7 +1436,7 @@ PAGES.append({
 
 - **Broke after an update**: routing-profile snapshots roll back; subscriptions have [version history](/en/docs/nodes).
 - **Where are logs**: Insights → Core logs (see [Connections & Logs](/en/docs/connections)) — attach them when reporting.
-- Still stuck → [GitHub Issues](https://github.com/mirrortek-uk/airlane-web/issues).''',
+- Still stuck → [GitHub Issues](https://github.com/MirrorGroup/airlane-web/issues).''',
 })
 
 PAGES.append({
@@ -1584,7 +1584,7 @@ PAGES.append({
  'summary_en': 'What changed in each release: features, fixes and protocol support updates.',
  'body_zh': '''## 最新版本
 
-完整版本历史和安装包见 [GitHub Releases](https://github.com/mirrortek-uk/airlane-web/releases) 与[下载页](/download)。
+完整版本历史和安装包见 [GitHub Releases](https://github.com/MirrorGroup/airlane-web/releases) 与[下载页](/download)。
 
 ## v1.4
 
@@ -1602,7 +1602,7 @@ PAGES.append({
 <div class="co note"><div><div class="co-t">文档同步更新</div>本文档站点随产品版本更新——页面右上角的「更新日期」显示每页的最后修订时间。</div></div>''',
  'body_en': '''## Latest
 
-Full release history and installers: [GitHub Releases](https://github.com/mirrortek-uk/airlane-web/releases) and the [download page](/download).
+Full release history and installers: [GitHub Releases](https://github.com/MirrorGroup/airlane-web/releases) and the [download page](/download).
 
 ## v1.4
 

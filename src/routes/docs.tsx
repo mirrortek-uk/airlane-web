@@ -189,7 +189,7 @@ export function DocsLayout() {
                 <>
                   在{" "}
                   <a
-                    href="https://github.com/mirrortek-uk/airlane-web/issues"
+                    href="https://github.com/MirrorGroup/airlane-web/issues"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -201,7 +201,7 @@ export function DocsLayout() {
                 <>
                   Open an{" "}
                   <a
-                    href="https://github.com/mirrortek-uk/airlane-web/issues"
+                    href="https://github.com/MirrorGroup/airlane-web/issues"
                     target="_blank"
                     rel="noreferrer"
                   >

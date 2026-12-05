@@ -5,7 +5,7 @@ Latency is **the time a packet takes from source to destination**, measured in m
 ---
 
 
-![In this guide — What Is Network Latency and How Can You…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-latency/points.en.svg)
+![In this guide — What Is Network Latency and How Can You…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-network-latency/points.en.svg)
 
 ## Latency vs bandwidth: two different axes
 

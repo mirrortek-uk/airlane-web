@@ -5,7 +5,7 @@ IP 信誉是**这个 IP 地址的"历史信用记录"**——有没有被用于�
 ---
 
 
-![本文速览 — IP 信誉是什么？为什么它很重要](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-ip-reputation/points.zh.svg)
+![本文速览 — IP 信誉是什么？为什么它很重要](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-ip-reputation/points.zh.svg)
 
 ## 信誉从哪来：多方打分
 

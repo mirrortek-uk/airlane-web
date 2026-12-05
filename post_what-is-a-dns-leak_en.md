@@ -7,7 +7,7 @@ The "VPN Knowledge Scan" series walks through a VPN's leak blind spots one by on
 ---
 
 
-![In this guide — What Is a DNS Leak and How Can You Preve…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-dns-leak/points.en.svg)
+![In this guide — What Is a DNS Leak and How Can You Preve…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-a-dns-leak/points.en.svg)
 
 ## Why leaks happen
 
@@ -19,7 +19,7 @@ DNS is the internet's phone book: before loading a domain you look up its IP. No
 - **Windows smart multi-homing**: queries fire on all interfaces concurrently — fastest reply (usually local DNS) wins
 - **Browser DoH independence**: the browser runs its own DoH to Cloudflare, bypassing the VPN's DNS control
 
-![DNS leak paths: web traffic encrypted through the tunnel while DNS queries go plaintext to the ISP; after the fix, DNS resolves at the tunnel exit](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-dns-leak/dns-leak-path.en.svg)
+![DNS leak paths: web traffic encrypted through the tunnel while DNS queries go plaintext to the ISP; after the fix, DNS resolves at the tunnel exit](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-a-dns-leak/dns-leak-path.en.svg)
 
 ## How to test
 

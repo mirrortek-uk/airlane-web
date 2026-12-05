@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 网络路径追踪是什么？有什么用](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-path-tracing/points.zh.svg)
+![本文速览 — 网络路径追踪是什么？有什么用](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-network-path-tracing/points.zh.svg)
 
 ## traceroute 的原理：TTL 的妙用
 

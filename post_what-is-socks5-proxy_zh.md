@@ -5,7 +5,7 @@ SOCKS5 是最流行的通用代理协议：**它不关心流量内容，只做"�
 ---
 
 
-![本文速览 — SOCKS5 代理是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-socks5-proxy/points.zh.svg)
+![本文速览 — SOCKS5 代理是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-socks5-proxy/points.zh.svg)
 
 ## SOCKS5 的核心特征
 

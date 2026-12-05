@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 端到端加密是什么](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-e2e-encryption/points.zh.svg)
+![本文速览 — 端到端加密是什么](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-e2e-encryption/points.zh.svg)
 
 ## E2EE vs 传输加密 vs 链路加密
 

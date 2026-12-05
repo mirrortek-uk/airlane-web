@@ -5,7 +5,7 @@ By 2027 the mainstream proxy protocols have converged to a handful: VLESS+Realit
 ---
 
 
-![In this guide — How to Choose the Right Proxy Protocol f…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/choose-proxy-protocol/points.en.svg)
+![In this guide — How to Choose the Right Proxy Protocol f…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/choose-proxy-protocol/points.en.svg)
 
 ## Three questions first
 

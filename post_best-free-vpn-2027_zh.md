@@ -2,7 +2,7 @@
 
 免费 VPN 市场 90% 是坑：要么偷偷卖你的浏览数据，要么限速到不可用，要么干脆连不上。这份榜单只收录**真正免费可用、商业模式透明**的 7 款，并且特别标注了国内可用性 —— 这是大多数英文榜单完全忽略的维度。
 
-![2027 最好的免费 VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/best-free-vpn-2027/cover.zh.svg)
+![2027 最好的免费 VPN](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/best-free-vpn-2027/cover.zh.svg)
 
 > **评测声明**：我们从免费额度、速度、隐私政策、国内可用性、升级价格五个维度评分。榜单中 MirrorSpeed 和 AirLane 是本站产品，评测标准与其他产品一致；其他产品不含任何推广链接。
 
@@ -20,7 +20,7 @@
 
 ## 免费额度一图看懂
 
-![免费额度对比](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/best-free-vpn-2027/quota.zh.svg)
+![免费额度对比](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/best-free-vpn-2027/quota.zh.svg)
 
 ---
 

@@ -2,13 +2,13 @@
 
 找 v2rayNG / v2ray 平替，先分清你要的是哪一种：**手里有机场订阅、要一个更强的客户端** → 首选 **AirLane**（sing-box 内核、38+ 协议全兼容、订阅一键迁移）；**没有订阅、只想装上就能用** → 选 **MirrorSpeed**（免费不限流量的独立 VPN，不需要任何节点）。下面按需求逐一拆解，再给出全平台客户端备选清单。
 
-![2027 v2ray 平替软件](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/v2ray-alternatives-2027/cover.zh.svg)
+![2027 v2ray 平替软件](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/v2ray-alternatives-2027/cover.zh.svg)
 
 ---
 
 ## 30 秒快速选择
 
-![选择决策图](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/v2ray-alternatives-2027/choose.zh.svg)
+![选择决策图](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/v2ray-alternatives-2027/choose.zh.svg)
 
 | 你的情况 | 推荐 |
 | --- | --- |

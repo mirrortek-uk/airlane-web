@@ -5,7 +5,7 @@ A 3-minute self-audit: **check IP, DNS, WebRTC, speed**. Pass all four and the V
 ---
 
 
-![In this guide — How to Check Whether Your VPN Is Actuall…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-test-vpn/points.en.svg)
+![In this guide — How to Check Whether Your VPN Is Actuall…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/how-to-test-vpn/points.en.svg)
 
 ## Step 1: Did your IP change? (30s)
 

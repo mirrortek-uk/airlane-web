@@ -6,7 +6,7 @@
 
 ---
 
-![本文速览 — 关于 VPN 里面的 DNS 配置，你一定要明白的原理与陷阱](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-dns-config-guide/points.zh.svg)
+![本文速览 — 关于 VPN 里面的 DNS 配置，你一定要明白的原理与陷阱](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-dns-config-guide/points.zh.svg)
 
 ## 为什么 DNS 是地基：先解析，后连接
 
@@ -25,7 +25,7 @@
 
 所以正确解法的形状必然是**分流（Split-DNS）**：国内域名留在本地解析（快、CDN 亲和、不被投毒），海外域名送进隧道远端解析（绕开投毒、拿到真实 IP）——**谁污染谁绕开，谁近谁解析**。
 
-![DNS 分流路径：国内域名走本地解析拿到就近 CDN IP 直连，海外域名走隧道远端解析拿真实 IP 走代理；海外域名误走本地 DNS 会被投毒拿到假 IP](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-dns-config-guide/split-dns-flow.zh.svg)
+![DNS 分流路径：国内域名走本地解析拿到就近 CDN IP 直连，海外域名走隧道远端解析拿真实 IP 走代理；海外域名误走本地 DNS 会被投毒拿到假 IP](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-dns-config-guide/split-dns-flow.zh.svg)
 
 ## 没配好的三种典型故障
 

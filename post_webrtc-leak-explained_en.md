@@ -7,7 +7,7 @@ The "VPN Knowledge Scan" series walks through a VPN's leak blind spots one by on
 ---
 
 
-![In this guide — What Is WebRTC IP Leakage and How Can Yo…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/webrtc-leak-explained/points.en.svg)
+![In this guide — What Is WebRTC IP Leakage and How Can Yo…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/webrtc-leak-explained/points.en.svg)
 
 ## Why WebRTC leaks
 
@@ -15,7 +15,7 @@ WebRTC is the browser's built-in calling tech (Google Meet, Discord web, and fri
 
 The problem: **this enumeration happens at the browser layer, outside HTTP proxy rules**. SOCKS5/HTTP proxies can't intercept it — your proxy config doesn't govern WebRTC's UDP flows. Result: the browser shows a proxy IP while a single line of JS harvests your real IP.
 
-![WebRTC leak paths: HTTP rides the tunnel and shows the proxy IP, while ICE enumeration bypasses it and hands the real IP straight to the site](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/webrtc-leak-explained/webrtc-leak.en.svg)
+![WebRTC leak paths: HTTP rides the tunnel and shows the proxy IP, while ICE enumeration bypasses it and hands the real IP straight to the site](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/webrtc-leak-explained/webrtc-leak.en.svg)
 
 ## What it leaks
 

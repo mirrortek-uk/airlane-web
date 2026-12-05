@@ -5,7 +5,7 @@ IP 轮换是**按策略自动更换出口 IP** 的机制——每请求换一个
 ---
 
 
-![本文速览 — IP 轮换是什么？什么时候该用它](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-ip-rotation/points.zh.svg)
+![本文速览 — IP 轮换是什么？什么时候该用它](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-ip-rotation/points.zh.svg)
 
 ## 为什么需要换 IP
 

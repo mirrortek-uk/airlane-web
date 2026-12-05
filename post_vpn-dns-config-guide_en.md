@@ -6,7 +6,7 @@ This post covers the real principles: why DNS config matters so much on Chinese 
 
 ---
 
-![In this guide — VPN DNS configuration: principles and traps](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-dns-config-guide/points.en.svg)
+![In this guide — VPN DNS configuration: principles and traps](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-dns-config-guide/points.en.svg)
 
 ## Why DNS is the foundation: resolve first, connect second
 
@@ -25,7 +25,7 @@ DNS config is hard on domestic Chinese networks because **two opposing requireme
 
 So the correct design is necessarily **split-DNS**: domestic domains resolve locally (fast, CDN-optimal, unpoisoned), overseas domains resolve remotely inside the tunnel (dodging poisoning, getting real IPs) — **whoever poisons gets bypassed, whoever is near does the resolving**.
 
-![Split-DNS paths: domestic domains resolve locally to nearest CDN IP and go direct; overseas domains resolve remotely inside the tunnel to real IPs and go via proxy; an overseas domain mistakenly sent to local DNS gets a poisoned fake IP](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-dns-config-guide/split-dns-flow.en.svg)
+![Split-DNS paths: domestic domains resolve locally to nearest CDN IP and go direct; overseas domains resolve remotely inside the tunnel to real IPs and go via proxy; an overseas domain mistakenly sent to local DNS gets a poisoned fake IP](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-dns-config-guide/split-dns-flow.en.svg)
 
 ## The three classic failure modes of bad config
 

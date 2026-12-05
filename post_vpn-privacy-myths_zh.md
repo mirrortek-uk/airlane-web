@@ -5,7 +5,7 @@ VPN 被神化也被污名化——"开了就匿名"和"VPN 没用"都是错的�
 ---
 
 
-![本文速览 — VPN 隐私十大误区，逐一击破](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-privacy-myths/points.zh.svg)
+![本文速览 — VPN 隐私十大误区，逐一击破](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-privacy-myths/points.zh.svg)
 
 ## 误区 1："VPN 让我完全匿名"
 

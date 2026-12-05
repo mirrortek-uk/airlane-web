@@ -6,13 +6,13 @@
 
 ---
 
-![本文速览 — 2027 年了，你是否明白 VPN 如何保护您的隐私](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-vpn-protects-privacy/points.zh.svg)
+![本文速览 — 2027 年了，你是否明白 VPN 如何保护您的隐私](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/how-vpn-protects-privacy/points.zh.svg)
 
 ## 隐私不是一件事：你在对四种人隐藏
 
 "保护隐私"太笼统了。一条 VPN 连接的链路上站着四种观察者，VPN 对每一种的防御方式、效果、边界都不同：
 
-![VPN 链路上的四种观察者：ISP 看到密文、审查者看到伪装流量、网站看到出口 IP、服务商理论上看到一切](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-vpn-protects-privacy/who-sees-what.zh.svg)
+![VPN 链路上的四种观察者：ISP 看到密文、审查者看到伪装流量、网站看到出口 IP、服务商理论上看到一切](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/how-vpn-protects-privacy/who-sees-what.zh.svg)
 
 | 观察者 | 没有你时它看到 | VPN 挡掉什么 | 挡不住什么 |
 | --- | --- | --- | --- |

@@ -2,7 +2,7 @@
 
 Want your computer to "look like it's in the US"? AirLane can get you there — with one honest caveat: **the network layer can be made nearly indistinguishable, but not every physical/device-level signal becomes American.** This article explains what AirLane can and cannot do, and how to align the layers — virtual network, virtual location, browser fingerprint — into a stable US work environment (for services like Claude, Google, or Netflix that require a US IP and consistent environment).
 
-![Build a US-located work computer](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/us-work-environment/cover.en.svg)
+![Build a US-located work computer](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/us-work-environment/cover.en.svg)
 
 ---
 
@@ -55,7 +55,7 @@ Traffic Classifier
         └── Private      →  DIRECT
 ```
 
-![Smart split routing](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/us-work-environment/split-routing.en.svg)
+![Smart split routing](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/us-work-environment/split-routing.en.svg)
 
 Domestic services stay fast and unaffected — only the destinations that need a US identity take the US exit. That's what a "work computer" should look like, not a blanket tunnel.
 
@@ -65,7 +65,7 @@ Domestic services stay fast and unaffected — only the destinations that need a
 
 To do this properly, think in five layers. AirLane fully owns layer 1; the other four need configuration alongside it:
 
-![Five layers](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/us-work-environment/layers.en.svg)
+![Five layers](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/us-work-environment/layers.en.svg)
 
 | Layer | Contents | Can AirLane solve it? |
 |-------|----------|-----------------------|

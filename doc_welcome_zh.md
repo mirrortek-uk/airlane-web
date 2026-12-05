@@ -32,7 +32,7 @@
 <div class="frame">
 <div class="chrome"><i></i><i></i><i></i><span class="t">AirLane — 仪表盘</span></div>
 <div class="frame-img">
-<img src="https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/dashboard.png" alt="AirLane 仪表盘：连接卡片、实时流量与网络健康度">
+<img src="https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/dashboard.png" alt="AirLane 仪表盘：连接卡片、实时流量与网络健康度">
 <span class="hs" data-i="0" style="left:9%;top:15%">1</span>
 <span class="hs" data-i="1" style="left:25%;top:25%">2</span>
 <span class="hs" data-i="2" style="left:89%;top:27%">3</span>
@@ -56,7 +56,7 @@
 <div class="frame">
 <div class="chrome"><i></i><i></i><i></i><span class="t">AirLane — 流量转发路径</span></div>
 <div class="frame-img">
-<img src="https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/route-path.png" alt="流量转发路径与出口选择表">
+<img src="https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/route-path.png" alt="流量转发路径与出口选择表">
 <span class="hs" data-i="0" style="left:30%;top:28%">1</span>
 <span class="hs" data-i="1" style="left:48%;top:28%">2</span>
 <span class="hs" data-i="2" style="left:91%;top:14%">3</span>
@@ -74,17 +74,17 @@
 
 ## 网络：出口分组与局域网共享
 
-![网络出口分组：AI 服务、流媒体、社交通讯等](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/exit-groups.png)
+![网络出口分组：AI 服务、流媒体、社交通讯等](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/exit-groups.png)
 
 出口按**用途**分组：AI 服务走美国、流媒体走德国、社交通讯走英国……每组独立选择器，互不干扰。
 
-![局域网共享设置](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/lan-share.png)
+![局域网共享设置](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/lan-share.png)
 
 开启**局域网共享**后，手机、电视、平板可以直接把电脑的出口当代理用（默认端口 7891，可选接入认证），无需在每台设备上重复安装配置。
 
 ## 订阅：节点与配置管理
 
-![添加配置：远程订阅、本地文件、手动添加](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/add-subscription.png)
+![添加配置：远程订阅、本地文件、手动添加](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/add-subscription.png)
 
 三种导入方式：远程订阅 URL、本地文件、手动添加单个节点，支持定时自动更新与订阅源管理。
 
@@ -103,7 +103,7 @@
 <div class="frame">
 <div class="chrome"><i></i><i></i><i></i><span class="t">AirLane — 策略总览</span></div>
 <div class="frame-img">
-<img src="https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/policy-overview.png" alt="策略总览：流分类、流行为、流策略与出口池">
+<img src="https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/policy-overview.png" alt="策略总览：流分类、流行为、流策略与出口池">
 <span class="hs" data-i="0" style="left:43%;top:28%">1</span>
 <span class="hs" data-i="1" style="left:60%;top:38%">2</span>
 <span class="hs" data-i="2" style="left:40%;top:46%">3</span>
@@ -132,7 +132,7 @@
 
 规则集支持 GEOSITE、GEOIP、远程 rule-provider 与本地内置集合（如 AirLane-AI 80 条、AirLane-Ads 广告库）。
 
-![路由链：策略编译后的实际匹配顺序](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/route-chain.png)
+![路由链：策略编译后的实际匹配顺序](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/route-chain.png)
 
 **路由链**展示策略编译进 sing-box 后的真实匹配顺序与每条规则的命中数 —— 你看到的不是"配置文件"，而是"正在运行的路由表"。配套工具：
 
@@ -143,7 +143,7 @@
 
 ## 洞察：看清每一字节的去向
 
-![实时连接：每条连接的进程、域名、规则与出口](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/connections.png)
+![实时连接：每条连接的进程、域名、规则与出口](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/connections.png)
 
 - **实时连接**：每条活动连接的进程、目标域名、命中规则、使用出口，代理 / 直连 / 拦截分类统计
 - **流量排行**：按 SNI 域名或应用进程排行的 Top 流量大户
@@ -153,24 +153,24 @@
 
 ## 工具：专业诊断工具集
 
-![链路追踪：单域名逐跳耗时分解](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/chain-trace.png)
+![链路追踪：单域名逐跳耗时分解](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/chain-trace.png)
 
 **链路追踪**把一个域名的完整路径逐跳拆开：入站 → DNS → 流分类 → 流策略 → 出口 → 目标，每段耗时单独计时，慢在哪一跳直接看见。
 
-![解锁检测：流媒体与 AI 服务可达性矩阵](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/unlock-test.png)
+![解锁检测：流媒体与 AI 服务可达性矩阵](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/unlock-test.png)
 
 - **解锁检测**：Netflix / Disney+ / ChatGPT / YouTube / TikTok 可达性矩阵，显示真实出口地区（全解锁 / 部分受限 / 不可用）
 - **泄漏检测**：出口、DNS、覆盖、路由、浏览器隐私五维实测，附严格防泄漏（WebRTC/STUN 拦截）与 IPv6 出站开关
 - **配置检查**：对即将生成的 sing-box 配置做 11 项校验，带"修复"按钮的项目可自动修正
 - **网络诊断**：14 项实时体检（内核进程、代理端口、TUN、DNS……），附故障自动切换的自愈记录，可导出报告
 
-![自动化：Profile、网络感知与定时任务](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/automation.png)
+![自动化：Profile、网络感知与定时任务](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/automation.png)
 
 **自动化**让 AirLane 按环境自己行动：Profile（整套策略 + DNS 配置一键切换）、网络感知触发器（切换 Wi-Fi 自动换 Profile）、定时任务。
 
 ## 设置：系统与内核
 
-![网络设置：TUN 模式、系统代理与混合端口](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/settings-network.png)
+![网络设置：TUN 模式、系统代理与混合端口](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/settings-network.png)
 
 - **TUN 模式**：接管系统级流量，IPv4/IPv6 双栈；内核服务常驻运行后 TUN 永久生效，无需重复提权
 - **系统代理 / 混合端口**：连接时通过系统代理接管 HTTP/HTTPS，本地混合端口默认 7890
@@ -180,7 +180,7 @@
 
 <div class="co warn"><div><b>注意</b>TUN 模式需要管理员权限与 Wintun 驱动。首次开启会提示安装内核服务，之后随系统常驻，不再重复提权。</div></div>
 
-![身份模式：用户账号与匿名模式](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/settings-user.png)
+![身份模式：用户账号与匿名模式](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/settings-user.png)
 
 **身份模式**决定配置与共享资源如何同步：
 

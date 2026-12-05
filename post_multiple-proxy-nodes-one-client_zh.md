@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 怎么在一个客户端里配置多个代理节点](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multiple-proxy-nodes-one-client/points.zh.svg)
+![本文速览 — 怎么在一个客户端里配置多个代理节点](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/multiple-proxy-nodes-one-client/points.zh.svg)
 
 ## 为什么需要多节点
 

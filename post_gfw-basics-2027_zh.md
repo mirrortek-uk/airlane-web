@@ -2,7 +2,7 @@
 
 「科学上网」指通过 VPN、代理等加密工具访问被区域防火墙限制的海外网站。要选对工具，先得明白两件事：**防火墙是怎么拦你的**，以及**现代翻墙协议是怎么绕过去的**。这篇文章把基础知识一次讲清，并在最后给出 2027 年的工具选择建议。
 
-![2027 科学上网基础知识](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/gfw-basics-2027/cover.zh.svg)
+![2027 科学上网基础知识](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/gfw-basics-2027/cover.zh.svg)
 
 ---
 
@@ -26,7 +26,7 @@
 
 被墙的网站通常看起来像「技术故障」—— 浏览器返回超时、连接被重置或 404，而不是明确的「此内容被屏蔽」。背后是四种手段的组合：
 
-![防火墙的四种拦截手段](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/gfw-basics-2027/blocking.zh.svg)
+![防火墙的四种拦截手段](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/gfw-basics-2027/blocking.zh.svg)
 
 - **DNS 污染**：你查询域名时返回一个错误的 IP，网站「存在」但你永远连不到正确的服务器
 - **IP 封锁**：已知的目标服务器 IP 段直接丢包，连接直接超时

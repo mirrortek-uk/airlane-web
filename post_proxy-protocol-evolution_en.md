@@ -2,7 +2,7 @@
 
 Pick a node from any subscription and you'll see a parade of names: VMess, VLESS, Trojan, Hysteria2, TUIC, SS-2022… How do they relate? Why do some live inside V2Ray while others need their own program? Here's the full family tree — **and it turns out there are only two trees**.
 
-![The evolution of proxy protocols](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-protocol-evolution/cover.en.svg)
+![The evolution of proxy protocols](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/proxy-protocol-evolution/cover.en.svg)
 
 ---
 
@@ -17,7 +17,7 @@ Most confusion comes from conflating the two: Trojan is both a protocol and a st
 
 Keep that in mind and the family tree below makes sense.
 
-![Frameworks vs standalone protocols](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-protocol-evolution/lineage.en.svg)
+![Frameworks vs standalone protocols](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/proxy-protocol-evolution/lineage.en.svg)
 
 ---
 

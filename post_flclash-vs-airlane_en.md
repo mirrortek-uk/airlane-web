@@ -2,7 +2,7 @@
 
 FlClash and AirLane are both rule-driven proxy clients, but they solve problems at different layers: **FlClash is an excellent open-source mihomo frontend** — it makes the classic "proxy group + rule list" model light and usable; **AirLane rebuilds the routing model itself on top of the sing-box core** — a policy tree, decision tracing, exit-pool health management and a shared resource pool. In one line: FlClash is the best student of the classic school; AirLane wants to turn the client into a network orchestration platform.
 
-![FlClash vs AirLane](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/flclash-vs-airlane/cover.en.svg)
+![FlClash vs AirLane](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/flclash-vs-airlane/cover.en.svg)
 
 ---
 
@@ -22,7 +22,7 @@ FlClash and AirLane are both rule-driven proxy clients, but they solve problems 
 
 ## The model difference in one picture
 
-![FlClash's mihomo model vs AirLane's four-layer policy tree](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/flclash-vs-airlane/model.en.svg)
+![FlClash's mihomo model vs AirLane's four-layer policy tree](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/flclash-vs-airlane/model.en.svg)
 
 Left: the mihomo classic that FlClash represents — a **rule list** matches top-down, hits are handed to a **proxy group**, which picks a **concrete node**. "Whose traffic is this" and "which group takes it" are compressed into a single rule.
 

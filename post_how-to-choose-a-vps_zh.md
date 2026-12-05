@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 怎么选 VPS：CPU、内存、硬盘、带宽详解](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-choose-a-vps/points.zh.svg)
+![本文速览 — 怎么选 VPS：CPU、内存、硬盘、带宽详解](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/how-to-choose-a-vps/points.zh.svg)
 
 ## 六维决策框架
 

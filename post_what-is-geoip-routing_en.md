@@ -5,7 +5,7 @@ GeoIP routing **splits traffic by the destination IP's geographic ownership** �
 ---
 
 
-![In this guide — What Is GeoIP Routing and How Does It Wo…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-geoip-routing/points.en.svg)
+![In this guide — What Is GeoIP Routing and How Does It Wo…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-geoip-routing/points.en.svg)
 
 ## What GeoIP is
 

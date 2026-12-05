@@ -38,12 +38,12 @@
 ### jsDelivr URL 格式
 
 ```
-https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/<slug>/<filename>
+https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/<slug>/<filename>
 ```
 
 示例：
 ```
-https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic/cover.svg
+https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-quic/cover.svg
 ```
 
 ### 为什么用 jsDelivr 而不是直接用 Vercel CDN
@@ -81,7 +81,7 @@ public/releases/
 
 下载 URL：
 ```
-https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/releases/v1.0.0/AirLane-1.0.0-windows-x64.exe
+https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/releases/v1.0.0/AirLane-1.0.0-windows-x64.exe
 ```
 
 > 注意：jsDelivr 单文件限制 50MB。如果安装包超过 50MB，考虑用 GitHub Releases（2GB 限制）或 Cloudflare R2。
@@ -91,7 +91,7 @@ https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/releases/v1.0.0
 ## 前置条件
 
 1. 项目目录: `D:\projects\airlane-web`
-2. GitHub 仓库: `https://github.com/mirrortek-uk/airlane-web`，分支 `main`
+2. GitHub 仓库: `https://github.com/MirrorGroup/airlane-web`，分支 `main`
 3. `.env` 文件中包含以下 Supabase 环境变量：
    - `SUPABASE_URL` — Supabase 项目 URL
    - `SUPABASE_SERVICE_ROLE_KEY` — Service Role Key（用于绕过 RLS 写入数据）
@@ -217,12 +217,12 @@ python blog_queue.py art 1 2 3  # 指定篇目
 **必须使用 jsDelivr 完整 URL**，不要用相对路径：
 
 ```markdown
-![图片描述](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/<slug>/filename.svg)
+![图片描述](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/<slug>/filename.svg)
 ```
 
 示例：
 ```markdown
-![TCP + TLS 握手流程](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic/tcp-tls-handshake.svg)
+![TCP + TLS 握手流程](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-quic/tcp-tls-handshake.svg)
 ```
 
 > **为什么不用相对路径 `/blog-images/...`？**
@@ -242,7 +242,7 @@ python blog_queue.py art 1 2 3  # 指定篇目
 
 - **不支持原始 HTML**：渲染器是 ReactMarkdown + remark-gfm，没有 `rehype-raw`——`<div>`/`<table>` 等 HTML 块会被整个丢弃（不是转义，是消失）。外部来源的文章必须先把 HTML 转成 markdown（表格 → `| |` 语法，卡片 div → 列表/引用）
 - 使用标准 GitHub Flavored Markdown（GFM）
-- 图片用 jsDelivr CDN URL：`![alt](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/<slug>/filename.svg)`
+- 图片用 jsDelivr CDN URL：`![alt](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/<slug>/filename.svg)`
 - 表格、列表、代码块均支持
 - 标题层级从 `#`（H1）开始，作为文章主标题
 - 中英文版本的结构应保持一致，图片引用路径相同
@@ -256,13 +256,13 @@ python blog_queue.py art 1 2 3  # 指定篇目
 
 ---
 
-![本文速览 — 文章标题](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/<slug>/points.zh.svg)
+![本文速览 — 文章标题](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/<slug>/points.zh.svg)
 
 ## 第一部分标题
 
 正文内容...
 
-![示意图](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/<slug>/diagram1.svg)
+![示意图](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/<slug>/diagram1.svg)
 
 ---
 
@@ -313,7 +313,7 @@ $enBody = Get-Content "post_<slug>_en.md" -Raw
 
 # 构建文章数据
 # 注意：cover_url 必须用 jsDelivr CDN URL，不是 Vercel URL
-$cdnBase = "https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/<slug>"
+$cdnBase = "https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/<slug>"
 
 $body = @{
   slug = "<slug>"
@@ -471,7 +471,7 @@ git push origin main
 
 ### 验证图片 CDN
 
-在浏览器中打开开发者工具 → Network 标签 → 筛选图片请求，确认图片 URL 是 `https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/...` 而非 `https://www.airlane.cloud/blog-images/...`。
+在浏览器中打开开发者工具 → Network 标签 → 筛选图片请求，确认图片 URL 是 `https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/...` 而非 `https://www.airlane.cloud/blog-images/...`。
 
 ---
 
@@ -522,7 +522,7 @@ Supabase Storage 免费版只有 1GB 存储和 2GB/月出站流量。图片存�
 
 jsDelivr 默认缓存 12 个月。如果更新了图片但 URL 不变，可能需要等缓存过期或使用 `purge` API：
 ```
-https://purge.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/<slug>/cover.svg
+https://purge.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/<slug>/cover.svg
 ```
 访问这个 URL 会立即清除 jsDelivr 缓存，下次访问会重新从 GitHub 拉取。
 
@@ -559,7 +559,7 @@ Invoke-RestMethod -Uri "$supabaseUrl/rest/v1/blog_posts?slug=eq.<slug>" `
 可以。将安装包放入 `public/releases/<version>/` 目录，通过 jsDelivr URL 分发：
 
 ```
-https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/releases/v1.0.0/AirLane-1.0.0-windows-x64.exe
+https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/releases/v1.0.0/AirLane-1.0.0-windows-x64.exe
 ```
 
 注意 jsDelivr 单文件限制 50MB。如果安装包超过 50MB，建议使用 GitHub Releases（2GB 限制）或 Cloudflare R2。
@@ -588,7 +588,7 @@ $serviceKey = [regex]::Match($envContent, 'SUPABASE_SERVICE_ROLE_KEY=([^\r\n]+)'
 $headers = @{ "apikey"=$serviceKey; "Authorization"="Bearer $serviceKey"; "Content-Type"="application/json"; "Prefer"="return=representation" }
 $zhBody = Get-Content "post_what-is-quic_zh.md" -Raw
 $enBody = Get-Content "post_what-is-quic_en.md" -Raw
-$cdnBase = "https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic"
+$cdnBase = "https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-quic"
 $body = @{ slug="what-is-quic"; title_zh="什么是 QUIC？..."; title_en="What is QUIC?..."; summary_zh="..."; summary_en="..."; body_zh=$zhBody; body_en=$enBody; cover_url="$cdnBase/cover.zh.svg"; tags=@("quic","hysteria2","tuic"); published=$true; published_at="2026-09-06T10:00:00Z" } | ConvertTo-Json -Depth 3
 Invoke-RestMethod -Uri "$supabaseUrl/rest/v1/blog_posts" -Method Post -Headers $headers -Body $body
 

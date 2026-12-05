@@ -5,7 +5,7 @@ VPN 提速的核心思路：**缩短路径、换对协议、避开拥挤**。按
 ---
 
 
-![本文速览 — 如何提升 VPN 连接速度与稳定性](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/improve-vpn-speed/points.zh.svg)
+![本文速览 — 如何提升 VPN 连接速度与稳定性](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/improve-vpn-speed/points.zh.svg)
 
 ## 先定位瓶颈再动手
 

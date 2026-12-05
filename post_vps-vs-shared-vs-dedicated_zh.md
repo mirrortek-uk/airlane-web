@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — VPS、虚拟主机、独立服务器：区别是什么](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vps-vs-shared-vs-dedicated/points.zh.svg)
+![本文速览 — VPS、虚拟主机、独立服务器：区别是什么](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vps-vs-shared-vs-dedicated/points.zh.svg)
 
 ## 一图速览
 

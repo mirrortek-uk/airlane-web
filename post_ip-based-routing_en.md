@@ -5,7 +5,7 @@ IP-based routing is **deciding paths by destination IP/subnet** — `8.8.8.0/24`
 ---
 
 
-![In this guide — How IP-Based Routing Works: A Practical…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/ip-based-routing/points.en.svg)
+![In this guide — How IP-Based Routing Works: A Practical…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/ip-based-routing/points.en.svg)
 
 ## Position: domain routing's complementary layer
 

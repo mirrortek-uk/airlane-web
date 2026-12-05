@@ -5,7 +5,7 @@ SOCKS5 is the most popular general-purpose proxy protocol: **it doesn't care wha
 ---
 
 
-![In this guide — What Is a SOCKS5 Proxy and How Does It W…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-socks5-proxy/points.en.svg)
+![In this guide — What Is a SOCKS5 Proxy and How Does It W…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-socks5-proxy/points.en.svg)
 
 ## Core traits
 

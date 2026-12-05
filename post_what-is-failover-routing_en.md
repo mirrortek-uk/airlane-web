@@ -5,7 +5,7 @@ Failover routing is the mechanism of **automatically switching to a backup path 
 ---
 
 
-![In this guide — What Is Failover Routing and How Does It…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-failover-routing/points.en.svg)
+![In this guide — What Is Failover Routing and How Does It…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-failover-routing/points.en.svg)
 
 ## Why failover is needed
 

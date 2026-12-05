@@ -5,7 +5,7 @@ TUN（network TUNnel）是操作系统提供的**虚拟三层网络接口**—�
 ---
 
 
-![本文速览 — 网络应用里的 TUN 接口是什么](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-tun-interface/points.zh.svg)
+![本文速览 — 网络应用里的 TUN 接口是什么](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-tun-interface/points.zh.svg)
 
 ## TUN vs TAP vs 物理网卡
 

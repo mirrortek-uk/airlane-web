@@ -5,7 +5,7 @@ Fake-IP is a DNS answering strategy in proxy clients — **it instantly returns 
 ---
 
 
-![In this guide — What Is Fake-IP DNS Mode and How Does It…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-fake-ip-dns/points.en.svg)
+![In this guide — What Is Fake-IP DNS Mode and How Does It…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-fake-ip-dns/points.en.svg)
 
 ## The problem it solves
 

@@ -5,7 +5,7 @@ A mesh network is a topology of **direct device-to-device links, multi-path forw
 ---
 
 
-![In this guide — What Is a Mesh Network? A Practical Intr…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-mesh-network/points.en.svg)
+![In this guide — What Is a Mesh Network? A Practical Intr…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-mesh-network/points.en.svg)
 
 ## Star vs mesh
 

@@ -2,7 +2,7 @@
 
 挑节点的时候你总会看到一串名字：VMess、VLESS、Trojan、Hysteria2、TUIC、SS-2022……它们之间是什么关系？为什么有的写在 V2Ray 里，有的要单独装程序？这篇把代理协议的族谱完整梳理一遍——**其实只有两棵树**。
 
-![代理协议前世今生](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-protocol-evolution/cover.zh.svg)
+![代理协议前世今生](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/proxy-protocol-evolution/cover.zh.svg)
 
 ---
 
@@ -17,7 +17,7 @@
 
 理解了这个，下面的族谱就清晰了。
 
-![框架与独立协议族谱](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-protocol-evolution/lineage.zh.svg)
+![框架与独立协议族谱](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/proxy-protocol-evolution/lineage.zh.svg)
 
 ---
 

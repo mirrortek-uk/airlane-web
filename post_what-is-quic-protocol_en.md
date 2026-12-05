@@ -5,7 +5,7 @@ QUIC is a **modern UDP-based transport protocol** invented by Google and standar
 ---
 
 
-![In this guide — What Is QUIC and Why Is It Important for…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic-protocol/points.en.svg)
+![In this guide — What Is QUIC and Why Is It Important for…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-quic-protocol/points.en.svg)
 
 ## TCP's three generational flaws
 

@@ -244,7 +244,7 @@ export function DownloadPage() {
 
         <div className="mt-8 text-center">
           <a
-            href="https://github.com/mirrortek-uk/AirLane-releases"
+            href="https://github.com/MirrorGroup/AirLane-releases"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-foreground transition"

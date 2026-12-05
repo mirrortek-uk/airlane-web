@@ -5,7 +5,7 @@ VPN（虚拟专用网络）在你设备和一台远程服务器之间建立加�
 ---
 
 
-![本文速览 — VPN 是什么？它是怎么工作的？新手完全指南](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vpn/points.zh.svg)
+![本文速览 — VPN 是什么？它是怎么工作的？新手完全指南](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-a-vpn/points.zh.svg)
 
 ## 没有 VPN 时，谁在看着你的流量
 

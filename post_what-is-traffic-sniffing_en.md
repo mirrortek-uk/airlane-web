@@ -5,7 +5,7 @@ Traffic sniffing is a proxy client's ability to **extract the target domain/prot
 ---
 
 
-![In this guide — What Is Traffic Sniffing in Proxy Client…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-traffic-sniffing/points.en.svg)
+![In this guide — What Is Traffic Sniffing in Proxy Client…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-traffic-sniffing/points.en.svg)
 
 ## Why sniffing is needed
 

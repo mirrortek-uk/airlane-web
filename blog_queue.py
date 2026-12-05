@@ -19,7 +19,7 @@ import datetime, json, os, re, sys, textwrap, urllib.request, urllib.error
 from dotenv import dotenv_values
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-CDN = "https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images"
+CDN = "https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images"
 START = datetime.datetime(2026, 12, 1, 5, 0, 0)  # Dec 1 00:00 ET = 05:00 UTC
 
 CLUSTERS = {

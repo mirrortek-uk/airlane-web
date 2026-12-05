@@ -5,7 +5,7 @@ Every proxy client offers the same two switches: **system proxy** and **TUN mode
 ---
 
 
-![In this guide — TUN vs System Proxy in 2027: Which Proxy…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/tun-vs-system-proxy/points.en.svg)
+![In this guide — TUN vs System Proxy in 2027: Which Proxy…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/tun-vs-system-proxy/points.en.svg)
 
 ## One line each: cooperation vs. takeover
 

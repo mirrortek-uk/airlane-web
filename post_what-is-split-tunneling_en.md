@@ -5,7 +5,7 @@ Split tunneling sends **some traffic through the VPN tunnel and the rest directl
 ---
 
 
-![In this guide — What Is Split Tunneling and How Does It…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-split-tunneling/points.en.svg)
+![In this guide — What Is Split Tunneling and How Does It…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-split-tunneling/points.en.svg)
 
 ## Why it exists
 

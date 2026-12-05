@@ -5,7 +5,7 @@ sing-box's `route.rules` is the client's brain — **each rule = match condition
 ---
 
 
-![In this guide — How to Build Custom Routing Rules in sin…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-routing-rules-guide/points.en.svg)
+![In this guide — How to Build Custom Routing Rules in sin…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/sing-box-routing-rules-guide/points.en.svg)
 
 ## Basic rule structure
 

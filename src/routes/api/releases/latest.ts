@@ -3,7 +3,7 @@ import { getLatestRelease } from "@/lib/releases";
 
 /**
  * Client update-check endpoint — a drop-in replacement for
- * api.github.com/repos/mirrortek-uk/AirLane-releases/releases/latest.
+ * api.github.com/repos/MirrorGroup/AirLane-releases/releases/latest.
  * Same response shape; only browser_download_url is rewritten to our
  * mirror so the download works where GitHub is unreachable. The client
  * switches source by changing the RELEASES_API constant in update.rs.

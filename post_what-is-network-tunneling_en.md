@@ -5,7 +5,7 @@ Network tunneling is the technique of **encapsulating packets of one protocol in
 ---
 
 
-![In this guide — What Is a Network Tunnel? Types, Protoco…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-tunneling/points.en.svg)
+![In this guide — What Is a Network Tunnel? Types, Protoco…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-network-tunneling/points.en.svg)
 
 ## Encapsulation: the essence
 

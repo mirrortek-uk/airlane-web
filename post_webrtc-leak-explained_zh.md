@@ -7,7 +7,7 @@ WebRTC 泄漏 = **浏览器的实时通信功能绕过 VPN，直接暴露你的�
 ---
 
 
-![本文速览 — WebRTC 泄漏 IP 是什么？怎么检测](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/webrtc-leak-explained/points.zh.svg)
+![本文速览 — WebRTC 泄漏 IP 是什么？怎么检测](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/webrtc-leak-explained/points.zh.svg)
 
 ## 为什么 WebRTC 会泄漏
 
@@ -15,7 +15,7 @@ WebRTC 是浏览器内置的视频通话技术（Google Meet、Discord 网页版
 
 问题：**这个枚举发生在浏览器层面，不走 HTTP 代理**。SOCKS5/HTTP 代理拦截不到它——你的代理配置管不到 WebRTC 的 UDP 流量。结果：浏览器表面是代理 IP，WebRTC 接口却把你的真实 IP 拱手交出，网站一行 JS 就能拿到。
 
-![WebRTC 泄漏路径示意：HTTP 走隧道拿到代理 IP，ICE 枚举绕过代理把真实 IP 直送网站](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/webrtc-leak-explained/webrtc-leak.zh.svg)
+![WebRTC 泄漏路径示意：HTTP 走隧道拿到代理 IP，ICE 枚举绕过代理把真实 IP 直送网站](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/webrtc-leak-explained/webrtc-leak.zh.svg)
 
 ## 泄漏什么
 

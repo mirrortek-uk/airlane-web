@@ -5,7 +5,7 @@ Reality is the **ultimate camouflage layer for VLESS** — it disguises proxy tr
 ---
 
 
-![In this guide — What Is Reality Protocol in VLESS? A Tec…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-vless-reality/points.en.svg)
+![In this guide — What Is Reality Protocol in VLESS? A Tec…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-vless-reality/points.en.svg)
 
 ## The problem: TLS camouflage had a blind spot
 

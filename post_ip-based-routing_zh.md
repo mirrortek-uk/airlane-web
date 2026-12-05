@@ -5,7 +5,7 @@ IP 分流是**按目标 IP/网段决定路由**的分流方式——`8.8.8.0/24`
 ---
 
 
-![本文速览 — 按 IP 分流是怎么工作的：实用指南](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/ip-based-routing/points.zh.svg)
+![本文速览 — 按 IP 分流是怎么工作的：实用指南](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/ip-based-routing/points.zh.svg)
 
 ## IP 分流的定位：域名分流的补充层
 

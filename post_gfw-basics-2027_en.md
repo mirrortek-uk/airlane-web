@@ -2,7 +2,7 @@
 
 "Circumvention" (科学上网, "scientific internet access") means reaching blocked overseas sites through encrypted VPNs or proxies. To pick the right tool you need two things first: **how the firewall blocks you** and **how modern protocols slip through**. This guide covers both, then gives practical 2027 recommendations.
 
-![Circumvention Basics 2027](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/gfw-basics-2027/cover.en.svg)
+![Circumvention Basics 2027](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/gfw-basics-2027/cover.en.svg)
 
 ---
 
@@ -26,7 +26,7 @@ Blocked services include:
 
 Blocked sites look like **technical failures** — timeouts, connection resets, or 404s — never an explicit "this is censored". Behind that are four techniques working together:
 
-![Four ways the firewall blocks you](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/gfw-basics-2027/blocking.en.svg)
+![Four ways the firewall blocks you](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/gfw-basics-2027/blocking.en.svg)
 
 - **DNS poisoning**: your domain lookup returns a wrong IP — the site "exists" but you can never reach the real server
 - **IP blocking**: known destination IP ranges are simply dropped — connections time out

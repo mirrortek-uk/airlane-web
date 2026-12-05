@@ -5,7 +5,7 @@ After provisioning a VPS, **don't deploy it as a node yet** — run a speed test
 ---
 
 
-![In this guide — How to Test VPS Network Speed, Latency a…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vps-network-speed-test/points.en.svg)
+![In this guide — How to Test VPS Network Speed, Latency a…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vps-network-speed-test/points.en.svg)
 
 ## Four dimensions to test
 

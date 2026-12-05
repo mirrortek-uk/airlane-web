@@ -5,7 +5,7 @@ VPNs are both mythologized and dismissed — "instant anonymity" and "VPNs are u
 ---
 
 
-![In this guide — VPN Privacy Myths: 10 Common Misconcepti…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-privacy-myths/points.en.svg)
+![In this guide — VPN Privacy Myths: 10 Common Misconcepti…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-privacy-myths/points.en.svg)
 
 ## Myth 1: "A VPN makes me fully anonymous"
 

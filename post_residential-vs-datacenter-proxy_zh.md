@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 住宅代理 vs 机房代理：核心区别](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/residential-vs-datacenter-proxy/points.zh.svg)
+![本文速览 — 住宅代理 vs 机房代理：核心区别](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/residential-vs-datacenter-proxy/points.zh.svg)
 
 ## 一句话对比
 

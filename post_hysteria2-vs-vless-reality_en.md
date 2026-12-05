@@ -4,7 +4,7 @@ When self-hosting nodes or picking servers from a subscription, you inevitably f
 
 This article breaks down both protocols across transport layer, censorship resistance, speed, and ideal use cases — then lands on a clear conclusion: **you shouldn't have to pick just one**.
 
-![Hysteria2 vs VLESS Reality](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/hysteria2-vs-vless-reality/cover.en.svg)
+![Hysteria2 vs VLESS Reality](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/hysteria2-vs-vless-reality/cover.en.svg)
 
 ---
 
@@ -91,7 +91,7 @@ Verdict: **on "can the protocol itself be identified," Reality is nearly airtigh
 - **Hysteria2**: a single binary plus a self-signed cert and you're running; port hopping can also blunt IP bans. Minimal ops.
 - **Reality**: needs a good "borrow" target (same CDN/region, TLS 1.3 + X25519), and if the target changes you may need to adjust. But once configured, it's extremely stable long-term with no certificate maintenance.
 
-![Decision flow](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/hysteria2-vs-vless-reality/decision.en.svg)
+![Decision flow](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/hysteria2-vs-vless-reality/decision.en.svg)
 
 ---
 

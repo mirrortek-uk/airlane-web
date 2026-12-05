@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 独享 IP vs 共享 IP：好处与区别](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dedicated-ip-vs-shared-ip/points.zh.svg)
+![本文速览 — 独享 IP vs 共享 IP：好处与区别](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/dedicated-ip-vs-shared-ip/points.zh.svg)
 
 ## 对比
 

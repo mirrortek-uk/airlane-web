@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 公共 Wi-Fi 安全：为什么应该开 VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/public-wifi-security-vpn/points.zh.svg)
+![本文速览 — 公共 Wi-Fi 安全：为什么应该开 VPN](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/public-wifi-security-vpn/points.zh.svg)
 
 ## 公共 Wi-Fi 上的真实攻击
 

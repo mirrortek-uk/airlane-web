@@ -6,7 +6,7 @@
 
 ---
 
-![本文速览 — 2027 年了，如何使用 VPN 翻墙安全浏览网络](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/safe-browsing-on-untrusted-vpn/points.zh.svg)
+![本文速览 — 2027 年了，如何使用 VPN 翻墙安全浏览网络](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/safe-browsing-on-untrusted-vpn/points.zh.svg)
 
 ## 先想清楚：你到底在防谁
 
@@ -44,7 +44,7 @@
 
 **VPN 隧道加密 ≠ 端到端加密**——隧道在服务商服务器上终止，它在出口解密后转发，你的流量对它全程明文。只有 E2E 才是"只有你和对方能解密"：
 
-![VPN 信任边界：隧道加密到服务商为止，服务商看得见明文；端到端加密全程密文，服务商只看到乱码](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/safe-browsing-on-untrusted-vpn/trust-boundary.zh.svg)
+![VPN 信任边界：隧道加密到服务商为止，服务商看得见明文；端到端加密全程密文，服务商只看到乱码](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/safe-browsing-on-untrusted-vpn/trust-boundary.zh.svg)
 
 落地清单：
 

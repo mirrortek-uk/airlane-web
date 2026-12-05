@@ -5,7 +5,7 @@ An IP pool is **a collection of rotatable IP addresses** — you don't have one 
 ---
 
 
-![In this guide — What Is an IP Pool and How Does It Work?](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-an-ip-pool/points.en.svg)
+![In this guide — What Is an IP Pool and How Does It Work?](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-an-ip-pool/points.en.svg)
 
 ## Single IP vs IP pool
 

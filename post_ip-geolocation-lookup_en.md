@@ -5,7 +5,7 @@ IP geolocation lookup means reverse-checking an IP for "where it is, who owns it
 ---
 
 
-![In this guide — How to Check IP Geolocation, ASN and ISP…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/ip-geolocation-lookup/points.en.svg)
+![In this guide — How to Check IP Geolocation, ASN and ISP…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/ip-geolocation-lookup/points.en.svg)
 
 ## What a lookup returns
 

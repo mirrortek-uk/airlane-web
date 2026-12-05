@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 分流隧道是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-split-tunneling/points.zh.svg)
+![本文速览 — 分流隧道是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-split-tunneling/points.zh.svg)
 
 ## 为什么需要它
 

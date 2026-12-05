@@ -5,7 +5,7 @@ sing-box runs on JSON config built around three blocks: **inbound (where traffic
 ---
 
 
-![In this guide — sing-box Configuration Explained: A Begi…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-configuration-guide/points.en.svg)
+![In this guide — sing-box Configuration Explained: A Begi…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/sing-box-configuration-guide/points.en.svg)
 
 ## Minimal working config
 

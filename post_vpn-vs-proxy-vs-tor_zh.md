@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — VPN、代理、Tor：到底该用哪个](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-vs-proxy-vs-tor/points.zh.svg)
+![本文速览 — VPN、代理、Tor：到底该用哪个](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-vs-proxy-vs-tor/points.zh.svg)
 
 ## 一张表看懂
 

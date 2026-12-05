@@ -5,7 +5,7 @@ Choosing a VPS comes down to six dimensions: **location, CPU, RAM, storage, band
 ---
 
 
-![In this guide — How to Choose a VPS: CPU, RAM, Storage a…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-choose-a-vps/points.en.svg)
+![In this guide — How to Choose a VPS: CPU, RAM, Storage a…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/how-to-choose-a-vps/points.en.svg)
 
 ## The six-dimension framework
 

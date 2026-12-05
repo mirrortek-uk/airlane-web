@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 怎么检查你的 VPN 是不是真的在工作](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-to-test-vpn/points.zh.svg)
+![本文速览 — 怎么检查你的 VPN 是不是真的在工作](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/how-to-test-vpn/points.zh.svg)
 
 ## 第一步：IP 变了没有（30 秒）
 

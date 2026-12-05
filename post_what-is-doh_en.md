@@ -6,7 +6,7 @@ The "VPN Knowledge Explainer" series demystifies the jargon that comes up again 
 
 ---
 
-![In this guide — VPN Knowledge Explainer: What Is DoH?](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-doh/points.en.svg)
+![In this guide — VPN Knowledge Explainer: What Is DoH?](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-doh/points.en.svg)
 
 ## First, why DNS is a privacy weak point
 
@@ -17,7 +17,7 @@ The DNS protocol dates to 1983 — privacy wasn't in the spec. Queries travel ov
 
 Encrypted DNS exists to plug both holes: no peeking, no rewriting.
 
-![Classic plaintext DNS vs DoH: naked UDP 53 queries visible to the ISP versus DoH blended into HTTPS 443 traffic, indistinguishable from web pages](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-doh/doh-path.en.svg)
+![Classic plaintext DNS vs DoH: naked UDP 53 queries visible to the ISP versus DoH blended into HTTPS 443 traffic, indistinguishable from web pages](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-doh/doh-path.en.svg)
 
 ## How DoH works (what RFC 8484 actually says)
 

@@ -26,7 +26,7 @@ export function organizationSchema(locale: "zh-CN" | "en" = "zh-CN") {
       ? "AirLane 是由 MirrorTek 出品、基于 sing-box 内核的可视化代理客户端。支持订阅链接导入、应用分流、多出口策略管理、多终端 Mesh 组网与路由规则配置。"
       : "AirLane is a visual proxy client by MirrorTek, built on the sing-box core. Supports subscription import, app-based traffic splitting, multi-exit policy management, cross-device Mesh networking, and routing rule configuration.",
     sameAs: [
-      "https://github.com/mirrortek-uk/airlane-web",
+      "https://github.com/MirrorGroup/airlane-web",
       "https://x.com/airlanecloud",
       "https://t.me/airlanecloud",
       "https://www.youtube.com/@airlanecloud",

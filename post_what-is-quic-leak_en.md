@@ -6,7 +6,7 @@ The "VPN Knowledge Scan" series walks through a VPN's leak blind spots one by on
 
 ---
 
-![In this guide — VPN Knowledge Scan: What Is a QUIC Leak?](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic-leak/points.en.svg)
+![In this guide — VPN Knowledge Scan: What Is a QUIC Leak?](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-quic-leak/points.en.svg)
 
 ## QUIC in 30 seconds
 
@@ -22,7 +22,7 @@ Most proxies and VPN tunnels capture TCP only:
 
 That creates a stealthy escape path: your HTTP/1.1 and HTTP/2 traffic dutifully rides the tunnel, but the moment a site supports HTTP/3, the browser upgrades to QUIC — **UDP 443 traffic bypasses the tunnel and leaves straight from your local NIC**, and the site sees your real IP.
 
-![QUIC leak paths: HTTP/2 rides the TCP tunnel while HTTP/3 auto-upgrades to UDP, bypassing it and handing the real IP straight to the site](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic-leak/quic-leak.en.svg)
+![QUIC leak paths: HTTP/2 rides the TCP tunnel while HTTP/3 auto-upgrades to UDP, bypassing it and handing the real IP straight to the site](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-quic-leak/quic-leak.en.svg)
 
 ## When does it leak?
 

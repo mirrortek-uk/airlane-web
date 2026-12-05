@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 怎么测 VPS 的网速、延迟和丢包](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vps-network-speed-test/points.zh.svg)
+![本文速览 — 怎么测 VPS 的网速、延迟和丢包](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vps-network-speed-test/points.zh.svg)
 
 ## 测速的四个维度
 

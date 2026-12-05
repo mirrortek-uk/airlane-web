@@ -1,12 +1,12 @@
 // Release metadata source for the download page and the client update check.
-// Facts live in the public mirrortek-uk/AirLane-releases repo; this module
+// Facts live in the public MirrorGroup/AirLane-releases repo; this module
 // caches the GitHub API response (anonymous limit is 60 req/hour/IP) and
 // rewrites asset URLs to our own mirror path so downloads work where
 // GitHub is unreachable.
 
 const UPSTREAM =
-  "https://api.github.com/repos/mirrortek-uk/AirLane-releases/releases/latest";
-export const RELEASES_REPO = "https://github.com/mirrortek-uk/AirLane-releases";
+  "https://api.github.com/repos/MirrorGroup/AirLane-releases/releases/latest";
+export const RELEASES_REPO = "https://github.com/MirrorGroup/AirLane-releases";
 export const MIRROR_BASE = "https://www.airlane.cloud";
 export const MIRROR_PATH = "/api/releases/download/";
 

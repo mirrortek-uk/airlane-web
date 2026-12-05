@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 什么是多协议代理客户端](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multi-protocol-proxy-client/points.zh.svg)
+![本文速览 — 什么是多协议代理客户端](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/multi-protocol-proxy-client/points.zh.svg)
 
 ## 为什么单协议客户端被淘汰
 

@@ -5,7 +5,7 @@ DNS 劫持是**第三方篡改你的 DNS 查询结果**——你问 `google.com`
 ---
 
 
-![本文速览 — DNS 劫持是什么？代理客户端如何处理 DNS](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-hijacking-explained/points.zh.svg)
+![本文速览 — DNS 劫持是什么？代理客户端如何处理 DNS](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/dns-hijacking-explained/points.zh.svg)
 
 ## DNS 本来有多脆弱
 

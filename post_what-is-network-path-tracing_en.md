@@ -5,7 +5,7 @@ Path tracing (traceroute) is the diagnostic technique of **seeing which routers 
 ---
 
 
-![In this guide — What Is Network Path Tracing and Why Is…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-network-path-tracing/points.en.svg)
+![In this guide — What Is Network Path Tracing and Why Is…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-network-path-tracing/points.en.svg)
 
 ## How traceroute works: the TTL trick
 

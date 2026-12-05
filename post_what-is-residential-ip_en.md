@@ -5,7 +5,7 @@ A residential IP is **the public IP an ISP assigns to a home broadband customer*
 ---
 
 
-![In this guide — What Is a Residential IP Address? A Comp…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-residential-ip/points.en.svg)
+![In this guide — What Is a Residential IP Address? A Comp…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-residential-ip/points.en.svg)
 
 ## The three IP castes
 

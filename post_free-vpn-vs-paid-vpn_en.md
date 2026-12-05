@@ -5,7 +5,7 @@ The real difference isn't "free vs paid" on the price tag — it's the **busines
 ---
 
 
-![In this guide — Free VPN vs Paid VPN: What's the Real Di…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/free-vpn-vs-paid-vpn/points.en.svg)
+![In this guide — Free VPN vs Paid VPN: What's the Real Di…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/free-vpn-vs-paid-vpn/points.en.svg)
 
 ## Three business models behind "free"
 

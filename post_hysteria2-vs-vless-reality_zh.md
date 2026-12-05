@@ -4,7 +4,7 @@
 
 这篇文章把两个协议的传输层原理、抗封锁能力、速度表现和适用场景完整拆开对比，最后给出一个明确的选择结论：**你其实不该二选一**。
 
-![Hysteria2 vs VLESS Reality](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/hysteria2-vs-vless-reality/cover.zh.svg)
+![Hysteria2 vs VLESS Reality](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/hysteria2-vs-vless-reality/cover.zh.svg)
 
 ---
 
@@ -91,7 +91,7 @@ Reality 的思路完全不同：
 - **Hysteria2**：单二进制 + 一个自签证书就能跑，端口跳跃（port hopping）还能缓解 IP 封锁，运维极简。
 - **Reality**：需要选一个好的"偷渡"目标域名（同 CDN、同地区、TLS 1.3 + X25519 支持），目标站变了可能还要跟着调。但一旦配好，长期稳定性极高，不需要维护证书。
 
-![决策流程](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/hysteria2-vs-vless-reality/decision.zh.svg)
+![决策流程](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/hysteria2-vs-vless-reality/decision.zh.svg)
 
 ---
 

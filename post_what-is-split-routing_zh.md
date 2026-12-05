@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 分流路由是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-split-routing/points.zh.svg)
+![本文速览 — 分流路由是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-split-routing/points.zh.svg)
 
 ## 分流 vs 全局
 

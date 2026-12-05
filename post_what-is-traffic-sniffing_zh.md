@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 代理客户端的流量嗅探是什么](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-traffic-sniffing/points.zh.svg)
+![本文速览 — 代理客户端的流量嗅探是什么](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-traffic-sniffing/points.zh.svg)
 
 ## 为什么需要嗅探
 

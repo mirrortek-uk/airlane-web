@@ -5,7 +5,7 @@ A VPN (Virtual Private Network) creates an encrypted tunnel between your device 
 ---
 
 
-![In this guide — What Is a VPN and How Does It Work? A Co…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vpn/points.en.svg)
+![In this guide — What Is a VPN and How Does It Work? A Co…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-a-vpn/points.en.svg)
 
 ## Without a VPN, who can see your traffic
 

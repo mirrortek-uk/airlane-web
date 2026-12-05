@@ -2,7 +2,7 @@
 
 90% of the free VPN market is a trap: they either quietly sell your browsing data, throttle you into uselessness, or simply don't connect. This list only includes the 7 that are **genuinely free and transparent about how they make money** — with an extra column most English roundups ignore entirely: whether they work inside censored networks like mainland China.
 
-![Best Free VPNs 2027](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/best-free-vpn-2027/cover.en.svg)
+![Best Free VPNs 2027](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/best-free-vpn-2027/cover.en.svg)
 
 > **Disclosure**: we scored on free allowance, speed, privacy policy, China usability, and upgrade price. MirrorSpeed and AirLane are our own products and are held to the same criteria; no affiliate links appear anywhere in this list.
 
@@ -20,7 +20,7 @@
 
 ## Free allowance at a glance
 
-![Free allowance comparison](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/best-free-vpn-2027/quota.en.svg)
+![Free allowance comparison](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/best-free-vpn-2027/quota.en.svg)
 
 ---
 

@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 2027 年了，TUN 还是系统代理？代理模式到底怎么选](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/tun-vs-system-proxy/points.zh.svg)
+![本文速览 — 2027 年了，TUN 还是系统代理？代理模式到底怎么选](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/tun-vs-system-proxy/points.zh.svg)
 
 ## 一句话分清：应用配合 vs 系统接管
 

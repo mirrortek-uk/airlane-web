@@ -5,7 +5,7 @@ Reality 是 VLESS 协议上的**终极伪装层**——它把代理流量伪装�
 ---
 
 
-![本文速览 — VLESS 的 Reality 是什么？技术入门](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-vless-reality/points.zh.svg)
+![本文速览 — VLESS 的 Reality 是什么？技术入门](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-vless-reality/points.zh.svg)
 
 ## 要解决的问题：TLS 伪装的死角
 

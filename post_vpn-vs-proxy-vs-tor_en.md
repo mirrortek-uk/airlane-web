@@ -5,7 +5,7 @@ The core difference: **a VPN is a device-level encrypted tunnel, a proxy is appl
 ---
 
 
-![In this guide — VPN vs Proxy vs Tor: Which One Should Yo…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-vs-proxy-vs-tor/points.en.svg)
+![In this guide — VPN vs Proxy vs Tor: Which One Should Yo…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-vs-proxy-vs-tor/points.en.svg)
 
 ## One table to rule them all
 

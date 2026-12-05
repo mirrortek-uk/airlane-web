@@ -5,7 +5,7 @@ DNS and routing are the most invisible fault sources in proxy clients — surfac
 ---
 
 
-![In this guide — How to Diagnose DNS and Routing Issues i…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-dns-troubleshooting/points.en.svg)
+![In this guide — How to Diagnose DNS and Routing Issues i…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/proxy-dns-troubleshooting/points.en.svg)
 
 ## Symptom categories
 

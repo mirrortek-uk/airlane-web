@@ -2,7 +2,7 @@
 
 "Circumvention protocol" is an umbrella term covering two completely different camps: **classic VPN protocols** (OpenVPN, IKEv2, WireGuard — built for security) and **purpose-built proxy protocols** (SS, VLESS, Hysteria2 — built for censorship evasion). In 2027 the second camp decisively won. This guide walks through every major protocol in both camps, then tells you what to pick.
 
-![The Most Popular Proxy Protocols of 2027](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-protocols-2027/cover.en.svg)
+![The Most Popular Proxy Protocols of 2027](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-protocols-2027/cover.en.svg)
 
 ---
 
@@ -75,7 +75,7 @@ The SS community's refresh: new cipher suites, replay protection, multi-user sup
 
 ## The 2027 landscape on one map
 
-![Protocol map 2027](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-protocols-2027/quadrant.en.svg)
+![Protocol map 2027](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-protocols-2027/quadrant.en.svg)
 
 Top-right corner: **VLESS+Reality** (stealth king) and **Hysteria2** (speed king) — the mainstream pair every airport ships in 2027, letting you pick per network condition.
 

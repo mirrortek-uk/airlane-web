@@ -5,7 +5,7 @@ Fake-IP 是代理客户端的一种 DNS 应答策略——**对所有 DNS 查询
 ---
 
 
-![本文速览 — Fake-IP 模式是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-fake-ip-dns/points.zh.svg)
+![本文速览 — Fake-IP 模式是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-fake-ip-dns/points.zh.svg)
 
 ## 它解决的问题
 

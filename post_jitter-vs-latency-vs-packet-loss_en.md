@@ -5,7 +5,7 @@ Latency, jitter, and packet loss are **three independent dimensions of network q
 ---
 
 
-![In this guide — Jitter vs Latency vs Packet Loss: What's…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/jitter-vs-latency-vs-packet-loss/points.en.svg)
+![In this guide — Jitter vs Latency vs Packet Loss: What's…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/jitter-vs-latency-vs-packet-loss/points.en.svg)
 
 ## The three metrics
 

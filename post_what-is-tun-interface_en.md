@@ -5,7 +5,7 @@ TUN (network TUNnel) is a **virtual layer-3 network interface** provided by the 
 ---
 
 
-![In this guide — What Is a TUN Interface in Network Appli…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-tun-interface/points.en.svg)
+![In this guide — What Is a TUN Interface in Network Appli…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-tun-interface/points.en.svg)
 
 ## TUN vs TAP vs physical NICs
 

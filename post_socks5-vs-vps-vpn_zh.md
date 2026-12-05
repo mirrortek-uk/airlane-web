@@ -2,7 +2,7 @@
 
 买了 VPS，下一步该用什么方式把它变成可用的代理出口？很多人会在 SOCKS5 代理和自建 VPN/代理节点（WireGuard、sing-box、Xray）之间犹豫。两者看起来都是"把流量发到 VPS"，但工作方式完全不同：SOCKS5 更像是**给某个应用提供代理**，VPN 更像是**接管设备的整个网络出口**。
 
-![SOCKS5 与 VPN 对比](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/socks5-vs-vps-vpn/cover.svg)
+![SOCKS5 与 VPN 对比](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/socks5-vs-vps-vpn/cover.svg)
 
 ---
 

@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 自动选择代理节点是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/automatic-proxy-selection/points.zh.svg)
+![本文速览 — 自动选择代理节点是怎么工作的](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/automatic-proxy-selection/points.zh.svg)
 
 ## 手动 vs 自动选节点
 

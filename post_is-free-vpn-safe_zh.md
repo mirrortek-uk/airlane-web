@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 免费 VPN 安全吗？风险、好处与局限](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/is-free-vpn-safe/points.zh.svg)
+![本文速览 — 免费 VPN 安全吗？风险、好处与局限](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/is-free-vpn-safe/points.zh.svg)
 
 ## 主要风险
 

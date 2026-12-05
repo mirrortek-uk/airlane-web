@@ -5,7 +5,7 @@ sing-box is the **universal proxy core built by the SagerNet team**: one program
 ---
 
 
-![In this guide — What Is sing-box? A Complete Guide to th…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-sing-box/points.en.svg)
+![In this guide — What Is sing-box? A Complete Guide to th…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-sing-box/points.en.svg)
 
 ## Positioning: not a client — a kernel
 

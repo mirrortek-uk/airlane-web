@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 如何按域名分流网络流量](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/domain-based-routing/points.zh.svg)
+![本文速览 — 如何按域名分流网络流量](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/domain-based-routing/points.zh.svg)
 
 ## 为什么域名是最自然的分流维度
 

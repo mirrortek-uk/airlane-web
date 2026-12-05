@@ -5,7 +5,7 @@ IP rotation is **the mechanism of automatically switching exit IPs by policy** �
 ---
 
 
-![In this guide — What Is IP Rotation and When Should You…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-ip-rotation/points.en.svg)
+![In this guide — What Is IP Rotation and When Should You…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-ip-rotation/points.en.svg)
 
 ## Why rotate IPs at all
 

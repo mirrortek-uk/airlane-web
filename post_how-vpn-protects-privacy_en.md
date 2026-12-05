@@ -6,13 +6,13 @@ This post won't repeat the true-but-useless "VPN encryption protects privacy" li
 
 ---
 
-![In this guide — how a VPN protects your privacy](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-vpn-protects-privacy/points.en.svg)
+![In this guide — how a VPN protects your privacy](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/how-vpn-protects-privacy/points.en.svg)
 
 ## Privacy isn't one thing: you're hiding from four observers
 
 "Privacy protection" is too vague. Four distinct observers stand on a VPN path, and the VPN's defense — and its limit — differs for each:
 
-![Four observers on a VPN path: ISP sees ciphertext, censors see disguised traffic, sites see the exit IP, the provider could see everything](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-vpn-protects-privacy/who-sees-what.en.svg)
+![Four observers on a VPN path: ISP sees ciphertext, censors see disguised traffic, sites see the exit IP, the provider could see everything](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/how-vpn-protects-privacy/who-sees-what.en.svg)
 
 | Observer | Without VPN it sees | What the VPN blocks | What it doesn't |
 | --- | --- | --- | --- |

@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 透明代理是什么？什么时候会用到它](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-transparent-proxy/points.zh.svg)
+![本文速览 — 透明代理是什么？什么时候会用到它](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-transparent-proxy/points.zh.svg)
 
 ## 和普通代理的区别
 

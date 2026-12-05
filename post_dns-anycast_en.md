@@ -4,7 +4,7 @@ In the vast architecture of the internet, the Domain Name System (DNS) plays a c
 
 This article explains how Anycast works, its core advantages, and extends to the similar "one entry point, multiple backends, auto-select best" design philosophy in AirLane's Exit Pool.
 
-![DNS Anycast cover](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-anycast-explained/cover.svg)
+![DNS Anycast cover](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/dns-anycast-explained/cover.svg)
 
 ---
 
@@ -14,7 +14,7 @@ Anycast is a network routing technology that assigns **a single IP address to mu
 
 This is fundamentally different from traditional Unicast, where one IP address maps to exactly one server — regardless of where the client is located.
 
-![Unicast vs Anycast comparison](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-anycast-explained/unicast-vs-anycast.svg)
+![Unicast vs Anycast comparison](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/dns-anycast-explained/unicast-vs-anycast.svg)
 
 ### How Anycast Works
 
@@ -51,7 +51,7 @@ In an Anycast environment, multiple servers in different locations share the sam
 
 DDoS attacks typically need to concentrate distributed traffic onto a single target server. However, due to Anycast's load-balancing nature, DDoS traffic is spread across different Anycast nodes as it traverses the dynamic routing protocol network, greatly reducing the attack's effectiveness.
 
-![Anycast DDoS mitigation](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-anycast-explained/ddos-mitigation.svg)
+![Anycast DDoS mitigation](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/dns-anycast-explained/ddos-mitigation.svg)
 
 Assume an attacker launches a 100Gbps DDoS attack:
 - **Without Anycast**: 100Gbps hits one server → server goes down
@@ -100,7 +100,7 @@ def anycast_dns_resolution(request, anycast_servers):
 
 The core idea of Anycast DNS — **"one entry point, multiple backends, auto-select best"** — closely aligns with the design philosophy of AirLane's Exit Pool.
 
-![AirLane Exit Pool vs Anycast](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-anycast-explained/airlane-exit-pool.svg)
+![AirLane Exit Pool vs Anycast](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/dns-anycast-explained/airlane-exit-pool.svg)
 
 | Feature | Anycast DNS | AirLane Exit Pool |
 |---------|-------------|-------------------|

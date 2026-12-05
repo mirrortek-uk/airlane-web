@@ -5,7 +5,7 @@ By 2027, choosing a proxy client is less "which one works" than "which one fits 
 ---
 
 
-![In this guide — How to Choose the Best Proxy Client for…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/best-proxy-client-2027/points.en.svg)
+![In this guide — How to Choose the Best Proxy Client for…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/best-proxy-client-2027/points.en.svg)
 
 ## Two categories to distinguish
 

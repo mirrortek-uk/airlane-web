@@ -39,7 +39,7 @@ Looking for a specific use case? These pages go deeper:
 Node.js + npm required.
 
 ```sh
-git clone https://github.com/mirrortek-uk/airlane-web.git
+git clone https://github.com/MirrorGroup/airlane-web.git
 cd airlane-web
 npm i
 npm run dev

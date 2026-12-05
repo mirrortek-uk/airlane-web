@@ -1,6 +1,6 @@
 # 2026中国VPN推荐：最新实测稳定翻墙软件精选（持续更新）
 
-![2026 中国 VPN 推荐](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/cover.jpg)
+![2026 中国 VPN 推荐](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/cover.jpg)
 
 随着近年来中国网络环境相关政策的调整与变化，内地整体网络访问环境变得愈发复杂。曾经一度热门的翻墙软件，如今逐渐出现稳定性下降的问题，部分曾经炙手可热的翻墙软件，出现连接成功率降低、下载速度不稳定等情况。更严重的是，其中一些VPN软件已经无法正常访问Google、Netflix等海外网站与服务。因此，在当前环境下，一款能够提供稳定连接并支持自由访问海外网络的翻墙VPN变得尤为重要。虽然市面上仍然存在大量VPN产品，但其中不乏质量参差不齐、体验不佳的工具，甚至存在误导用户的情况。
 
@@ -756,7 +756,7 @@ ExpressVPN切换IP的操作并不复杂。打开客户端后进入服务器位�
 
 ### 3.[MirrorSpeed](https://www.mirrorspeed.com/) – 免费不限流量的新晋高速 VPN
 
-![MirrorSpeed](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/mirrorspeed-icon.png)
+![MirrorSpeed](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/mirrorspeed-icon.png)
 
 MirrorSpeed 是近两年新晋的独立 VPN 客户端，和上面几款传统大牌路线不太一样：**它提供大量免费、不限流量、大带宽的服务器**，免费节点即可满足日常浏览、查资料、看视频的需求；付费版则解锁全部 20+ 节点与最高 1000 Mbps 的每用户带宽。
 
@@ -1143,7 +1143,7 @@ NordVPN官网提供实时聊天支持，如果你遇到问题，这很方便。�
 
 ### 7.[MirrorSpeed](https://www.mirrorspeed.com/) – 免费不限流量的新晋选择
 
-![MirrorSpeed](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/mirrorspeed-icon.png)
+![MirrorSpeed](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/china-vpn-recommendations-2026/mirrorspeed-icon.png)
 
 推荐理由：
 
@@ -1191,7 +1191,7 @@ NordVPN官网提供实时聊天支持，如果你遇到问题，这很方便。�
 
 前面聊的都是成品 VPN。如果你手里已经有机场订阅（Clash/Mihomo/sing-box 格式的订阅链接或分享链接），或者在 PoolVIP 这类平台买了 VPS/住宅 IP 资源，那你还需要一个好用的**客户端**把它们跑起来。这里推荐一个新晋的机场客户端工具——**[AirLane](https://www.airlane.cloud)**（[https://www.airlane.cloud](https://www.airlane.cloud)）。
 
-![AirLane](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/brand/og-image.svg)
+![AirLane](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/brand/og-image.svg)
 
 AirLane 是基于 sing-box 内核的可视化代理客户端，定位是"机场订阅/自有节点的现代管理界面"：
 

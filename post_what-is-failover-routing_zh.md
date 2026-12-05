@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 故障转移路由是什么？它如何提升可靠性](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-failover-routing/points.zh.svg)
+![本文速览 — 故障转移路由是什么？它如何提升可靠性](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-failover-routing/points.zh.svg)
 
 ## 为什么需要 failover
 

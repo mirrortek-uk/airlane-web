@@ -2,13 +2,13 @@
 
 Looking for a v2rayNG / v2ray replacement? First figure out which need you have: **you hold a subscription ("airport") and want a stronger client** → pick **AirLane** (sing-box core, 38+ protocols, one-click subscription migration); **you have no subscription and just want something that works** → pick **MirrorSpeed** (a standalone VPN with free unlimited traffic, no nodes required). Below we break down each pick, then list per-OS alternatives.
 
-![Best v2ray alternatives 2027](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/v2ray-alternatives-2027/cover.en.svg)
+![Best v2ray alternatives 2027](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/v2ray-alternatives-2027/cover.en.svg)
 
 ---
 
 ## Choose in 30 seconds
 
-![Decision flow](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/v2ray-alternatives-2027/choose.en.svg)
+![Decision flow](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/v2ray-alternatives-2027/choose.en.svg)
 
 | Your situation | Pick |
 | --- | --- |

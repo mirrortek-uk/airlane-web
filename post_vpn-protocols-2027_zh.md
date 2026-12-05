@@ -2,7 +2,7 @@
 
 「翻墙协议」是一个统称，底下其实是两个完全不同的阵营：**传统 VPN 协议**（OpenVPN、IKEv2、WireGuard，为安全设计）和**翻墙专用代理协议**（SS、VLESS、Hysteria2，为抗审查设计）。2027 年的答案是后者全面胜出——这篇文章把两个阵营的主流协议一次讲清，最后给出怎么选的建议。
 
-![2027 年最流行的翻墙协议](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-protocols-2027/cover.zh.svg)
+![2027 年最流行的翻墙协议](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-protocols-2027/cover.zh.svg)
 
 ---
 
@@ -77,7 +77,7 @@ SS 社区改进版：全新加密套件、防重放攻击、支持多用户。�
 
 ## 一张图看 2027 协议格局
 
-![2027 协议定位图](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/vpn-protocols-2027/quadrant.zh.svg)
+![2027 协议定位图](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/vpn-protocols-2027/quadrant.zh.svg)
 
 右上角的 **VLESS+Reality**（最强伪装）和 **Hysteria2**（最快速度）就是 2027 年机场节点的主流配置——大多数机场会同时提供两类节点让你按网络环境选。
 

@@ -5,7 +5,7 @@
 ---
 
 
-![In this guide — sing-box vs Clash: Which Proxy Platform…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/sing-box-vs-clash-2027/points.en.svg)
+![In this guide — sing-box vs Clash: Which Proxy Platform…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/sing-box-vs-clash-2027/points.en.svg)
 
 ## Head-to-head
 

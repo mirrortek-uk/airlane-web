@@ -5,7 +5,7 @@ Trojan is a proxy protocol that **disguises proxy traffic completely as HTTPS we
 ---
 
 
-![In this guide — What Is Trojan Proxy Protocol and How Do…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-trojan-proxy/points.en.svg)
+![In this guide — What Is Trojan Proxy Protocol and How Do…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-trojan-proxy/points.en.svg)
 
 ## First, a clarification: Trojan ≠ trojan malware
 

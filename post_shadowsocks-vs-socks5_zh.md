@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — Shadowsocks vs SOCKS5：区别是什么](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/shadowsocks-vs-socks5/points.zh.svg)
+![本文速览 — Shadowsocks vs SOCKS5：区别是什么](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/shadowsocks-vs-socks5/points.zh.svg)
 
 ## 对比表
 

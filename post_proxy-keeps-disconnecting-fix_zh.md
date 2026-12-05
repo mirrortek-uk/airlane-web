@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 代理老是断连怎么办](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-keeps-disconnecting-fix/points.zh.svg)
+![本文速览 — 代理老是断连怎么办](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/proxy-keeps-disconnecting-fix/points.zh.svg)
 
 ## 先分类：是哪种断
 

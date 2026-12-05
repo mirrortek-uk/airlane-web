@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 加密 DNS 是什么？DoH 和 DoT 的区别](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/encrypted-dns-doh-vs-dot/points.zh.svg)
+![本文速览 — 加密 DNS 是什么？DoH 和 DoT 的区别](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/encrypted-dns-doh-vs-dot/points.zh.svg)
 
 ## 为什么 DNS 需要加密
 

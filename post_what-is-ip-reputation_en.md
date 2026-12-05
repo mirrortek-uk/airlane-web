@@ -5,7 +5,7 @@ IP reputation is **an IP address's "credit history"** — whether it's been used
 ---
 
 
-![In this guide — What Is IP Reputation and Why Does It Ma…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-ip-reputation/points.en.svg)
+![In this guide — What Is IP Reputation and Why Does It Ma…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-ip-reputation/points.en.svg)
 
 ## Where reputation comes from: multi-source scoring
 

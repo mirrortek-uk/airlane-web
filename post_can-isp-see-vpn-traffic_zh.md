@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 用了 VPN，运营商还能看到你在做什么吗](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/can-isp-see-vpn-traffic/points.zh.svg)
+![本文速览 — 用了 VPN，运营商还能看到你在做什么吗](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/can-isp-see-vpn-traffic/points.zh.svg)
 
 ## 运营商能看到的
 

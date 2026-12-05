@@ -5,7 +5,7 @@ Traffic monitoring is a proxy client's "cockpit" — **watching every connection
 ---
 
 
-![In this guide — How to Monitor Network Traffic in a Prox…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-traffic-monitoring/points.en.svg)
+![In this guide — How to Monitor Network Traffic in a Prox…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/proxy-traffic-monitoring/points.en.svg)
 
 ## Five questions monitoring answers
 

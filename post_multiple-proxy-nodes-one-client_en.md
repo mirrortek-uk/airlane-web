@@ -5,7 +5,7 @@ Multi-node configuration isn't "import all the nodes" — it's **"make dozens of
 ---
 
 
-![In this guide — How to Configure Multiple Proxy Nodes in…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multiple-proxy-nodes-one-client/points.en.svg)
+![In this guide — How to Configure Multiple Proxy Nodes in…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/multiple-proxy-nodes-one-client/points.en.svg)
 
 ## Why multiple nodes at all
 

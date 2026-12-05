@@ -5,7 +5,7 @@ TUN 模式是代理客户端最彻底的流量接管方式——**建一块虚�
 ---
 
 
-![本文速览 — TUN 模式代理是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-tun-mode/points.zh.svg)
+![本文速览 — TUN 模式代理是什么？它是怎么工作的](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-tun-mode/points.zh.svg)
 
 ## 没有 TUN 时，代理怎么工作
 

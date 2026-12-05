@@ -412,7 +412,7 @@ export function DocPageView() {
           <small>
             {lang === "zh" ? "没解决？" : "Still stuck? "}
             <a
-              href="https://github.com/mirrortek-uk/airlane-web/issues"
+              href="https://github.com/MirrorGroup/airlane-web/issues"
               target="_blank"
               rel="noreferrer"
             >
@@ -459,7 +459,7 @@ export function DocPageView() {
           ))}
           <div className="ex">
             <a
-              href="https://github.com/mirrortek-uk/airlane-web/issues"
+              href="https://github.com/MirrorGroup/airlane-web/issues"
               target="_blank"
               rel="noreferrer"
             >

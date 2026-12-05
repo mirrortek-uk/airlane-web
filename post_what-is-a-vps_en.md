@@ -5,7 +5,7 @@ A VPS (Virtual Private Server) is **one physical server virtualized into multipl
 ---
 
 
-![In this guide — What Is a VPS? A Complete Beginner's Gui…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-vps/points.en.svg)
+![In this guide — What Is a VPS? A Complete Beginner's Gui…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-a-vps/points.en.svg)
 
 ## Where VPS sits on the hosting spectrum
 

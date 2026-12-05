@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 怎么为你的网络选最好的代理客户端](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/best-proxy-client-2027/points.zh.svg)
+![本文速览 — 怎么为你的网络选最好的代理客户端](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/best-proxy-client-2027/points.zh.svg)
 
 ## 先分清两类客户端
 

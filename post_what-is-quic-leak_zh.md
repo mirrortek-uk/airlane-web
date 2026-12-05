@@ -6,7 +6,7 @@ QUIC 泄漏 = **浏览器悄悄把流量切换到 HTTP/3 走 UDP，绕过只接�
 
 ---
 
-![本文速览 — VPN 知识扫描贴：什么是 QUIC 泄漏](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic-leak/points.zh.svg)
+![本文速览 — VPN 知识扫描贴：什么是 QUIC 泄漏](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-quic-leak/points.zh.svg)
 
 ## QUIC 是什么（30 秒版）
 
@@ -22,7 +22,7 @@ QUIC 是 HTTP/3 的传输协议，基于 **UDP** 而不是 TCP。它由 Google �
 
 于是形成一条隐蔽的漏出路径：你的 HTTP/1.1、HTTP/2 流量老老实实走隧道，但只要目标站点支持 HTTP/3，浏览器就自动升级到 QUIC——**UDP 443 流量绕过隧道直接从本机网卡出去**，网站看到的是你的真实 IP。
 
-![QUIC 泄漏路径示意：HTTP/2 走 TCP 隧道，HTTP/3 自动升级走 UDP 绕过隧道把真实 IP 直送网站](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-quic-leak/quic-leak.zh.svg)
+![QUIC 泄漏路径示意：HTTP/2 走 TCP 隧道，HTTP/3 自动升级走 UDP 绕过隧道把真实 IP 直送网站](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-quic-leak/quic-leak.zh.svg)
 
 ## 什么时候会漏
 

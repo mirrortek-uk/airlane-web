@@ -5,7 +5,7 @@ sing-box 是 **SagerNet 团队开发的通用代理内核**：一个程序原生
 ---
 
 
-![本文速览 — sing-box 是什么？通用代理平台完全指南](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-sing-box/points.zh.svg)
+![本文速览 — sing-box 是什么？通用代理平台完全指南](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-sing-box/points.zh.svg)
 
 ## 定位：不是客户端，是"内核"
 

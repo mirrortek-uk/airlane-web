@@ -2,7 +2,7 @@
 
 想让自己的电脑"看起来在美国"？用 AirLane 完全可以做到——但要先说清楚一件事：**网络层面可以做到非常接近，但不能让所有物理/设备层面的信息都变成美国**。这篇文章讲清楚 AirLane 能做到什么、做不到什么，以及如何把虚拟网络、虚拟位置、浏览器指纹这几层环境统一起来，搭一个稳定的美国工作环境（比如 Claude、Google、Netflix 等需要美国 IP 和稳定环境的场景）。
 
-![搭建一台位置在美国的工作电脑](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/us-work-environment/cover.zh.svg)
+![搭建一台位置在美国的工作电脑](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/us-work-environment/cover.zh.svg)
 
 ---
 
@@ -54,7 +54,7 @@ Traffic Classifier
         └── Private      →  DIRECT
 ```
 
-![智能分流](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/us-work-environment/split-routing.zh.svg)
+![智能分流](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/us-work-environment/split-routing.zh.svg)
 
 国内服务不受影响，只有需要美国身份的目标走美国出口——这才是"工作电脑"的正确形态，而不是全局翻墙。
 
@@ -64,7 +64,7 @@ Traffic Classifier
 
 要把这件事做完整，应该分五层来看。AirLane 能完全接管的是第一层，其余四层需要配合配置：
 
-![五层模型](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/us-work-environment/layers.zh.svg)
+![五层模型](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/us-work-environment/layers.zh.svg)
 
 | 层级 | 内容 | AirLane 能否解决 |
 |------|------|------------------|

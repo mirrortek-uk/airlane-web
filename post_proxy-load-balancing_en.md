@@ -5,7 +5,7 @@ Proxy load balancing is **spreading traffic across multiple nodes** — not "pic
 ---
 
 
-![In this guide — What Is Load Balancing in Proxy Networks…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/proxy-load-balancing/points.en.svg)
+![In this guide — What Is Load Balancing in Proxy Networks…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/proxy-load-balancing/points.en.svg)
 
 ## failover vs load balancing vs urltest
 

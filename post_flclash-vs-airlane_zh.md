@@ -2,7 +2,7 @@
 
 FlClash 和 AirLane 都是"按规则分流"的代理客户端，但它们解决的是不同层级的问题：**FlClash 是一个优秀的开源 mihomo 前端**，把"代理组 + 规则列表"这个经典模型做得轻量好用；**AirLane 在 sing-box 内核之上重做了调度模型本身** —— 策略树、决策追踪、出口池健康管理和共享资源池。一句话概括：FlClash 是经典客户端里的好学生，AirLane 想把客户端升级成网络编排平台。
 
-![FlClash vs AirLane](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/flclash-vs-airlane/cover.zh.svg)
+![FlClash vs AirLane](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/flclash-vs-airlane/cover.zh.svg)
 
 ---
 
@@ -22,7 +22,7 @@ FlClash 和 AirLane 都是"按规则分流"的代理客户端，但它们解决�
 
 ## 一图看懂：模型差异
 
-![FlClash 的 mihomo 模型 vs AirLane 的四层策略树](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/flclash-vs-airlane/model.zh.svg)
+![FlClash 的 mihomo 模型 vs AirLane 的四层策略树](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/flclash-vs-airlane/model.zh.svg)
 
 左边是 FlClash 所代表的 mihomo 经典模型：**规则列表**自上而下匹配，命中后交给**代理组**，代理组里再选**具体节点**。"这是谁的流量"和"它走哪一组"这两件事，被压缩在一条规则里。
 

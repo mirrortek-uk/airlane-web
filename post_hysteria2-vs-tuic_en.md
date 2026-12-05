@@ -5,7 +5,7 @@ Hysteria2 and TUIC are **same-generation, same-foundation (QUIC/UDP) modern prox
 ---
 
 
-![In this guide — Hysteria2 vs TUIC: Comparing Modern Prox…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/hysteria2-vs-tuic/points.en.svg)
+![In this guide — Hysteria2 vs TUIC: Comparing Modern Prox…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/hysteria2-vs-tuic/points.en.svg)
 
 ## Same era, same foundation
 

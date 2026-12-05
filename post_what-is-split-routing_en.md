@@ -5,7 +5,7 @@ Split routing is the general concept of **sending different traffic down differe
 ---
 
 
-![In this guide — What Is Split Routing and How Does It Wo…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-split-routing/points.en.svg)
+![In this guide — What Is Split Routing and How Does It Wo…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-split-routing/points.en.svg)
 
 ## Split vs global
 

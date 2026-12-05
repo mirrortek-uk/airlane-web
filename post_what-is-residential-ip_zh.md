@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 住宅 IP 是什么？完全指南](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-residential-ip/points.zh.svg)
+![本文速览 — 住宅 IP 是什么？完全指南](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-residential-ip/points.zh.svg)
 
 ## IP 世界的三个阶层
 

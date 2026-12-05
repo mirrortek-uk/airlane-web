@@ -5,7 +5,7 @@ A multi-node proxy architecture is **system design that assumes no single node c
 ---
 
 
-![In this guide — How to Design a Reliable Multi-Node Prox…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/multi-node-proxy-architecture/points.en.svg)
+![In this guide — How to Design a Reliable Multi-Node Prox…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/multi-node-proxy-architecture/points.en.svg)
 
 ## Why a single node is doomed
 

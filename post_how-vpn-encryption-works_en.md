@@ -5,7 +5,7 @@ VPN encryption is fundamentally **two-stage**: public-key cryptography securely 
 ---
 
 
-![In this guide — How Does VPN Encryption Work? A Simple T…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/how-vpn-encryption-works/points.en.svg)
+![In this guide — How Does VPN Encryption Work? A Simple T…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/how-vpn-encryption-works/points.en.svg)
 
 ## Two kinds of encryption, two jobs
 

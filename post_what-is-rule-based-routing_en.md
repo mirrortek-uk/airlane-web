@@ -5,7 +5,7 @@ Rule-based routing is a proxy client's core capability — **it decides each con
 ---
 
 
-![In this guide — What Is Rule-Based Routing? A Practical…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-rule-based-routing/points.en.svg)
+![In this guide — What Is Rule-Based Routing? A Practical…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-rule-based-routing/points.en.svg)
 
 ## Without rules: two extremes
 

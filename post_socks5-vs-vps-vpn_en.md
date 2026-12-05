@@ -2,7 +2,7 @@
 
 You've got a VPS — now how do you turn it into a usable proxy exit? Many people hesitate between a SOCKS5 proxy and a self-hosted VPN/proxy node (WireGuard, sing-box, Xray). Both look like "send traffic to a VPS," but they work very differently: SOCKS5 is **a proxy offered to a specific app**, while a VPN **takes over the device's entire network exit**.
 
-![SOCKS5 vs VPN](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/socks5-vs-vps-vpn/cover.svg)
+![SOCKS5 vs VPN](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/socks5-vs-vps-vpn/cover.svg)
 
 ---
 

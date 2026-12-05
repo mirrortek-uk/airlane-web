@@ -4,7 +4,7 @@
 
 本文将详细讲解 Anycast 的工作原理、核心优势，并延伸到 AirLane 出口池中类似的"一个入口、多个后端、自动选最优"的设计思想。
 
-![DNS Anycast 封面图](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-anycast-explained/cover.svg)
+![DNS Anycast 封面图](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/dns-anycast-explained/cover.svg)
 
 ---
 
@@ -14,7 +14,7 @@ Anycast（任播）是一种网络路由技术，它将**一个 IP 地址分配�
 
 这与传统的 Unicast（单播）方式截然不同。在 Unicast 模式下，一个 IP 地址只对应一台服务器，无论客户端在哪里，请求都要发往同一台服务器。
 
-![Unicast vs Anycast 对比](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-anycast-explained/unicast-vs-anycast.svg)
+![Unicast vs Anycast 对比](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/dns-anycast-explained/unicast-vs-anycast.svg)
 
 ### Anycast 的实现原理
 
@@ -51,7 +51,7 @@ Anycast 技术通过以下机制实现：
 
 DDoS 攻击通常需要将分散的小流量汇集到目标服务器。然而，由于 Anycast 的负载均衡特性，DDoS 流量在穿越基于动态路由协议的网络时会被分散到不同的 Anycast 节点，从而大大降低了 DDoS 攻击的效果。
 
-![Anycast 缓解 DDoS 攻击](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-anycast-explained/ddos-mitigation.svg)
+![Anycast 缓解 DDoS 攻击](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/dns-anycast-explained/ddos-mitigation.svg)
 
 假设攻击者发起 100Gbps 的 DDoS 攻击：
 - **无 Anycast**：100Gbps 全部打到一台服务器 → 服务器宕机
@@ -100,7 +100,7 @@ def anycast_dns_resolution(request, anycast_servers):
 
 Anycast DNS 的核心思想 — **"一个入口，多个后端，自动选最优"** — 与 AirLane 的出口池（Exit Pool）设计理念高度一致。
 
-![AirLane 出口池与 Anycast 对比](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/dns-anycast-explained/airlane-exit-pool.svg)
+![AirLane 出口池与 Anycast 对比](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/dns-anycast-explained/airlane-exit-pool.svg)
 
 | 特性 | Anycast DNS | AirLane 出口池 |
 |------|-------------|----------------|

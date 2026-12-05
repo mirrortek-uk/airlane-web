@@ -7,7 +7,7 @@ DNS 泄漏 = **流量走了隧道，但域名查询还在裸奔**。你访问 go
 ---
 
 
-![本文速览 — DNS 泄漏是什么？如何预防](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-dns-leak/points.zh.svg)
+![本文速览 — DNS 泄漏是什么？如何预防](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-a-dns-leak/points.zh.svg)
 
 ## 为什么会泄漏
 
@@ -19,7 +19,7 @@ DNS 是互联网的电话簿：输入域名前先查它对应哪个 IP。正常�
 - **智能 DNS 分流**：Windows 的 Smart Multi-Homed Name Resolution 并发查询所有网卡——最快的响应（通常是本地 DNS）胜出
 - **浏览器 DoH 独立**：浏览器自己跑 DoH 到 Cloudflare，绕过了 VPN 的 DNS 控制
 
-![DNS 泄漏路径示意：网页流量加密走隧道，DNS 查询明文直连运营商；修复后 DNS 在隧道出口解析](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-dns-leak/dns-leak-path.zh.svg)
+![DNS 泄漏路径示意：网页流量加密走隧道，DNS 查询明文直连运营商；修复后 DNS 在隧道出口解析](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-a-dns-leak/dns-leak-path.zh.svg)
 
 ## 怎么检测
 

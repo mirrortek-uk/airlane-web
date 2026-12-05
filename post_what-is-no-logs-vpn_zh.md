@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 什么是无日志 VPN？如何辨别隐私承诺的真假](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-no-logs-vpn/points.zh.svg)
+![本文速览 — 什么是无日志 VPN？如何辨别隐私承诺的真假](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-no-logs-vpn/points.zh.svg)
 
 ## "日志"到底指什么
 

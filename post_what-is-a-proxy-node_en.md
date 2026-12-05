@@ -5,7 +5,7 @@ A proxy node is **one specific server that relays your traffic** — a concrete 
 ---
 
 
-![In this guide — What Is a Proxy Node? Understanding Serv…](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-proxy-node/points.en.svg)
+![In this guide — What Is a Proxy Node? Understanding Serv…](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-a-proxy-node/points.en.svg)
 
 ## Anatomy of a node
 

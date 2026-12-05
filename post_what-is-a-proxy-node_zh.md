@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — 代理节点是什么？看懂服务器与连接](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/what-is-a-proxy-node/points.zh.svg)
+![本文速览 — 代理节点是什么？看懂服务器与连接](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/what-is-a-proxy-node/points.zh.svg)
 
 ## 节点的解剖
 

@@ -5,7 +5,7 @@
 ---
 
 
-![本文速览 — HTTP 代理 vs SOCKS5：核心区别讲清楚](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/http-proxy-vs-socks5/points.zh.svg)
+![本文速览 — HTTP 代理 vs SOCKS5：核心区别讲清楚](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/http-proxy-vs-socks5/points.zh.svg)
 
 ## 逐维度对比
 

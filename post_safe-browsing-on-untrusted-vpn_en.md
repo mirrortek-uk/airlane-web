@@ -6,7 +6,7 @@ So this post won't tell you how to pick a perfectly safe VPN — that doesn't ex
 
 ---
 
-![In this guide — safe browsing over VPN in 2027](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/safe-browsing-on-untrusted-vpn/points.en.svg)
+![In this guide — safe browsing over VPN in 2027](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/safe-browsing-on-untrusted-vpn/points.en.svg)
 
 ## First, figure out who you're defending against
 
@@ -44,7 +44,7 @@ Split protection into three layers with different goals:
 
 **Tunnel encryption ≠ end-to-end encryption** — the tunnel terminates on the provider's server, which decrypts and forwards; your traffic is plaintext to it throughout. Only E2E means "only you and the other end can decrypt":
 
-![VPN trust boundary: tunnel encryption ends at the provider, who sees plaintext; E2E stays ciphertext all the way, provider sees only noise](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/blog-images/safe-browsing-on-untrusted-vpn/trust-boundary.en.svg)
+![VPN trust boundary: tunnel encryption ends at the provider, who sees plaintext; E2E stays ciphertext all the way, provider sees only noise](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/blog-images/safe-browsing-on-untrusted-vpn/trust-boundary.en.svg)
 
 In practice:
 
